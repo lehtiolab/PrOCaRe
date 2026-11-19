@@ -125,10 +125,9 @@ Ensure the script's input paths are relative to the location from which it is ru
 
 ## Reproducibility notes
 
-- Use the versions in `requirements.txt` when reproducing the Python analyses. The package `adjustText` is used for optional scatter-plot label placement; confirm and pin its version when available.
+- Use the versions in `requirements.txt` when reproducing the Python analyses.
 - Saved notebook outputs reflect a prior execution. To independently reproduce results, rerun all cells in a fresh kernel.
 - Outputs may contain minor differences in plot label placement or rendering across platforms.
-- Input data and notebooks should be reviewed for public-release suitability before the repository is made public.
 
 ## License
 
