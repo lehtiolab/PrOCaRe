@@ -15,6 +15,3 @@ lifelines==0.30.0
 # Configuration and notebook display
 python-dotenv==0.19.2
 ipython==8.32.0
-
-# Required by PAPER_Supp_Figure_pancancer.ipynb
-adjustText
