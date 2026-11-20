@@ -1,4 +1,5 @@
 # Shared input schema, validation and figure export.
+# Input/output paths are set by ../run_all.R relative to the repository root.
 field_labels <- c(overall = 'All variables', country = 'Country', sex = 'Sex', age = 'Age',
   cancer_type_normalized = 'Cancer type', metastatic_pattern = 'Metastatic pattern',
   predictive_biomarker = 'Biomarker "yes"', molecular_markers_normalized = 'All molecular markers',
