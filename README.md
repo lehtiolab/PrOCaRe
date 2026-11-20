@@ -97,13 +97,13 @@ python -m jupyterlab
 
 JupyterLab normally opens in a local browser window. Navigate to `scripts/`, open a notebook, and select the Python kernel associated with your virtual environment. Choose **Kernel → Restart Kernel and Run All Cells** to reproduce its calculations and figures.
 
-The notebooks include saved outputs, so they can also be viewed directly on GitHub without executing them. Newly generated tables and figures are written to `outputs/` where configured by the analysis.
+The notebooks include saved outputs, so they can also be viewed directly on GitHub without executing them. Newly generated tables and figures are written to `output/` where configured by the analysis.
 
 ### File paths
 
-The notebooks use relative paths to input files under `data/` and output files under `outputs/`; **no `.env` file is required**. The notebooks assume that their working directory is `scripts/` (for example, a notebook can read `../data/aggreg_data_V6.tsv`). Open the notebooks from `scripts/` in JupyterLab and run them without changing this working directory.
+The notebooks use relative paths to input files under `data/` and output files under `output/`. The notebooks assume that their working directory is `scripts/` (for example, a notebook can read `../data/aggreg_data_V6.tsv`). Open the notebooks from `scripts/` in JupyterLab and run them without changing this working directory.
 
-The `outputs/` directory is created by the analyses where necessary and its generated contents are excluded from Git. Some notebooks create intermediate result files used by subsequent cells, so run the cells in their original order.
+The `output/` directory is created by the analyses where necessary and its generated contents are excluded from Git.
 
 ## R analysis
 
