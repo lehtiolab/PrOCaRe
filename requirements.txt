@@ -13,5 +13,4 @@ statsmodels==0.14.6
 lifelines==0.30.0
 
 # Configuration and notebook display
-python-dotenv==0.19.2
 ipython==8.32.0
