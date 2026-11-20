@@ -124,11 +124,9 @@ The notebooks assume the working directory is `scripts/`. For example, they read
 
 ## Running Figure 2 analyses (R)
 
-Install R. The original Figure 2 assessment projects state **R 4.1 or later**; the standalone bootstrap script was tested with **R 4.6.2**. Install the R packages once:
-
 ### Installing R and required packages
 
-The analyses for Figure 2 are implemented in R.
+The analyses for Figure 2 are implemented in R. The assessment projects require **R 4.1 or later**; the source-support script was tested with **R 4.6.2**.
 
 1. Download and install R from https://www.r-project.org/ if it is not already installed.
 2. Open a terminal (Windows Command Prompt, PowerShell, or a Linux/macOS terminal).
@@ -162,7 +160,7 @@ The Figure 2 scripts can then be executed using the commands in the following se
 Rscript scripts\figure2\per-manuscript\run_all.R
 ```
 
-See `scripts/figure2/per-manuscript/README.md` for input validation and output details.
+For workbook validation rules, statistical methods, and output details, see the [Figure 2A README](scripts/figure2/per-manuscript/README.md).
 
 ### Figures 2B-C — Per-variable curation and accuracy
 
@@ -170,7 +168,7 @@ See `scripts/figure2/per-manuscript/README.md` for input validation and output d
 Rscript scripts\figure2\per-field\run_all.R
 ```
 
-See `scripts/figure2/per-field/README.md` for details of the boundary interval method and the analysis settings.
+For workbook validation rules, the publication-clustered bootstrap and boundary intervals, and output details, see the [Figures 2B–C README](scripts/figure2/per-field/README.md).
 
 ### Figure 2D — Source support
 
