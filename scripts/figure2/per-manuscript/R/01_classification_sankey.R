@@ -1,4 +1,4 @@
-source('R/common.R')
+source(file.path(project_dir, 'R', 'common.R'), local = TRUE)
 require_packages(c('ggplot2', 'ggalluvial'))
 library(ggplot2)
 library(ggalluvial)
