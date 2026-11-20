@@ -6,20 +6,20 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 
 ## Results and analysis scripts
 
-| Manuscript result | Analysis script or project | Description |
-| --- | --- | --- |
-| Figure 1 | `scripts/PAPER_F1_corpus_numbers.ipynb` | Publication corpus counts and selection statistics |
-| Figure 2A | `scripts/figure2/per-manuscript/run_all.R` | Publication-level LLM versus human classification, adjudication, and disagreement categories |
-| Figure 2B | `scripts/figure2/per-field/run_all.R` | Agreement and adjudication flow for extracted variables |
-| Figure 2C | `scripts/figure2/per-field/run_all.R` | Initial and adjudicated per-variable accuracy with confidence intervals |
-| Figure 2D | `scripts/figure2/procare_audit_cluster_bootstrap.R` | Source-support proportion and manuscript-clustered bootstrap confidence interval |
-| Figure 3 | `scripts/PAPER_F3_cohort_descriptives.ipynb` | Cohort descriptives and related visualizations |
-| Figure 4 | `scripts/PAPER_F4_procare_rarity.ipynb` | Cancer and biomarker rarity and related analyses |
-| Supplementary Figure 1 | `scripts/PAPER_Supp_Figure_pancancer.ipynb` | Pan-cancer analysis |
-| Supplementary Table 1 | `scripts/PAPER_Supp_Table_outcome_per_biomarker_type.ipynb` | Outcomes by biomarker type |
-| Supplementary Table 2 | `scripts/PAPER_Supp_table_other_markers.ipynb` | Other molecular markers |
-| Supplementary Table 3 | `scripts/PAPER_Supp_Table_therapy_line.ipynb` | Treatment line analyses |
-| Supplementary Table 4 | `scripts/PAPER_Supp_Table_toxicity_associations.ipynb` | Toxicity associations |
+| Manuscript result | Analysis script or project |
+| --- | --- |
+| Figure 1 | `scripts/PAPER_F1_corpus_numbers.ipynb` |
+| Figure 2A | `scripts/figure2/per-manuscript/run_all.R` |
+| Figure 2B | `scripts/figure2/per-field/run_all.R` |
+| Figure 2C | `scripts/figure2/per-field/run_all.R` |
+| Figure 2D | `scripts/figure2/procare_audit_cluster_bootstrap.R` |
+| Figure 3 | `scripts/PAPER_F3_cohort_descriptives.ipynb` |
+| Figure 4 | `scripts/PAPER_F4_procare_rarity.ipynb` |
+| Supplementary Figure 1 | `scripts/PAPER_Supp_Figure_pancancer.ipynb` |
+| Supplementary Table 1 | `scripts/PAPER_Supp_Table_outcome_per_biomarker_type.ipynb` |
+| Supplementary Table 2 | `scripts/PAPER_Supp_table_other_markers.ipynb` |
+| Supplementary Table 3 | `scripts/PAPER_Supp_Table_therapy_line.ipynb` |
+| Supplementary Table 4 | `scripts/PAPER_Supp_Table_toxicity_associations.ipynb` |
 
 **Figure 2 note:** The R projects export individual charts and numerical tables, not the exact assembled four-panel Figure 2 image. In particular, the supplied disagreement-category plotting scripts produce pie charts, whereas the final figure shows horizontal category bars. The Figure 2D script reports the numbers used in that panel rather than generating the panel graphic.
 
@@ -54,7 +54,7 @@ PrOCaRe/
 │           ├── run_all.R
 │           ├── README.md
 │           └── R/                     # Support scripts
-└── output/                             # Generated results (not tracked by Git)
+└── output/                            # Generated results (not tracked by Git)
 ```
 
 ## Supporting data
@@ -155,27 +155,21 @@ If this completes without errors, all required packages are available.
 
 The Figure 2 scripts can then be executed using the commands in the following section.
 
-The assessment projects use Excel workbooks in `data/`. They currently require `PROCARE_INPUT_FILE` to identify the workbook. The commands below work in **Windows Command Prompt**, starting from the repository root. On Linux/macOS use `export PROCARE_INPUT_FILE=...` and `export PROCARE_OUTPUT_DIR=...` instead of `set`.
-
 ### Figure 2A — Manuscript classification
 
 ```cmd
-set "PROCARE_INPUT_FILE=%CD%\data\PrOCaRe_per-manuscript_assessment.xlsx"
-set "PROCARE_OUTPUT_DIR=%CD%\output\figure2_manuscript"
 Rscript scripts\figure2\per-manuscript\run_all.R
 ```
 
-This analysis produces a classification flow diagram, disagreement-category chart, classification counts, and sensitivity/specificity results with 95% Wilson confidence intervals. See `scripts/figure2/per-manuscript/README.md` for input validation and output details.
+See `scripts/figure2/per-manuscript/README.md` for input validation and output details.
 
 ### Figures 2B–C — Per-variable curation and accuracy
 
 ```cmd
-set "PROCARE_INPUT_FILE=%CD%\data\PrOCaRe_per-field_assessment.xlsx"
-set "PROCARE_OUTPUT_DIR=%CD%\output\figure2_fields"
 Rscript scripts\figure2\per-field\run_all.R
 ```
 
-This analysis produces flow and accuracy plots, adjudication-category summaries, and CSV files with numerator/denominator counts and confidence intervals. By default the confidence intervals use **10,000 publication-clustered bootstrap replicates**, with fixed seed **20261118**. See `scripts/figure2/per-field/README.md` for details of the boundary interval method and the analysis settings.
+See `scripts/figure2/per-field/README.md` for details of the boundary interval method and the analysis settings.
 
 ### Figure 2D — Source support
 
@@ -185,15 +179,9 @@ From the repository root, run:
 Rscript scripts/figure2/procare_audit_cluster_bootstrap.R
 ```
 
-This script computes the percentage of extracted items supported by the source publications and its 95% manuscript-clustered bootstrap confidence interval. For the supplied source-support data, the expected summary is **1,716/1,748 supported (98.17%)**, 95% CI **97.26–98.95%** from **30 manuscripts**. The script prints the results; it does not produce the assembled Figure 2D plot. **Verify any input-file paths in this standalone script before running from the repository root.**
+The script prints the results; it does not produce the assembled Figure 2D plot.
 
 ## Reproducibility notes
 
 - Use the package versions specified in `requirements.txt` for Python analyses. The Python notebooks' saved output represents a prior execution; rerunning all cells in a fresh kernel provides an independent check.
-- Figure 2 R projects export individual figures and CSV result files. The exact composite figure assembly is not included among the supplied scripts.
-- Newly generated files in `output/` are excluded from version control. Input files in `data/` should not be overwritten.
-- The R assessment projects can accept additional optional environment variables to control output paths, workbook sheet names, and bootstrap settings. See their accompanying READMEs.
-
-## License
-
-[Specify the intended code and data licenses, or omit this section until decided.]
+- Figure 2 R-projects export individual figures and CSV result files. The exact composite figure assembly is not included among the supplied scripts.
