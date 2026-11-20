@@ -4,11 +4,10 @@ require_packages <- function(packages) {
   if (length(missing)) stop('Install required packages first: ', paste(missing, collapse = ', '))
 }
 require_packages('readxl')
-input_file <- Sys.getenv('PROCARE_INPUT_FILE')
-if (!nzchar(input_file)) stop('Set PROCARE_INPUT_FILE to the full .xlsx path (see README).')
+input_file <- file.path(repo_root, 'data', 'PrOCaRe_per-manuscript_assessment.xlsx')
 if (!file.exists(input_file)) stop('Input file does not exist: ', input_file)
 input_file <- normalizePath(input_file, mustWork = TRUE)
-output_dir <- Sys.getenv('PROCARE_OUTPUT_DIR', unset = file.path(dirname(input_file), 'per_manuscript_assessment'))
+output_dir <- file.path(repo_root, 'output', 'figure2_manuscript')
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 if (!dir.exists(output_dir)) stop('Could not create output directory: ', output_dir)
 clean <- function(x) { x[is.na(x)] <- ''; trimws(gsub('[[:space:]]+', ' ', as.character(x))) }
@@ -50,7 +49,6 @@ write.csv(data.frame(classification = names(counts), n = as.integer(counts)), fi
 writeLines(c(paste('Input filename:', basename(input_file)), paste('Input MD5:', unname(tools::md5sum(input_file))), paste('Main sheet:', main_sheet), paste('Publications:', nrow(main)), paste('Run time (UTC):', format(Sys.time(), tz = 'UTC', usetz = TRUE))), file.path(output_dir, 'analysis_provenance.txt'))
 save_plot <- function(p, stem, width, height) {
   require_packages('svglite')
-  print(p)
   ggplot2::ggsave(file.path(output_dir, paste0(stem, '.pdf')), plot = p, width = width, height = height)
   ggplot2::ggsave(file.path(output_dir, paste0(stem, '.png')), plot = p, width = width, height = height, dpi = 300)
   ggplot2::ggsave(file.path(output_dir, paste0(stem, '.svg')), plot = p,
