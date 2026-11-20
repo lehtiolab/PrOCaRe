@@ -7,16 +7,16 @@ local({
     script <- sub('^--file=', '', args[1])
   }
   root <- dirname(normalizePath(script, mustWork = TRUE))
+  repo_root <- normalizePath(file.path(root, '..', '..', '..'), mustWork = TRUE)
   for (f in c('common.R', 'statistics.R', '01_field_assessment_sankey.R',
               '02_field_accuracy_horizontal_bars.R', '03_adjudication_categories_pie.R'))
     source(file.path(root, 'R', f), local = TRUE)
   required <- c('readxl', 'ggplot2', 'ggalluvial', 'svglite')
   missing <- required[!vapply(required, requireNamespace, logical(1), quietly = TRUE)]
   if (length(missing)) stop('Install required packages: ', paste(missing, collapse = ', '))
-  input <- Sys.getenv('PROCARE_INPUT_FILE')
-  if (!nzchar(input)) stop('Set PROCARE_INPUT_FILE to the Excel workbook path.')
+  input <- file.path(repo_root, 'data', 'PrOCaRe_per-field_assessment.xlsx')
   input <- normalizePath(input, mustWork = TRUE)
-  out <- Sys.getenv('PROCARE_OUTPUT_DIR', file.path(dirname(input), 'per_field_assessment'))
+  out <- file.path(repo_root, 'output', 'figure2_fields')
   reps <- as.integer(Sys.getenv('PROCARE_BOOTSTRAP_REPS', '10000'))
   seed <- as.integer(Sys.getenv('PROCARE_SEED', '20261118'))
   if (is.na(reps) || reps < 1000L || is.na(seed)) stop('Use at least 1000 bootstrap replicates and an integer seed.')
