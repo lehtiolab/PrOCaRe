@@ -125,10 +125,35 @@ The notebooks assume the working directory is `scripts/`. For example, they read
 
 Install R. The original Figure 2 assessment projects state **R 4.1 or later**; the standalone bootstrap script was tested with **R 4.6.2**. Install the R packages once:
 
-```r
-install.packages(c("readxl", "ggplot2", "ggalluvial", "svglite"),
-                 repos = "https://cloud.r-project.org")
+### Installing R and required packages
+
+The analyses for Figure 2 are implemented in R.
+
+1. Download and install R from https://www.r-project.org/ if it is not already installed.
+2. Open a terminal (Windows Command Prompt, PowerShell, or a Linux/macOS terminal).
+3. Install the required R packages using the following command:
+
+```bash
+Rscript -e "install.packages(c('readxl', 'ggplot2', 'ggalluvial', 'svglite'), repos='https://cloud.r-project.org')"
 ```
+
+This installs the packages from CRAN (the Comprehensive R Archive Network). Installation is only required once.
+
+**Note:** The command assumes that `Rscript` is available on your system's `PATH`. On Windows, if the command is not recognized, use the full path to `Rscript.exe` in your R installation directory, for example:
+
+```cmd
+"C:\R-4.6.2\bin\Rscript.exe" -e "install.packages(c('readxl', 'ggplot2', 'ggalluvial', 'svglite'), repos='https://cloud.r-project.org')"
+```
+
+To verify the installation, run:
+
+```bash
+Rscript -e "library(readxl); library(ggplot2); library(ggalluvial); library(svglite)"
+```
+
+If this completes without errors, all required packages are available.
+
+The Figure 2 scripts can then be executed using the commands in the following section.
 
 The assessment projects use Excel workbooks in `data/`. They currently require `PROCARE_INPUT_FILE` to identify the workbook. The commands below work in **Windows Command Prompt**, starting from the repository root. On Linux/macOS use `export PROCARE_INPUT_FILE=...` and `export PROCARE_OUTPUT_DIR=...` instead of `set`.
 
