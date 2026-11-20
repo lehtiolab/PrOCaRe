@@ -1,5 +1,5 @@
 # Run from the project folder, or use run_all.R.
-source('R/common.R')
+source(file.path(project_dir, 'R', 'common.R'), local = TRUE)
 # Two-sided Wilson score 95% confidence intervals without continuity correction.
 # Sensitivity denominator: adjudicated eligible publications (TP + FN).
 # Specificity denominator: adjudicated ineligible publications (TN + FP).
