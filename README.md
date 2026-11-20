@@ -30,7 +30,7 @@ PrOCaRe/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── data/                                # Input TSV and Excel files
+├── data/                                # Input TSV and Excel files (see below)
 │   ├── aggreg_data_V6.tsv
 │   ├── PrOCaRe_per-manuscript_assessment.xlsx
 │   ├── PrOCaRe_per-field_assessment.xlsx
@@ -75,7 +75,8 @@ The following input files are provided in `data/`:
 | `PrOCaRe_AE_canonical_mapping.tsv` | Harmonization of adverse-event descriptions into standardized terms. |
 | `PrOCaRe_anticancer_combination_approval_FDA_or_EMA.tsv` | EMA/FDA approval status of anticancer drug combinations. |
 | `PrOCaRe_per-manuscript_assessment.xlsx` | Reviewed publication-level classification and adjudication input for Figure 2A. |
-| `PrOCaRe_per-field_assessment.xlsx` | Reviewed per-variable extraction and adjudication input for Figures 2B–C. |
+| `PrOCaRe_per-field_assessment.xlsx` | Reviewed per-variable extraction and adjudication input for Figures 2B-C. |
+| `whole_manuscript_extraction_audit.xlsx` | Whole-manuscript extraction audit, used for Figure 2A. |
 
 ## Getting the repository
 
@@ -163,7 +164,7 @@ Rscript scripts\figure2\per-manuscript\run_all.R
 
 See `scripts/figure2/per-manuscript/README.md` for input validation and output details.
 
-### Figures 2B–C — Per-variable curation and accuracy
+### Figures 2B-C — Per-variable curation and accuracy
 
 ```cmd
 Rscript scripts\figure2\per-field\run_all.R
