@@ -45,16 +45,16 @@ The following files are provided in `data/`:
 
 ## Python analyses (Jupyter notebooks)
 
-| Notebook | Analysis |
+| Notebook | Part of manuscript |
 | --- | --- |
-| `PAPER_F1_corpus_numbers.ipynb` | Publication corpus and DOI counts. |
-| `PAPER_F3_cohort_descriptives.ipynb` | Cohort descriptives, temporal trends, rarity scenarios, and outcomes. |
-| `PAPER_F4_procare_rarity.ipynb` | Cancer and biomarker rarity, regulatory approvals, and adverse-event analyses. |
-| `PAPER_Supp_Figure_pancancer.ipynb` | Pan-cancer consistency analysis and supplementary figure. |
-| `PAPER_Supp_table_other_markers.ipynb` | Additional molecular markers, including PD-L1, MSI, and TMB. |
-| `PAPER_Supp_Table_outcome_per_biomarker_type.ipynb` | Treatment outcomes grouped by biomarker type. |
-| `PAPER_Supp_Table_therapy_line.ipynb` | Treatment-line analyses. |
-| `PAPER_Supp_Table_toxicity_associations.ipynb` | Toxicity association analyses. |
+| `PAPER_F1_corpus_numbers.ipynb` | Figure 1 |
+| `PAPER_F3_cohort_descriptives.ipynb` | Figure 3 |
+| `PAPER_F4_procare_rarity.ipynb` | Figure 4 |
+| `PAPER_Supp_Figure_pancancer.ipynb` | Supplementary Figure 1 |
+| `PAPER_Supp_Table_outcome_per_biomarker_type.ipynb` | Supplementary Table 1 |
+| `PAPER_Supp_table_other_markers.ipynb` | Supplementary Table 2 |
+| `PAPER_Supp_Table_therapy_line.ipynb` | Supplementary Table 3 |
+| `PAPER_Supp_Table_toxicity_associations.ipynb` | Supplementary Table 4 |
 
 ### Requirements and installation
 
