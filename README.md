@@ -1,4 +1,4 @@
-# PrOCaRe manuscript — reproducing figures and tables
+# PrOCaRe manuscript - reproducing figures and tables
 
 This repository provides analysis code and supporting data for the manuscript describing **PrOCaRe (Precision Oncology Case Reports)**. It is intended to help readers and reviewers inspect and reproduce results presented in the manuscript and its supplementary material.
 
