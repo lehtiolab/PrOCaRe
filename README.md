@@ -22,7 +22,7 @@ PrOCaRe/
 │   ├── PAPER_Supp_Table_therapy_line.ipynb
 │   ├── PAPER_Supp_Table_toxicity_associations.ipynb
 │   └── procare_audit_cluster_bootstrap.R
-└── output/               # Generated results (not tracked by Git)
+└── output/               # Generated results (created by the scripts, not tracked by Git)
 ```
 
 ## Supporting data
@@ -115,13 +115,11 @@ Install [R](https://www.r-project.org/) and the packages required by the script.
 install.packages("readxl")
 ```
 
-From the `scripts/` directory, run:
+From the `PrOCaRe/` directory, run:
 
 ```bash
-Rscript procare_audit_cluster_bootstrap.R
+Rscript scripts/procare_audit_cluster_bootstrap.R
 ```
-
-Ensure the script's input paths are relative to the location from which it is run. **Before submission:** check for any additional R package dependencies and document them here.
 
 ## Reproducibility notes
 
