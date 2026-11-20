@@ -73,14 +73,14 @@ Create and activate a virtual environment:
 
 ```cmd
 py -3.10 -m venv .venv
-.venv\Scripts\activate
+.\venv\Scripts\activate
 ```
 
 **Linux/macOS:**
 
 ```bash
 python3.10 -m venv .venv
-source .venv/bin/activate
+source ./venv/bin/activate
 ```
 
 Install dependencies:
