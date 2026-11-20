@@ -1,52 +1,22 @@
 # PrOCaRe per-field assessment
 
-## Requirements
+## Requirements and execution
 
-R 4.1 or later, the assessment workbook, and four R packages:
+R 4.1 or later and the R packages `readxl`, `ggplot2`, `ggalluvial`, and `svglite` are required. **RStudio is optional; it is not required to reproduce the manuscript results.**
 
-```r
-install.packages(c("readxl", "ggplot2", "ggalluvial", "svglite"),
-                 repos = "https://cloud.r-project.org")
-```
+For installation instructions and the command to run the analysis from the repository root, follow the [main README — Running Figure 2 analyses (R)](../../../README.md#running-figure-2-analyses-r).
 
-Install once. On macOS, use the available binary packages when offered.
+The standard entry point is `run_all.R`; it locates its input workbook at `data/PrOCaRe_per-field_assessment.xlsx` relative to the repository root and writes results to `output/figure2_fields/`. It does not need any `PROCARE_INPUT_FILE` or `PROCARE_OUTPUT_DIR` settings, and it does not change the working directory. The input workbook is not modified. Running the script again replaces its generated files with the same names.
 
-## Run
-
-1. Extract the ZIP, keeping `run_all.R` and the `R` subfolder together.
-2. In R or RStudio, run:
-
-```r
-Sys.unsetenv(c("PROCARE_OUTPUT_DIR", "PROCARE_MAIN_SHEET",
-               "PROCARE_BOOTSTRAP_REPS", "PROCARE_SEED"))
-Sys.setenv(PROCARE_INPUT_FILE = file.choose()) # Select the Excel workbook.
-source(file.choose())                        # Select the extracted run_all.R.
-```
-
-No working-directory change is required. The workbook may have any filename.
-Results are written to `per_field_assessment` beside the workbook. Subsequent
-runs replace the corresponding result files. The workbook is never modified.
-
-## Configuration
+### Optional analysis settings
 
 | Environment variable | Default / purpose |
 | --- | --- |
-| `PROCARE_INPUT_FILE` | Required: full workbook path, including `.xlsx` |
-| `PROCARE_OUTPUT_DIR` | `per_field_assessment` beside the workbook |
 | `PROCARE_MAIN_SHEET` | `LLM extraction and assessment` |
 | `PROCARE_BOOTSTRAP_REPS` | `10000` (minimum 1000) |
 | `PROCARE_SEED` | `20261118` |
 
-`Sys.setenv()` sets values for the current R session. To retain the input path
-across sessions, add `PROCARE_INPUT_FILE="/full/path/workbook.xlsx"` to the user
-`.Renviron` file and restart R. Do not publish a personal `.Renviron` file.
-To restore an optional default, use `Sys.unsetenv("VARIABLE_NAME")`.
-
-From a terminal with `PROCARE_INPUT_FILE` already set:
-
-```sh
-Rscript /path/to/PrOCaRe_per-field_assessment/run_all.R
-```
+The standard reproducibility run uses these defaults. The main README contains the commands for running the analysis; no environment variables need to be set for that run.
 
 ## Workbook format
 
