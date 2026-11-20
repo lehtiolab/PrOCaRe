@@ -1,4 +1,4 @@
-source('R/common.R')
+source(file.path(project_dir, 'R', 'common.R'), local = TRUE)
 require_packages('ggplot2')
 library(ggplot2)
 category_sheet <- Sys.getenv('PROCARE_CATEGORY_SHEET', unset = 'Adjudication classification')
