@@ -1,4 +1,4 @@
-.venv/
+venv/
 .env
 .ipynb_checkpoints/
 scripts/.ipynb_checkpoints/
@@ -6,4 +6,3 @@ __pycache__/
 
 # Generated analysis outputs
 output/*
-!output/.gitkeep
