@@ -1,6 +1,6 @@
 # PrOCaRe manuscript - reproducing figures and tables
 
-This repository provides analysis code and supporting data for the manuscript describing **PrOCaRe (Precision Oncology Case Reports)**. It is intended to help readers and reviewers inspect and reproduce the results, figures, and supplementary tables.
+This repository provides analysis code and supporting data for the manuscript describing **PrOCaRe (Precision Oncology Case Reports)**. It is intended to help readers and reviewers inspect and reproduce the figures and tables in the manuscript and it supplementary material.
 
 The Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs. **You can inspect these notebooks directly on GitHub without installing Python or JupyterLab.** To rerun the analyses, follow the instructions below.
 
