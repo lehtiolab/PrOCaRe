@@ -12,7 +12,7 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 | Figure 2A | `scripts/figure2/Figure2A_per-manuscript/run_all.R` |
 | Figure 2B | `scripts/figure2/Figure2BC_per-field/run_all.R` |
 | Figure 2C | `scripts/figure2/Figure2BC_per-field/run_all.R` |
-| Figure 2D | `scripts/figure2/Figure2D_procare_audit_cluster_bootstrap.R` |
+| Figure 2D | `scripts/figure2/Figure2D_audit_cluster_bootstrap.R` |
 | Figure 3 | `scripts/Figure3_cohort_descriptives.ipynb` |
 | Figure 4 | `scripts/Figure4_procare_rarity.ipynb` |
 | Supplementary Figure 1 | `scripts/Supp_Figure1_pancancer.ipynb` |
