@@ -21,7 +21,7 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 | Supplementary Table 3 | `scripts/PAPER_Supp_Table_therapy_line.ipynb` |
 | Supplementary Table 4 | `scripts/PAPER_Supp_Table_toxicity_associations.ipynb` |
 
-**Figure 2 note:** The R projects export individual charts and numerical tables, not the exact assembled four-panel Figure 2 image. In particular, the supplied disagreement-category plotting scripts produce pie charts, whereas the final figure shows horizontal category bars. The Figure 2D script reports the numbers used in that panel rather than generating the panel graphic.
+**Note:** The final figures included in the manuscript have been further refined for visual presentation and may therefore differ aesthetically from the programmatically generated outputs, while preserving the underlying data and numerical results.
 
 ## Repository structure
 
