@@ -8,18 +8,18 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 
 | Manuscript result | Analysis script or project |
 | --- | --- |
-| Figure 1 | `scripts/PAPER_F1_corpus_numbers.ipynb` |
-| Figure 2A | `scripts/figure2/per-manuscript/run_all.R` |
-| Figure 2B | `scripts/figure2/per-field/run_all.R` |
-| Figure 2C | `scripts/figure2/per-field/run_all.R` |
-| Figure 2D | `scripts/figure2/procare_audit_cluster_bootstrap.R` |
-| Figure 3 | `scripts/PAPER_F3_cohort_descriptives.ipynb` |
-| Figure 4 | `scripts/PAPER_F4_procare_rarity.ipynb` |
-| Supplementary Figure 1 | `scripts/PAPER_Supp_Figure_pancancer.ipynb` |
-| Supplementary Table 1 | `scripts/PAPER_Supp_Table_outcome_per_biomarker_type.ipynb` |
-| Supplementary Table 2 | `scripts/PAPER_Supp_table_other_markers.ipynb` |
-| Supplementary Table 3 | `scripts/PAPER_Supp_Table_therapy_line.ipynb` |
-| Supplementary Table 4 | `scripts/PAPER_Supp_Table_toxicity_associations.ipynb` |
+| Figure 1 | `scripts/Figure1_corpus_numbers.ipynb` |
+| Figure 2A | `scripts/figure2/Figure2A_per-manuscript/run_all.R` |
+| Figure 2B | `scripts/figure2/Figure2BC_per-field/run_all.R` |
+| Figure 2C | `scripts/figure2/Figure2BC_per-field/run_all.R` |
+| Figure 2D | `scripts/figure2/Figure2D_audit_cluster_bootstrap.R` |
+| Figure 3 | `scripts/Figure3_cohort_descriptives.ipynb` |
+| Figure 4 | `scripts/Figure4_procare_rarity.ipynb` |
+| Supplementary Figure 1 | `scripts/Supp_Figure1_pancancer.ipynb` |
+| Supplementary Table 1 | `scripts/Supp_Table1_outcome_per_biomarker_type.ipynb` |
+| Supplementary Table 2 | `scripts/Supp_Table2_other_markers.ipynb` |
+| Supplementary Table 3 | `scripts/Supp_Table3_therapy_line.ipynb` |
+| Supplementary Table 4 | `scripts/Supp_Table4_toxicity_associations.ipynb` |
 
 **Note:** The final figures included in the manuscript have been further refined for visual presentation and may therefore differ aesthetically from the programmatically generated outputs, while preserving the underlying data and numerical results.
 
@@ -36,21 +36,21 @@ PrOCaRe/
 │   ├── PrOCaRe_per-field_assessment.xlsx
 │   └── ... other input files
 ├── scripts/
-│   ├── PAPER_F1_corpus_numbers.ipynb
-│   ├── PAPER_F3_cohort_descriptives.ipynb
-│   ├── PAPER_F4_procare_rarity.ipynb
-│   ├── PAPER_Supp_Figure_pancancer.ipynb
-│   ├── PAPER_Supp_table_other_markers.ipynb
-│   ├── PAPER_Supp_Table_outcome_per_biomarker_type.ipynb
-│   ├── PAPER_Supp_Table_therapy_line.ipynb
-│   ├── PAPER_Supp_Table_toxicity_associations.ipynb
+│   ├── Figure1_corpus_numbers.ipynb
+│   ├── Figure3_cohort_descriptives.ipynb
+│   ├── Figure4_procare_rarity.ipynb
+│   ├── Supp_Figure1_pancancer.ipynb
+│   ├── Supp_Table1_outcome_per_biomarker_type.ipynb
+│   ├── Supp_Table2_other_markers.ipynb
+│   ├── Supp_Table3_therapy_line.ipynb
+│   ├── Supp_Table4_toxicity_associations.ipynb
 │   └── figure2/
-│       ├── procare_audit_cluster_bootstrap.R
-│       ├── per-manuscript/
+│       ├── Figure2D_audit_cluster_bootstrap.R
+│       ├── Figure2A_per-manuscript/
 │       │   ├── run_all.R
 │       │   ├── README.md
 │       │   └── R/                     # Support scripts
-│       └── per-field/
+│       └── Figure2BC_per-field/
 │           ├── run_all.R
 │           ├── README.md
 │           └── R/                     # Support scripts
@@ -154,28 +154,28 @@ If this completes without errors, all required packages are available.
 
 The Figure 2 scripts can then be executed using the commands in the following section.
 
-### Figure 2A — Manuscript classification
+### Figure 2A: Manuscript classification
 
 ```cmd
-Rscript scripts\figure2\per-manuscript\run_all.R
+Rscript scripts\figure2\Figure2A_per-manuscript\run_all.R
 ```
 
 For workbook validation rules, statistical methods, and output details, see the [Figure 2A README](scripts/figure2/per-manuscript/README.md).
 
-### Figures 2B-C — Per-variable curation and accuracy
+### Figures 2B-C: Per-variable curation and accuracy
 
 ```cmd
-Rscript scripts\figure2\per-field\run_all.R
+Rscript scripts\figure2\Figure2BC_per-field\run_all.R
 ```
 
 For workbook validation rules, the publication-clustered bootstrap and boundary intervals, and output details, see the [Figures 2B–C README](scripts/figure2/per-field/README.md).
 
-### Figure 2D — Source support
+### Figure 2D: Source support
 
 From the repository root, run:
 
 ```bash
-Rscript scripts/figure2/procare_audit_cluster_bootstrap.R
+Rscript scripts/figure2/Figure2D_audit_cluster_bootstrap.R
 ```
 
 The script prints the results; it does not produce the assembled Figure 2D plot.
