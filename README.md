@@ -15,6 +15,7 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 | Figure 2D | `scripts/figure2/Figure2D_audit_cluster_bootstrap.R` |
 | Figure 3 | `scripts/Figure3_cohort_descriptives.ipynb` |
 | Figure 4 | `scripts/Figure4_procare_rarity.ipynb` |
+| Figure 5 | `scripts/Figure5_manual_vs_procare.ipynb` |
 | Supplementary Figure 1 | `scripts/Supp_Figure1_pancancer.ipynb` |
 | Supplementary Table 1 | `scripts/Supp_Table1_outcome_per_biomarker_type.ipynb` |
 | Supplementary Table 2 | `scripts/Supp_Table2_other_markers.ipynb` |
@@ -39,6 +40,7 @@ PrOCaRe/
 │   ├── Figure1_corpus_numbers.ipynb
 │   ├── Figure3_cohort_descriptives.ipynb
 │   ├── Figure4_procare_rarity.ipynb
+│   ├── Figure5_manual_vs_procare.ipynb
 │   ├── Supp_Figure1_pancancer.ipynb
 │   ├── Supp_Table1_outcome_per_biomarker_type.ipynb
 │   ├── Supp_Table2_other_markers.ipynb
@@ -77,6 +79,7 @@ The following input files are provided in `data/`:
 | `PrOCaRe_per-manuscript_assessment.xlsx` | Reviewed publication-level classification and adjudication input for Figure 2A. |
 | `PrOCaRe_per-field_assessment.xlsx` | Reviewed per-variable extraction and adjudication input for Figures 2B-C. |
 | `whole_manuscript_extraction_audit.xlsx` | Whole-manuscript extraction audit, used for Figure 2A. |
+| `survey_results.tsv` | xxx |
 
 ## Getting the repository
 
