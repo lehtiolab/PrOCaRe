@@ -79,7 +79,7 @@ The following input files are provided in `data/`:
 | `PrOCaRe_per-manuscript_assessment.xlsx` | Reviewed publication-level classification and adjudication input for Figure 2A. |
 | `PrOCaRe_per-field_assessment.xlsx` | Reviewed per-variable extraction and adjudication input for Figures 2B-C. |
 | `whole_manuscript_extraction_audit.xlsx` | Whole-manuscript extraction audit, used for Figure 2A. |
-| `survey_results.tsv` | xxx |
+| `survey_results.tsv` | Participant-level results of the PrOCaRe website evaluation |
 
 ## Getting the repository
 
