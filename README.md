@@ -15,7 +15,7 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 | Figure 2D | `scripts/figure2/Figure2D_audit_cluster_bootstrap.R` |
 | Figure 3 | `scripts/Figure3_cohort_descriptives.ipynb` |
 | Figure 4 | `scripts/Figure4_procare_rarity.ipynb` |
-| Figure 5 | `scripts/Figure5_manual_vs_procare.ipynb` |
+| Figure 5B | `scripts/Figure5_manual_vs_procare.ipynb` |
 | Supplementary Figure 1 | `scripts/Supp_Figure1_pancancer.ipynb` |
 | Supplementary Table 1 | `scripts/Supp_Table1_outcome_per_biomarker_type.ipynb` |
 | Supplementary Table 2 | `scripts/Supp_Table2_other_markers.ipynb` |
@@ -78,7 +78,7 @@ The following input files are provided in `data/`:
 | `PrOCaRe_anticancer_combination_approval_FDA_or_EMA.tsv` | EMA/FDA approval status of anticancer drug combinations. |
 | `PrOCaRe_per-manuscript_assessment.xlsx` | Reviewed publication-level classification and adjudication input for Figure 2A. |
 | `PrOCaRe_per-field_assessment.xlsx` | Reviewed per-variable extraction and adjudication input for Figures 2B-C. |
-| `whole_manuscript_extraction_audit.xlsx` | Whole-manuscript extraction audit, used for Figure 2A. |
+| `whole_manuscript_extraction_audit.xlsx` | Whole-manuscript extraction audit, used for Figure 2D. |
 | `survey_results.tsv` | Participant-level results of the PrOCaRe website evaluation |
 
 ## Getting the repository
@@ -92,7 +92,7 @@ cd PrOCaRe
 
 Alternatively, download the ZIP archive from GitHub and extract it.
 
-## Running analyses for Figures 1, 3, 4 and supplementary results (Python/Jupyter)
+## Running analyses for Figures 1, 3, 4, 5, and supplementary results (Python/Jupyter)
 
 ### Requirements
 
@@ -163,7 +163,7 @@ The Figure 2 scripts can then be executed using the commands in the following se
 Rscript scripts\figure2\Figure2A_per-manuscript\run_all.R
 ```
 
-For workbook validation rules, statistical methods, and output details, see the [Figure 2A README](scripts/figure2/per-manuscript/README.md).
+For workbook validation rules, statistical methods, and output details, see the [Figure 2A README](scripts/figure2/Figure2A_per-manuscript/README.md).
 
 ### Figures 2B-C: Per-variable curation and accuracy
 
@@ -171,7 +171,7 @@ For workbook validation rules, statistical methods, and output details, see the 
 Rscript scripts\figure2\Figure2BC_per-field\run_all.R
 ```
 
-For workbook validation rules, the publication-clustered bootstrap and boundary intervals, and output details, see the [Figures 2B–C README](scripts/figure2/per-field/README.md).
+For workbook validation rules, the publication-clustered bootstrap and boundary intervals, and output details, see the [Figures 2B–C README](scripts/figure2/Figure2BC_per-field/README.md).
 
 ### Figure 2D: Source support
 
