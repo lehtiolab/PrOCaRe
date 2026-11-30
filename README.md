@@ -4,11 +4,11 @@ This repository provides analysis code and supporting data for the manuscript
 
 *Transforming the Precision Oncology Case Report Literature into Structured Clinical Evidence using Large Language Models*
 
-by Maximilian Kordes, Rodrigo Dienstmann, Laura Gheorghe, Ali Razzak, Caroline Wåhlgren, Markus Jonsson, Dmitrii Rudakovskii, Oscar Wiklander, Janne Lehtiö, David Tamborero
+by Maximilian Kordes, Rodrigo Dienstmann, Laura Gheorghe, Ali Razzak, Caroline Wåhlgren, Markus Jonsson, Dmitrii Rudakovskii, Oscar Wiklander, Janne Lehtiö, and David Tamborero.
 
 ---
 
-It is intended to help readers and reviewers inspect and reproduce results presented in the manuscript and its supplementary material.
+This repository is intended to help readers and reviewers inspect and reproduce results presented in the manuscript and its supplementary material.
 
 Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs. **The notebooks can be viewed directly on GitHub without installing Python or JupyterLab.** To rerun them, follow the instructions below. Analyses associated with Figure 2 are provided as R scripts.
 
@@ -37,37 +37,16 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 ```text
 PrOCaRe/
 ├── README.md
-├── requirements.txt
+├── requirements.txt  # Required Python packages for running the Python files
 ├── .gitignore
-├── data/                                # Input TSV and Excel files (see below)
-│   ├── aggreg_data_V6.tsv
-│   ├── PrOCaRe_per-manuscript_assessment.xlsx
-│   ├── PrOCaRe_per-field_assessment.xlsx
-│   └── ... other input files
-├── scripts/
-│   ├── Figure1_corpus_numbers.ipynb
-│   ├── Figure3_cohort_descriptives.ipynb
-│   ├── Figure4_procare_rarity.ipynb
-│   ├── Figure5_manual_vs_procare.ipynb
-│   ├── Supp_Figure1_pancancer.ipynb
-│   ├── Supp_Table1_outcome_per_biomarker_type.ipynb
-│   ├── Supp_Table2_other_markers.ipynb
-│   ├── Supp_Table3_therapy_line.ipynb
-│   ├── Supp_Table4_toxicity_associations.ipynb
-│   └── figure2/
-│       ├── Figure2D_audit_cluster_bootstrap.R
-│       ├── Figure2A_per-manuscript/
-│       │   ├── run_all.R
-│       │   ├── README.md
-│       │   └── R/                     # Support scripts
-│       └── Figure2BC_per-field/
-│           ├── run_all.R
-│           ├── README.md
-│           └── R/                     # Support scripts
-└── output/                            # Generated results (not tracked by Git)
+├── data/             # Data files serving as input for the Python and R scripts
+├── supp_files/
+├── scripts/          # Python files for Figures 1, 3, 4, 5, and supplementary Figures/Tables
+│   └── figure2/      # R-scripts for Figure 2
+└── output/           # Generated results (not tracked by Git)
 ```
 
-## Supporting data
+## Data files
 
 The following input files are provided in `data/`:
 
