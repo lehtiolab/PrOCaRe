@@ -1,6 +1,6 @@
 # PrOCaRe manuscript - reproducing figures and tables
 
-This repository provides analysis code and supporting data for the manuscript 
+This repository provides analysis code, supporting data and the Supplementary Files for the manuscript
 
 *Transforming the Precision Oncology Case Report Literature into Structured Clinical Evidence using Large Language Models*
 
@@ -8,7 +8,7 @@ by Maximilian Kordes, Rodrigo Dienstmann, Laura Gheorghe, Ali Razzak, Caroline W
 
 ---
 
-This repository is intended to help readers and reviewers inspect and reproduce results presented in the manuscript and its supplementary material.
+This repository is intended to provide readers and reviewers with access to the Supplementary Files cited in the manuscript  and reproduce results presented in the manuscript and its supplementary material.
 
 Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs. **The notebooks can be viewed directly on GitHub without installing Python or JupyterLab.** To rerun them, follow the instructions below. Analyses associated with Figure 2 are provided as R scripts.
 
