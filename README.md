@@ -40,7 +40,7 @@ PrOCaRe/
 ├── requirements.txt  # Required Python packages for running the Python files
 ├── .gitignore
 ├── data/             # Data files serving as input for the Python and R scripts
-├── supp_files/
+├── supp_files/       # Supplementary files
 ├── scripts/          # Python files for Figures 1, 3, 4, 5, and supplementary Figures/Tables
 │   └── figure2/      # R-scripts for Figure 2
 └── output/           # Generated results (not tracked by Git)
