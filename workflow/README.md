@@ -1,3 +1,9 @@
+The `workflow/` directory contains files necessary to run the workflow on a small subset of the pdf-manuscripts.
+
+## Requirements
+
+Python 3.10+
+
 ## Description of files under `workflow/`
 
 | File name | Description |
