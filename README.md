@@ -8,7 +8,7 @@ by Maximilian Kordes, Rodrigo Dienstmann, Laura Gheorghe, Ali Razzak, Caroline W
 
 ---
 
-This repository is intended to provide readers and reviewers with access to the Supplementary Files cited in the manuscript  and reproduce results presented in the manuscript and its supplementary material.
+This repository is intended to provide readers and reviewers with access to the Supplementary Files cited in the manuscript and reproduce results presented in the manuscript and its supplementary material.
 
 Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs. **The notebooks can be viewed directly on GitHub without installing Python or JupyterLab.** To rerun them, follow the instructions below. Analyses associated with Figure 2 are provided as R scripts.
 
@@ -37,12 +37,13 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 ```text
 PrOCaRe/
 ├── README.md
-├── requirements.txt  # Required Python packages for running the Python files
+├── requirements.txt  # Python packages for running the notebooks
 ├── .gitignore
+├── README_Linux.md    # Linux setup and execution instructions
 ├── data/             # Data files serving as input for the Python and R scripts
 ├── supp_files/       # Supplementary files
-├── scripts/          # Python files for Figures 1, 3, 4, 5, and supplementary Figures/Tables
-│   └── figure2/      # R-scripts for Figure 2
+├── scripts/          # Jupyter notebooks for Figures 1, 3, 4, 5 and supplementary results
+│   └── figure2/      # R scripts for Figure 2
 └── output/           # Generated results (not tracked by Git)
 ```
 
@@ -66,109 +67,92 @@ The following input files are provided in `data/`:
 | `PrOCaRe_per-manuscript_assessment.xlsx` | Reviewed publication-level classification and adjudication input for Figure 2A. |
 | `PrOCaRe_per-field_assessment.xlsx` | Reviewed per-variable extraction and adjudication input for Figures 2B-C. |
 | `whole_manuscript_extraction_audit.xlsx` | Whole-manuscript extraction audit, used for Figure 2D. |
-| `PrOCaRe_website_evaluation.tsv` | Participant-level results of the PrOCaRe website evaluation |
+| `PrOCaRe_website_evaluation.tsv` | Participant- and clinical-case-level results of the PrOCaRe website evaluation, used for Figure 5B. |
 
-## Getting the repository
+## Running the analyses on Windows (Command Prompt)
 
-For a public repository, clone using HTTPS (no SSH key setup needed):
+These instructions are for **Windows `cmd.exe`**. **To run on Linux (tested on Debian 12), [click here for the Linux instructions](README_Linux.md).** All commands below should be run from the repository root unless stated otherwise.
 
-```bash
+### Step 1: Get the repository
+
+Install Git if necessary, open Command Prompt, and run:
+
+```cmd
 git clone https://github.com/lehtiolab/PrOCaRe.git
 cd PrOCaRe
 ```
 
-Alternatively, download the ZIP archive from GitHub and extract it.
+Alternatively, download the repository ZIP from GitHub, extract it, and open Command Prompt in the extracted `PrOCaRe` directory. A GitHub account or SSH key is not needed to clone a public repository over HTTPS.
 
-## Running analyses for Figures 1, 3, 4, 5, and supplementary results (Python/Jupyter)
+### Step 2: Run Figures 1, 3, 4, 5B and supplementary analyses (Python/Jupyter)
 
-### Requirements
+The notebooks were developed using **Python 3.10.12** and **JupyterLab 4.3.5**. The Python package versions are listed in `requirements.txt`. Install Python 3.10 if necessary; ensure the Windows Python launcher (`py`) is available.
 
-The notebooks were developed using **Python 3.10.12** and **JupyterLab 4.3.5**. Required package versions are listed in `requirements.txt`.
-
-Create and activate a virtual environment in the repository root:
-
-**Windows (Command Prompt):**
+Create and activate a virtual environment:
 
 ```cmd
 py -3.10 -m venv venv
 venv\Scripts\activate
 ```
 
-**Linux/macOS:**
-
-```bash
-python3.10 -m venv venv
-source venv/bin/activate
-```
-
 Install packages and launch JupyterLab:
 
-```bash
+```cmd
 python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
 
-Navigate to `scripts/` in JupyterLab, open the notebook for the desired figure/table, select the kernel associated with the virtual environment, then choose **Kernel → Restart Kernel and Run All Cells**.
+JupyterLab will normally open in a browser. Navigate to `scripts/`, open the notebook associated with the desired figure or table in the mapping above, select the kernel from the virtual environment, and choose **Kernel → Restart Kernel and Run All Cells**.
 
-The notebooks assume the working directory is `scripts/`. For example, they read `../data/aggreg_data_V6.tsv` and write outputs to `../output/` where configured. Saved outputs can also be inspected directly on GitHub without rerunning the notebooks.
+The notebooks assume their working directory is `scripts/` (for example, `../data/aggreg_data_V6.tsv` for inputs and `../output/` for generated results). They also include saved outputs that can be inspected on GitHub without running JupyterLab.
 
-## Running Figure 2 analyses (R)
+When finished, save any changes and stop JupyterLab with **Ctrl+C** in the Command Prompt where it was launched. To leave the virtual environment, run `deactivate`.
 
-### Installing R and required packages
+### Step 3: Run Figure 2 (R)
 
-The analyses for Figure 2 are implemented in R. The assessment projects require **R 4.1 or later**; the source-support script was tested with **R 4.6.2**.
+Install [R](https://www.r-project.org/) if needed. The Figure 2 assessment projects require **R 4.1 or later**; the source-support script was tested with **R 4.6.2**. The Python virtual environment is not used for R.
 
-1. Download and install R from https://www.r-project.org/ if it is not already installed.
-2. Open a terminal (Windows Command Prompt, PowerShell, or a Linux/macOS terminal).
-3. Install the required R packages using the following command:
+Install the required R packages (once per R installation) directly from Command Prompt:
 
-```bash
+```cmd
 Rscript -e "install.packages(c('readxl', 'ggplot2', 'ggalluvial', 'svglite'), repos='https://cloud.r-project.org')"
 ```
 
-This installs the packages from CRAN (the Comprehensive R Archive Network). Installation is only required once.
+If Windows cannot find `Rscript`, replace `Rscript` in these commands with the full path to `Rscript.exe`; for example, `"C:\R-4.6.2\bin\Rscript.exe"`.
 
-**Note:** The command assumes that `Rscript` is available on your system's `PATH`. On Windows, if the command is not recognized, use the full path to `Rscript.exe` in your R installation directory, for example:
+Verify the packages:
 
 ```cmd
-"C:\R-4.6.2\bin\Rscript.exe" -e "install.packages(c('readxl', 'ggplot2', 'ggalluvial', 'svglite'), repos='https://cloud.r-project.org')"
-```
-
-To verify the installation, run:
-
-```bash
 Rscript -e "library(readxl); library(ggplot2); library(ggalluvial); library(svglite)"
 ```
 
-If this completes without errors, all required packages are available.
+No output and no error indicate that the packages loaded successfully.
 
-The Figure 2 scripts can then be executed using the commands in the following section.
+Run the three Figure 2 analyses from the **repository root**:
 
-### Figure 2A: Manuscript classification
+**Figure 2A — manuscript classification**
 
 ```cmd
 Rscript scripts\figure2\Figure2A_per-manuscript\run_all.R
 ```
 
-For workbook validation rules, statistical methods, and output details, see the [Figure 2A README](scripts/figure2/Figure2A_per-manuscript/README.md).
+For workbook validation rules, statistics, and output details, see the [Figure 2A project README](scripts/figure2/Figure2A_per-manuscript/README.md).
 
-### Figures 2B-C: Per-variable curation and accuracy
+**Figures 2B–C — per-variable curation and accuracy**
 
 ```cmd
 Rscript scripts\figure2\Figure2BC_per-field\run_all.R
 ```
 
-For workbook validation rules, the publication-clustered bootstrap and boundary intervals, and output details, see the [Figures 2B–C README](scripts/figure2/Figure2BC_per-field/README.md).
+For workbook validation rules, publication-clustered bootstrap, boundary intervals, and output details, see the [Figures 2B–C project README](scripts/figure2/Figure2BC_per-field/README.md).
 
-### Figure 2D: Source support
+**Figure 2D — source support**
 
-From the repository root, run:
-
-```bash
-Rscript scripts/figure2/Figure2D_audit_cluster_bootstrap.R
+```cmd
+Rscript scripts\figure2\Figure2D_audit_cluster_bootstrap.R
 ```
 
-The script prints the results; it does not produce the assembled Figure 2D plot.
+The Figure 2D script prints its numerical results; it does not generate the assembled panel graphic. The Figure 2A and Figures 2B–C projects write output files under `output/`.
 
 ## Reproducibility notes
 
