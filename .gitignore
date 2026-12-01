@@ -1,8 +1,12 @@
-venv/
-.env
-.ipynb_checkpoints/
-scripts/.ipynb_checkpoints/
-__pycache__/
+manuscript/venv/
+manuscript/.env
+manuscript/.ipynb_checkpoints/
+manuscript/scripts/.ipynb_checkpoints/
+manuscript/__pycache__/
 
 # Generated analysis outputs
-output/*
+manuscript/output/*
+
+workflow/venv/
+workflow/.env
+workflow/__pycache__/
