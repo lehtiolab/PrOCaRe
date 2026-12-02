@@ -1,0 +1,891 @@
+level_1	level_2	level_3	level_4	level_5	level_6	level_7	metamaintype
+Adrenal Gland							Adrenal Gland Cancer
+Adrenal Gland	Adrenocortical Adenoma						Adrenocortical Adenoma
+Adrenal Gland	Adrenocortical Carcinoma						Adrenocortical Carcinoma
+Adrenal Gland	Pheochromocytoma						Pheochromocytoma
+Ampulla of Vater							Ampullary Carcinoma
+Ampulla of Vater	Ampullary Carcinoma						Ampullary Cancer
+Ampulla of Vater	Ampullary Carcinoma	Intestinal Ampullary Carcinoma					Ampullary Cancer
+Ampulla of Vater	Ampullary Carcinoma	Mixed Ampullary Carcinoma					Ampullary Cancer
+Ampulla of Vater	Ampullary Carcinoma	Pancreatobiliary Ampullary Carcinoma					Ampullary Cancer
+Biliary Tract							Biliary Tract Cancer
+Biliary Tract	Intracholecystic Papillary Neoplasm						Hepatobiliary Cancer
+Biliary Tract	Intracholecystic Papillary Neoplasm	Gallbladder Cancer					Hepatobiliary Cancer
+Biliary Tract	Intracholecystic Papillary Neoplasm	Gallbladder Cancer	Adenosquamous Carcinoma of the Gallbladder				Hepatobiliary Cancer
+Biliary Tract	Intracholecystic Papillary Neoplasm	Gallbladder Cancer	Gallbladder Adenocarcinoma, NOS				Hepatobiliary Cancer
+Biliary Tract	Intracholecystic Papillary Neoplasm	Gallbladder Cancer	Small Cell Gallbladder Carcinoma				Hepatobiliary Cancer
+Biliary Tract	Intraductal Papillary Neoplasm of the Bile Duct						Hepatobiliary Cancer
+Biliary Tract	Intraductal Papillary Neoplasm of the Bile Duct	Cholangiocarcinoma					Hepatobiliary Cancer
+Biliary Tract	Intraductal Papillary Neoplasm of the Bile Duct	Cholangiocarcinoma	Extrahepatic Cholangiocarcinoma				Hepatobiliary Cancer
+Biliary Tract	Intraductal Papillary Neoplasm of the Bile Duct	Cholangiocarcinoma	Intrahepatic Cholangiocarcinoma				Hepatobiliary Cancer
+Biliary Tract	Intraductal Papillary Neoplasm of the Bile Duct	Cholangiocarcinoma	Perihilar Cholangiocarcinoma				Hepatobiliary Cancer
+Bladder/Urinary Tract							Bladder/Urinary Tract Cancer
+Bladder/Urinary Tract	Bladder Adenocarcinoma						Bladder Cancer
+Bladder/Urinary Tract	Bladder Squamous Cell Carcinoma						Bladder Cancer
+Bladder/Urinary Tract	Bladder Urothelial Carcinoma						Bladder Cancer
+Bladder/Urinary Tract	Inflammatory Myofibroblastic Bladder Tumor						Bladder Cancer
+Bladder/Urinary Tract	Inverted Urothelial Papilloma						Bladder Cancer
+Bladder/Urinary Tract	Mucosal Melanoma of the Urethra						Melanoma
+Bladder/Urinary Tract	Plasmacytoid/Signet Ring Cell Bladder Carcinoma						Bladder Cancer
+Bladder/Urinary Tract	Sarcomatoid Carcinoma of the Urinary Bladder						Bladder Cancer
+Bladder/Urinary Tract	Small Cell Bladder Cancer						Bladder Cancer
+Bladder/Urinary Tract	Upper Tract Urothelial Carcinoma						Bladder Cancer
+Bladder/Urinary Tract	Urachal Carcinoma						Bladder Cancer
+Bladder/Urinary Tract	Urachal Carcinoma	Urachal Adenocarcinoma					Bladder Cancer
+Bladder/Urinary Tract	Urethral Cancer						Bladder Cancer
+Bladder/Urinary Tract	Urethral Cancer	Urethral Adenocarcinoma					Bladder Cancer
+Bladder/Urinary Tract	Urethral Cancer	Urethral Squamous Cell Carcinoma					Bladder Cancer
+Bladder/Urinary Tract	Urethral Cancer	Urethral Urothelial Carcinoma					Bladder Cancer
+Bladder/Urinary Tract	Urothelial Papilloma						Bladder Cancer
+Bone							Bone Cancer
+Bone	Adamantinoma						Bone Cancer
+Bone	Chondroblastoma						Bone Cancer
+Bone	Chondrosarcoma						Bone Cancer
+Bone	Chondrosarcoma	Dedifferentiated Chondrosarcoma					Bone Cancer
+Bone	Chondrosarcoma	Extraskeletal Myxoid Chondrosarcoma					Bone Cancer
+Bone	Chondrosarcoma	Mesenchymal Chondrosarcoma					Bone Cancer
+Bone	Chondrosarcoma	Myxoid Chondrosarcoma					Bone Cancer
+Bone	Chordoma						Bone Cancer
+Bone	Chordoma	Conventional Type Chordoma					Bone Cancer
+Bone	Chordoma	Dedifferentiated Chordoma					Bone Cancer
+Bone	Ewing Sarcoma						Bone Cancer
+Bone	Giant Cell Tumor of Bone						Bone Cancer
+Bone	Osteosarcoma						Bone Cancer
+Bone	Osteosarcoma	Chondroblastic Osteosarcoma					Bone Cancer
+Bone	Osteosarcoma	Fibroblastic Osteosarcoma					Bone Cancer
+Bone	Osteosarcoma	High-Grade Surface Osteosarcoma					Bone Cancer
+Bone	Osteosarcoma	Low-Grade Central Osteosarcoma					Bone Cancer
+Bone	Osteosarcoma	Osteoblastic Osteosarcoma					Bone Cancer
+Bone	Osteosarcoma	Parosteal Osteosarcoma					Bone Cancer
+Bone	Osteosarcoma	Periosteal Osteosarcoma					Bone Cancer
+Bone	Osteosarcoma	Secondary Osteosarcoma					Bone Cancer
+Bone	Osteosarcoma	Small Cell Osteosarcoma					Bone Cancer
+Bone	Osteosarcoma	Telangiectatic Osteosarcoma					Bone Cancer
+Bowel							Bowel Cancer
+Bowel	Anal Gland Adenocarcinoma						Anal Cancer
+Bowel	Anal Squamous Cell Carcinoma						Anal Cancer
+Bowel	Anorectal Mucosal Melanoma						Melanoma
+Bowel	Appendiceal Adenocarcinoma						Appendiceal Cancer
+Bowel	Appendiceal Adenocarcinoma	Colonic Type Adenocarcinoma of the Appendix					Appendiceal Cancer
+Bowel	Appendiceal Adenocarcinoma	Goblet Cell Adenocarcinoma of the Appendix					Appendiceal Cancer
+Bowel	Appendiceal Adenocarcinoma	Mucinous Adenocarcinoma of the Appendix					Appendiceal Cancer
+Bowel	Appendiceal Adenocarcinoma	Signet Ring Cell Type of the Appendix					Appendiceal Cancer
+Bowel	Colorectal Adenocarcinoma						Colorectal Cancer
+Bowel	Colorectal Adenocarcinoma	Colon Adenocarcinoma					Colorectal Cancer
+Bowel	Colorectal Adenocarcinoma	Colon Adenocarcinoma In Situ					Colorectal Cancer
+Bowel	Colorectal Adenocarcinoma	Mucinous Adenocarcinoma of the Colon and Rectum					Colorectal Cancer
+Bowel	Colorectal Adenocarcinoma	Rectal Adenocarcinoma					Colorectal Cancer
+Bowel	Colorectal Adenocarcinoma	Signet Ring Cell Adenocarcinoma of the Colon and Rectum					Colorectal Cancer
+Bowel	Gastrointestinal Neuroendocrine Tumors						Gastrointestinal Neuroendocrine Tumor
+Bowel	Gastrointestinal Neuroendocrine Tumors	High-Grade Neuroendocrine Carcinoma of the Colon and Rectum					Gastrointestinal Neuroendocrine Tumor
+Bowel	Gastrointestinal Neuroendocrine Tumors	Small Bowel Well-Differentiated Neuroendocrine Tumor					Gastrointestinal Neuroendocrine Tumor
+Bowel	Gastrointestinal Neuroendocrine Tumors	Well-Differentiated Neuroendocrine Tumor of the Appendix					Gastrointestinal Neuroendocrine Tumor
+Bowel	Gastrointestinal Neuroendocrine Tumors	Well-Differentiated Neuroendocrine Tumor of the Rectum					Gastrointestinal Neuroendocrine Tumor
+Bowel	Low-grade Appendiceal Mucinous Neoplasm						Appendiceal Cancer
+Bowel	Medullary Carcinoma of the Colon						Colorectal Cancer
+Bowel	Small Bowel Cancer						Small Bowel Cancer
+Bowel	Small Bowel Cancer	Duodenal Adenocarcinoma					Small Bowel Cancer
+Bowel	Small Intestinal Carcinoma						Small Bowel Cancer
+Bowel	Tubular Adenoma of the Colon						Tubular Adenoma of the Colon
+Breast							Breast Cancer
+Breast	Adenomyoepithelioma of the Breast						Breast Cancer
+Breast	Breast Ductal Carcinoma In Situ						Breast Cancer
+Breast	Breast Ductal Carcinoma In Situ	Paget Disease of the Nipple					Breast Cancer
+Breast	Breast Fibroepithelial Neoplasms						Breast Sarcoma
+Breast	Breast Fibroepithelial Neoplasms	Fibroadenoma					Breast Sarcoma
+Breast	Breast Fibroepithelial Neoplasms	Phyllodes Tumor of the Breast					Breast Sarcoma
+Breast	Breast Fibroepithelial Neoplasms	Phyllodes Tumor of the Breast	Benign Phyllodes Tumor of the Breast				Breast Sarcoma
+Breast	Breast Fibroepithelial Neoplasms	Phyllodes Tumor of the Breast	Borderline Phyllodes Tumor of the Breast				Breast Sarcoma
+Breast	Breast Fibroepithelial Neoplasms	Phyllodes Tumor of the Breast	Malignant Phyllodes Tumor of the Breast				Breast Sarcoma
+Breast	Breast Lobular Carcinoma In Situ						Breast Cancer
+Breast	Breast Neoplasm, NOS						Breast Cancer
+Breast	Breast Sarcoma						Breast Sarcoma
+Breast	Breast Sarcoma	Breast Angiosarcoma					Breast Sarcoma
+Breast	Inflammatory Breast Cancer						Breast Cancer
+Breast	Invasive Breast Carcinoma						Breast Cancer
+Breast	Invasive Breast Carcinoma	Adenoid Cystic Breast Cancer					Breast Cancer
+Breast	Invasive Breast Carcinoma	Breast Carcinoma with Signet Ring					Breast Cancer
+Breast	Invasive Breast Carcinoma	Breast Invasive Cancer, NOS					Breast Cancer
+Breast	Invasive Breast Carcinoma	Breast Invasive Carcinoma, NOS					Breast Cancer
+Breast	Invasive Breast Carcinoma	Breast Invasive Carcinosarcoma, NOS					Breast Cancer
+Breast	Invasive Breast Carcinoma	Breast Invasive Ductal Carcinoma					Breast Cancer
+Breast	Invasive Breast Carcinoma	Breast Invasive Lobular Carcinoma					Breast Cancer
+Breast	Invasive Breast Carcinoma	Breast Invasive Mixed Mucinous Carcinoma					Breast Cancer
+Breast	Invasive Breast Carcinoma	Breast Mixed Ductal and Lobular Carcinoma					Breast Cancer
+Breast	Invasive Breast Carcinoma	Solid Papillary Carcinoma of the Breast					Breast Cancer
+Breast	Juvenile Secretory Carcinoma of the Breast						Breast Cancer
+Breast	Metaplastic Breast Cancer						Breast Cancer
+Breast	Metaplastic Breast Cancer	Epithelial Type Metaplastic Breast Cancer					Breast Cancer
+Breast	Metaplastic Breast Cancer	Epithelial Type Metaplastic Breast Cancer	Metaplastic Adenocarcinoma with Spindle Cell Differentiation				Breast Cancer
+Breast	Metaplastic Breast Cancer	Epithelial Type Metaplastic Breast Cancer	Metaplastic Adenosquamous Carcinoma				Breast Cancer
+Breast	Metaplastic Breast Cancer	Epithelial Type Metaplastic Breast Cancer	Metaplastic Squamous Cell Carcinoma				Breast Cancer
+Breast	Metaplastic Breast Cancer	Mixed Type Metaplastic Breast Cancer					Breast Cancer
+Breast	Metaplastic Breast Cancer	Mixed Type Metaplastic Breast Cancer	Carcinoma with Chondroid Metaplasia				Breast Cancer
+Breast	Metaplastic Breast Cancer	Mixed Type Metaplastic Breast Cancer	Carcinoma with Osseous Metaplasia				Breast Cancer
+Breast	Metaplastic Breast Cancer	Mixed Type Metaplastic Breast Cancer	Metaplastic Carcinosarcoma				Breast Cancer
+CNS/Brain							CNS/Brain Cancer
+CNS/Brain	Choroid Plexus Tumor						Choroid Plexus Tumor
+CNS/Brain	Choroid Plexus Tumor	Atypical Choroid Plexus Papilloma					Choroid Plexus Tumor
+CNS/Brain	Choroid Plexus Tumor	Choroid Plexus Carcinoma					Choroid Plexus Tumor
+CNS/Brain	Choroid Plexus Tumor	Choroid Plexus Papilloma					Choroid Plexus Tumor
+CNS/Brain	Diffuse Glioma						Glioma
+CNS/Brain	Diffuse Glioma	Anaplastic Astrocytoma					Glioma
+CNS/Brain	Diffuse Glioma	Anaplastic Oligoastrocytoma					Glioma
+CNS/Brain	Diffuse Glioma	Anaplastic Oligodendroglioma					Glioma
+CNS/Brain	Diffuse Glioma	Astrocytoma					Glioma
+CNS/Brain	Diffuse Glioma	Diffuse Astrocytoma					Glioma
+CNS/Brain	Diffuse Glioma	Diffuse Intrinsic Pontine Glioma					Glioma
+CNS/Brain	Diffuse Glioma	Glioblastoma					Glioma
+CNS/Brain	Diffuse Glioma	Glioblastoma	Glioblastoma Multiforme				Glioma
+CNS/Brain	Diffuse Glioma	Glioblastoma	Gliosarcoma				Glioma
+CNS/Brain	Diffuse Glioma	Glioblastoma	Small Cell Glioblastoma				Glioma
+CNS/Brain	Diffuse Glioma	Glioma, NOS					Glioma
+CNS/Brain	Diffuse Glioma	High-Grade Glioma, NOS					Glioma
+CNS/Brain	Diffuse Glioma	Oligoastrocytoma					Glioma
+CNS/Brain	Diffuse Glioma	Oligodendroglioma					Glioma
+CNS/Brain	Embryonal Tumor						Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Atypical Teratoid/Rhabdoid Tumor					Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Desmoplastic/Nodular Medulloblastoma					Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Desmoplastic/Nodular Medulloblastoma	Desmoplastic/Nodular Medulloblastoma, NOS				Desmoplastic/Nodular Medulloblastoma
+CNS/Brain	Embryonal Tumor	Desmoplastic/Nodular Medulloblastoma	Desmoplastic/Nodular Medulloblastoma, SHH Subtype				Desmoplastic/Nodular Medulloblastoma
+CNS/Brain	Embryonal Tumor	Embryonal Tumor with Abundant Neuropil and True Rosettes					Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Large Cell/Anaplastic Medulloblastoma					Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Large Cell/Anaplastic Medulloblastoma	Anaplastic Medulloblastoma, NOS				Large Cell/Anaplastic Medulloblastoma
+CNS/Brain	Embryonal Tumor	Large Cell/Anaplastic Medulloblastoma	Anaplastic Medulloblastoma, Non-WNT, Non-SHH				Large Cell/Anaplastic Medulloblastoma
+CNS/Brain	Embryonal Tumor	Large Cell/Anaplastic Medulloblastoma	Anaplastic Medulloblastoma, Non-WNT, Non-SHH	Anaplastic Medulloblastoma, Group 3			Large Cell/Anaplastic Medulloblastoma
+CNS/Brain	Embryonal Tumor	Large Cell/Anaplastic Medulloblastoma	Anaplastic Medulloblastoma, Non-WNT, Non-SHH	Anaplastic Medulloblastoma, Group 4			Large Cell/Anaplastic Medulloblastoma
+CNS/Brain	Embryonal Tumor	Large Cell/Anaplastic Medulloblastoma	Anaplastic Medulloblastoma, SHH Subtype				Large Cell/Anaplastic Medulloblastoma
+CNS/Brain	Embryonal Tumor	Medulloblastoma					Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Medulloblastoma	Medulloblastoma, NOS				Medulloblastoma
+CNS/Brain	Embryonal Tumor	Medulloblastoma	Medulloblastoma, Non-WNT, Non-SHH				Medulloblastoma
+CNS/Brain	Embryonal Tumor	Medulloblastoma	Medulloblastoma, Non-WNT, Non-SHH	Medulloblastoma, Group 3			Medulloblastoma
+CNS/Brain	Embryonal Tumor	Medulloblastoma	Medulloblastoma, Non-WNT, Non-SHH	Medulloblastoma, Group 4			Medulloblastoma
+CNS/Brain	Embryonal Tumor	Medulloblastoma	Medulloblastoma, SHH Subtype				Medulloblastoma
+CNS/Brain	Embryonal Tumor	Medulloblastoma	Medulloblastoma, WNT Subtype				Medulloblastoma
+CNS/Brain	Embryonal Tumor	Medulloblastoma with Extensive Nodularity					Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Medulloblastoma with Extensive Nodularity	Medulloblastoma with Extensive Nodularity, NOS				Medulloblastoma with Extensive Nodularity
+CNS/Brain	Embryonal Tumor	Medulloblastoma with Extensive Nodularity	Medulloblastoma with Extensive Nodularity, SHH Subtype				Medulloblastoma with Extensive Nodularity
+CNS/Brain	Embryonal Tumor	Medulloepithelioma					Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Medullomyoblastoma					Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Melanotic Medulloblastoma					Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Olfactory Neuroblastoma					Embryonal Tumor
+CNS/Brain	Embryonal Tumor	Primitive Neuroectodermal Tumor					Embryonal Tumor
+CNS/Brain	Encapsulated Glioma						Glioma
+CNS/Brain	Encapsulated Glioma	Anaplastic Ganglioglioma					Glioma
+CNS/Brain	Encapsulated Glioma	Anaplastic Pleomorphic Xanthoastrocytoma					Glioma
+CNS/Brain	Encapsulated Glioma	Dysembryoplastic Neuroepithelial Tumor					Glioma
+CNS/Brain	Encapsulated Glioma	Gangliocytoma					Glioma
+CNS/Brain	Encapsulated Glioma	Ganglioglioma					Glioma
+CNS/Brain	Encapsulated Glioma	Low-Grade Glioma, NOS					Glioma
+CNS/Brain	Encapsulated Glioma	Pilocytic Astrocytoma					Glioma
+CNS/Brain	Encapsulated Glioma	Pilomyxoid Astrocytoma					Glioma
+CNS/Brain	Encapsulated Glioma	Pleomorphic Xanthoastrocytoma					Glioma
+CNS/Brain	Ependymomal Tumor						CNS Cancer
+CNS/Brain	Ependymomal Tumor	Anaplastic Ependymoma					CNS Cancer
+CNS/Brain	Ependymomal Tumor	Clear Cell Ependymoma					CNS Cancer
+CNS/Brain	Ependymomal Tumor	Ependymoma					Glioma
+CNS/Brain	Ependymomal Tumor	Myxopapillary Ependymoma					CNS Cancer
+CNS/Brain	Ependymomal Tumor	Subependymoma					CNS Cancer
+CNS/Brain	Germ Cell Tumor, Brain						Germ Cell Tumor
+CNS/Brain	Germ Cell Tumor, Brain	Choriocarcinoma					Germ Cell Tumor
+CNS/Brain	Germ Cell Tumor, Brain	Embryonal Carcinoma					Germ Cell Tumor
+CNS/Brain	Germ Cell Tumor, Brain	Germinoma					Germ Cell Tumor
+CNS/Brain	Germ Cell Tumor, Brain	Immature Teratoma					Germ Cell Tumor
+CNS/Brain	Germ Cell Tumor, Brain	Malignant Teratoma					Germ Cell Tumor
+CNS/Brain	Germ Cell Tumor, Brain	Mature Teratoma					Germ Cell Tumor
+CNS/Brain	Germ Cell Tumor, Brain	Mixed Germ Cell Tumor					Germ Cell Tumor
+CNS/Brain	Germ Cell Tumor, Brain	Yolk Sac Tumor					Germ Cell Tumor
+CNS/Brain	Meningothelial Tumor						CNS Cancer
+CNS/Brain	Meningothelial Tumor	Anaplastic Meningioma					CNS Cancer
+CNS/Brain	Meningothelial Tumor	Atypical Meningioma					CNS Cancer
+CNS/Brain	Meningothelial Tumor	Chordoid Meningioma					CNS Cancer
+CNS/Brain	Meningothelial Tumor	Clear cell Meningioma					CNS Cancer
+CNS/Brain	Meningothelial Tumor	Hemangiopericytoma of the Central Nervous System					CNS Cancer
+CNS/Brain	Meningothelial Tumor	Meningioma					CNS Cancer
+CNS/Brain	Meningothelial Tumor	Papillary Meningioma					CNS Cancer
+CNS/Brain	Meningothelial Tumor	Rhabdoid Meningioma					CNS Cancer
+CNS/Brain	Meningothelial Tumor	Solitary Fibrous Tumor of the Central Nervous System					CNS Cancer
+CNS/Brain	Miscellaneous Brain Tumor						Miscellaneous Brain Tumor
+CNS/Brain	Miscellaneous Brain Tumor	Hemangioblastoma					Miscellaneous Brain Tumor
+CNS/Brain	Miscellaneous Brain Tumor	High-Grade Neuroepithelial Tumor					Miscellaneous Brain Tumor
+CNS/Brain	Miscellaneous Brain Tumor	Low-Grade Neuroepithelial Tumor					Miscellaneous Brain Tumor
+CNS/Brain	Miscellaneous Brain Tumor	Malignant Lymphoma					Miscellaneous Brain Tumor
+CNS/Brain	Miscellaneous Brain Tumor	Malignant Tumor					Miscellaneous Brain Tumor
+CNS/Brain	Miscellaneous Brain Tumor	Mesenchymal Chondrosarcoma of the CNS					Miscellaneous Brain Tumor
+CNS/Brain	Miscellaneous Brain Tumor	Primary Brain Tumor					Miscellaneous Brain Tumor
+CNS/Brain	Miscellaneous Brain Tumor	Primary Neuroepithelial Tumor					Miscellaneous Brain Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor						Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Angiocentric Glioma					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Astroblastoma					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Central Neurocytoma					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Cerebellar Liponeurocytoma					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Chordoid Glioma of the Third Ventricle					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Desmoplastic Infantile Astrocytoma					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Desmoplastic Infantile Ganglioglioma					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Dysplastic Gangliocytoma of the Cerebellum/Lhermitte-Duclos Disease					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Extraventricular Neurocytoma					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Papillary Glioneuronal Tumor					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Miscellaneous Neuroepithelial Tumor	Rosette-forming Glioneuronal Tumor of the Fourth Ventricle					Miscellaneous Neuroepithelial Tumor
+CNS/Brain	Pineal Tumor						Pineal Tumor
+CNS/Brain	Pineal Tumor	Papillary Tumor of the Pineal Region					Pineal Tumor
+CNS/Brain	Pineal Tumor	Pineal Parenchymal Tumor of Intermediate Differentiation					Pineal Tumor
+CNS/Brain	Pineal Tumor	Pineoblastoma					Pineal Tumor
+CNS/Brain	Pineal Tumor	Pineocytoma					Pineal Tumor
+CNS/Brain	Primary CNS Melanocytic Tumors						Primary CNS Melanocytic Tumors
+CNS/Brain	Primary CNS Melanocytic Tumors	Melanocytoma					Melanocytoma
+CNS/Brain	Primary CNS Melanocytic Tumors	Primary CNS Melanoma					Melanoma
+CNS/Brain	Sellar Tumor						Sellar Tumor
+CNS/Brain	Sellar Tumor	Atypical Pituitary Adenoma					Sellar Tumor
+CNS/Brain	Sellar Tumor	Craniopharyngioma, Adamantinomatous Type					Sellar Tumor
+CNS/Brain	Sellar Tumor	Craniopharyngioma, Papillary Type					Sellar Tumor
+CNS/Brain	Sellar Tumor	Granular Cell Tumor					Sellar Tumor
+CNS/Brain	Sellar Tumor	Pituicytoma					Sellar Tumor
+CNS/Brain	Sellar Tumor	Pituitary Adenoma					Sellar Tumor
+CNS/Brain	Sellar Tumor	Pituitary Carcinoma					Sellar Tumor
+CNS/Brain	Sellar Tumor	Spindle Cell Oncocytoma of the Adenohypophysis					Sellar Tumor
+Cervix							Cervical Cancer
+Cervix	Cervical Adenocarcinoma						Cervical Cancer
+Cervix	Cervical Adenocarcinoma	Cervical Clear Cell Carcinoma					Cervical Cancer
+Cervix	Cervical Adenocarcinoma	Cervical Endometrioid Carcinoma					Cervical Cancer
+Cervix	Cervical Adenocarcinoma	Cervical Serous Carcinoma					Cervical Cancer
+Cervix	Cervical Adenocarcinoma	Endocervical Adenocarcinoma					Cervical Cancer
+Cervix	Cervical Adenocarcinoma	Mesonephric Carcinoma					Cervical Cancer
+Cervix	Cervical Adenocarcinoma	Mucinous Carcinoma					Cervical Cancer
+Cervix	Cervical Adenocarcinoma	Mucinous Carcinoma	Gastric Type Mucinous Carcinoma				Cervical Cancer
+Cervix	Cervical Adenocarcinoma	Mucinous Carcinoma	Intestinal Type Mucinous Carcinoma				Cervical Cancer
+Cervix	Cervical Adenocarcinoma	Mucinous Carcinoma	Signet Ring Mucinous Carcinoma				Cervical Cancer
+Cervix	Cervical Adenocarcinoma	Villoglandular Carcinoma					Cervical Cancer
+Cervix	Cervical Adenocarcinoma In Situ						Cervical Cancer
+Cervix	Cervical Adenoid Basal Carcinoma						Cervical Cancer
+Cervix	Cervical Adenoid Cystic Carcinoma						Cervical Cancer
+Cervix	Cervical Adenosquamous Carcinoma						Cervical Cancer
+Cervix	Cervical Leiomyosarcoma						Cervical Cancer
+Cervix	Cervical Neuroendocrine Tumor						Cervical Cancer
+Cervix	Cervical Rhabdomyosarcoma						Cervical Cancer
+Cervix	Cervical Squamous Cell Carcinoma						Cervical Cancer
+Cervix	Glassy Cell Carcinoma of the Cervix						Cervical Cancer
+Cervix	Mixed Cervical Carcinoma						Cervical Cancer
+Cervix	Small Cell Carcinoma of the Cervix						Cervical Cancer
+Cervix	Villoglandular Adenocarcinoma of the Cervix						Cervical Cancer
+Esophagus/Stomach							Esophageal/Stomach Cancer
+Esophagus/Stomach	Esophageal Poorly Differentiated Carcinoma						Esophagogastric Cancer
+Esophagus/Stomach	Esophageal Squamous Cell Carcinoma						Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma						Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Adenocarcinoma of the Gastroesophageal Junction					Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Adenosquamous Carcinoma of the Stomach					Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Esophageal Adenocarcinoma					Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Gastric Remnant Adenocarcinoma					Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Small Cell Carcinoma of the Stomach					Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Stomach Adenocarcinoma					Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Stomach Adenocarcinoma	Diffuse Type Stomach Adenocarcinoma				Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Stomach Adenocarcinoma	Intestinal Type Stomach Adenocarcinoma				Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Stomach Adenocarcinoma	Mucinous Stomach Adenocarcinoma				Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Stomach Adenocarcinoma	Papillary Stomach Adenocarcinoma				Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Stomach Adenocarcinoma	Tubular Stomach Adenocarcinoma				Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Undifferentiated Stomach Adenocarcinoma					Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Undifferentiated Stomach Adenocarcinoma	Poorly Differentiated Carcinoma of the Stomach				Esophagogastric Cancer
+Esophagus/Stomach	Esophagogastric Adenocarcinoma	Undifferentiated Stomach Adenocarcinoma	Signet Ring Cell Carcinoma of the Stomach				Esophagogastric Cancer
+Esophagus/Stomach	Gastrointestinal Neuroendocrine Tumors of the Esophagus/Stomach						Esophagogastric Cancer
+Esophagus/Stomach	Gastrointestinal Neuroendocrine Tumors of the Esophagus/Stomach	High-Grade Neuroendocrine Carcinoma of the Esophagus					Gastrointestinal Neuroendocrine Tumors of the Esophagus/Stomach
+Esophagus/Stomach	Gastrointestinal Neuroendocrine Tumors of the Esophagus/Stomach	High-Grade Neuroendocrine Carcinoma of the Stomach					Gastrointestinal Neuroendocrine Tumors of the Esophagus/Stomach
+Esophagus/Stomach	Gastrointestinal Neuroendocrine Tumors of the Esophagus/Stomach	Well-Differentiated Neuroendocrine Tumors of the Stomach					Gastrointestinal Neuroendocrine Tumor
+Esophagus/Stomach	Mucosal Melanoma of the Esophagus						Melanoma
+Esophagus/Stomach	Smooth Muscle Neoplasm, NOS						Esophagogastric Cancer
+Eye							Eye Cancer
+Eye	Lacrimal Gland Tumor						Lacrimal Gland Tumor
+Eye	Lacrimal Gland Tumor	Adenoid Cystic Carcinoma of the Lacrimal Gland					Lacrimal Gland Tumor
+Eye	Lacrimal Gland Tumor	Squamous Cell Carcinoma of the Lacrimal Gland					Lacrimal Gland Tumor
+Eye	Ocular Melanoma						Melanoma
+Eye	Ocular Melanoma	Conjunctival Melanoma					Melanoma
+Eye	Ocular Melanoma	Uveal Melanoma					Melanoma
+Eye	Retinoblastoma						Retinoblastoma
+Head and Neck							Head and Neck Cancer
+Head and Neck	Head and Neck Carcinoma, Other						Head and Neck Cancer
+Head and Neck	Head and Neck Carcinoma, Other	Adenosquamous Carcinoma of the Tongue					Head and Neck Cancer
+Head and Neck	Head and Neck Carcinoma, Other	Epithelial-Myoepithelial Carcinoma					Head and Neck Cancer
+Head and Neck	Head and Neck Carcinoma, Other	Head and Neck Neuroendocrine Carcinoma					Head and Neck Cancer
+Head and Neck	Head and Neck Carcinoma, Other	NUT Midline Carcinoma of the Head and Neck					Head and Neck Cancer
+Head and Neck	Head and Neck Carcinoma, Other	Odontogenic Carcinoma					Head and Neck Cancer
+Head and Neck	Head and Neck Carcinoma, Other	Odontogenic Carcinoma	Clear Cell Odontogenic Carcinoma				Head and Neck Cancer
+Head and Neck	Head and Neck Carcinoma, Other	Sinonasal Adenocarcinoma					Head and Neck Cancer
+Head and Neck	Head and Neck Carcinoma, Other	Sinonasal Undifferentiated Carcinoma					Head and Neck Cancer
+Head and Neck	Head and Neck Mucosal Melanoma						Melanoma
+Head and Neck	Head and Neck Squamous Cell Carcinoma						Head and Neck Cancer
+Head and Neck	Head and Neck Squamous Cell Carcinoma	Head and Neck Squamous Cell Carcinoma of Unknown Primary					Head and Neck Cancer
+Head and Neck	Head and Neck Squamous Cell Carcinoma	Hypopharynx Squamous Cell Carcinoma					Head and Neck Cancer
+Head and Neck	Head and Neck Squamous Cell Carcinoma	Larynx Squamous Cell Carcinoma					Head and Neck Cancer
+Head and Neck	Head and Neck Squamous Cell Carcinoma	Oral Cavity Squamous Cell Carcinoma					Head and Neck Cancer
+Head and Neck	Head and Neck Squamous Cell Carcinoma	Oropharynx Squamous Cell Carcinoma					Head and Neck Cancer
+Head and Neck	Head and Neck Squamous Cell Carcinoma	Sinonasal Squamous Cell Carcinoma					Head and Neck Cancer
+Head and Neck	Nasopharyngeal Carcinoma						Head and Neck Cancer
+Head and Neck	Parathyroid Cancer						Parathyroid Cancer
+Head and Neck	Parathyroid Cancer	Parathyroid Carcinoma					Parathyroid Cancer
+Head and Neck	Salivary Carcinoma						Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Acinic Cell Carcinoma					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Adenoid Cystic Carcinoma					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Basal Cell Adenocarcinoma					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Carcinoma ex Pleomorphic Adenoma					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Mammary Analogue Secretory Carcinoma of Salivary Gland Origin					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Mucoepidermoid Carcinoma					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Myoepithelial Carcinoma					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Pleomorphic Adenoma					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Polymorphous Adenocarcinoma					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Salivary Adenocarcinoma					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Salivary Carcinoma, Other					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Salivary Duct Carcinoma					Salivary Gland Cancer
+Head and Neck	Salivary Carcinoma	Salivary Gland Oncocytoma					Salivary Gland Cancer
+Head and Neck	Sialoblastoma						Sialoblastoma
+Kidney							Kidney Cancer
+Kidney	Clear Cell Sarcoma of Kidney						Clear Cell Sarcoma of Kidney
+Kidney	Renal Cell Carcinoma						Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	NUTM1 Renal Cell Carcinoma					Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Clear Cell Carcinoma					Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Clear Cell Carcinoma	Renal Clear Cell Carcinoma with Sarcomatoid Features				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma					Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Chromophobe Renal Cell Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Clear Cell Papillary Renal Cell Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Collecting Duct Renal Cell Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	FH-Deficient Renal Cell Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Papillary Renal Cell Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Renal Angiomyolipoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Renal Medullary Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Renal Mucinous Tubular Spindle Cell Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Renal Oncocytoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Renal Small Cell Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Sarcomatoid Renal Cell Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Translocation-Associated Renal Cell Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Cell Carcinoma	Renal Non-Clear Cell Carcinoma	Unclassified Renal Cell Carcinoma				Renal Cell Carcinoma
+Kidney	Renal Neuroendocrine Tumor						Renal Neuroendocrine Tumor
+Kidney	Rhabdoid Cancer						Rhabdoid Cancer
+Kidney	Wilms' Tumor						Wilms Tumor
+Liver							Liver Cancer
+Liver	Fibrolamellar Carcinoma						Hepatobiliary Cancer
+Liver	Hepatoblastoma						Hepatobiliary Cancer
+Liver	Hepatocellular Adenoma						Hepatobiliary Cancer
+Liver	Hepatocellular Carcinoma						Hepatobiliary Cancer
+Liver	Hepatocellular Carcinoma plus Intrahepatic Cholangiocarcinoma						Hepatobiliary Cancer
+Liver	Liver Angiosarcoma						Hepatobiliary Cancer
+Liver	Malignant Nonepithelial Tumor of the Liver						Hepatobiliary Cancer
+Liver	Malignant Rhabdoid Tumor of the Liver						Malignant Rhabdoid Tumor of the Liver
+Liver	Undifferentiated Embryonal Sarcoma of the Liver						Undifferentiated Embryonal Sarcoma of the Liver
+Lung							Lung Cancer
+Lung	Combined Small Cell Lung Carcinoma						Small Cell Lung Cancer
+Lung	Inflammatory Myofibroblastic Lung Tumor						Non-Small Cell Lung Cancer
+Lung	Lung Adenocarcinoma In Situ						Non-Small Cell Lung Cancer
+Lung	Lung Neuroendocrine Tumor						Non-Small Cell Lung Cancer
+Lung	Lung Neuroendocrine Tumor	Atypical Lung Carcinoid					Non-Small Cell Lung Cancer
+Lung	Lung Neuroendocrine Tumor	Large Cell Neuroendocrine Carcinoma					Non-Small Cell Lung Cancer
+Lung	Lung Neuroendocrine Tumor	Lung Carcinoid					Non-Small Cell Lung Cancer
+Lung	Lung Neuroendocrine Tumor	Small Cell Lung Cancer					Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer						Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Ciliated Muconodular Papillary Tumor of the Lung					Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Large Cell Lung Carcinoma					Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Large Cell Lung Carcinoma	Basaloid Large Cell Carcinoma of the Lung				Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Large Cell Lung Carcinoma	Clear Cell Carcinoma of the Lung				Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Large Cell Lung Carcinoma	Giant Cell Carcinoma of the Lung				Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Large Cell Lung Carcinoma	Large Cell Lung Carcinoma With Rhabdoid Phenotype				Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Large Cell Lung Carcinoma	Lymphoepithelioma-like Carcinoma of the Lung				Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Lung Adenocarcinoma					Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Lung Adenosquamous Carcinoma					Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Lung Squamous Cell Carcinoma					Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	NUT Carcinoma of the Lung					Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Pleomorphic Carcinoma of the Lung					Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Poorly Differentiated Non-Small Cell Lung Cancer					Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Salivary Gland-Type Tumor of the Lung					Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Salivary Gland-Type Tumor of the Lung	Adenoid Cystic Carcinoma of the Lung				Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Salivary Gland-Type Tumor of the Lung	Mucoepidermoid Carcinoma of the Lung				Non-Small Cell Lung Cancer
+Lung	Non-Small Cell Lung Cancer	Spindle Cell Carcinoma of the Lung					Non-Small Cell Lung Cancer
+Lung	Pleuropulmonary Blastoma						Non-Small Cell Lung Cancer
+Lung	Pulmonary Lymphangiomyomatosis						Non-Small Cell Lung Cancer
+Lung	Sarcomatoid Carcinoma of the Lung						Non-Small Cell Lung Cancer
+Lymphoid							Lymphatic Cancer
+Lymphoid	Lymphoid Atypical						Lymphatic Cancer, NOS
+Lymphoid	Lymphoid Benign						Lymphatic Cancer, NOS
+Lymphoid	Lymphoid Neoplasm						Lymphatic Cancer, NOS
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma					B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities				B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma with Hyperdiploidy			B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma with Hypodiploidy			B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma with iAMP21			B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma with t(12;21)(p13.2;q22.1); ETV6-RUNX1			B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma with t(1;19)(q23;p13.3);TCF3-PBX1			B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma with t(5;14)(q31.1;q32.3) IL3-IGH			B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma with t(9;22)(q34.1;q11.2);BCR-ABL1			B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma with t(v;11q23.3);KMT2A Rearranged			B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma, BCR-ABL1 Like			B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	B-Lymphoblastic Leukemia/Lymphoma	B-Lymphoblastic Leukemia/Lymphoma, NOS				B-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	Hodgkin Lymphoma					Hodgkin Lymphoma
+Lymphoid	Lymphoid Neoplasm	Hodgkin Lymphoma	Classical Hodgkin Lymphoma				Hodgkin Lymphoma
+Lymphoid	Lymphoid Neoplasm	Hodgkin Lymphoma	Classical Hodgkin Lymphoma	Lymphocyte-Depleted Classical Hodgkin Lymphoma			Hodgkin Lymphoma
+Lymphoid	Lymphoid Neoplasm	Hodgkin Lymphoma	Classical Hodgkin Lymphoma	Lymphocyte-Rich Classical Hodgkin Lymphoma			Hodgkin Lymphoma
+Lymphoid	Lymphoid Neoplasm	Hodgkin Lymphoma	Classical Hodgkin Lymphoma	Mixed Cellularity Classical Hodgkin Lymphoma			Hodgkin Lymphoma
+Lymphoid	Lymphoid Neoplasm	Hodgkin Lymphoma	Classical Hodgkin Lymphoma	Nodular Sclerosis Classical Hodgkin Lymphoma			Hodgkin Lymphoma
+Lymphoid	Lymphoid Neoplasm	Hodgkin Lymphoma	Nodular Lymphocyte-Predominant Hodgkin Lymphoma				Hodgkin Lymphoma
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma					Non-Hodgkin Lymphoma
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms				Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	ALK Positive Large B-Cell Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Alpha Heavy-Chain Disease			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	B-Cell Lymphoma, Unclassifiable, with Features Intermediate between DLBCL and Classical Hodgkin lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	B-Cell Prolymphocytic Leukemia			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Burkitt Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Burkitt-Like Lymphoma with 11q Aberration			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	DLBCL Associated with Chronic Inflammation			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Diffuse Large B-Cell Lymphoma, NOS			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Diffuse Large B-Cell Lymphoma, NOS	Activated B-cell Type		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Diffuse Large B-Cell Lymphoma, NOS	Germinal Center B-Cell Type		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	EBV Positive DLBCL, NOS			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	EBV Positive Mucocutaneous Ulcer			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Extraosseous Plasmacytoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Follicular Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Follicular Lymphoma	Duodenal-Type Follicular Lymphoma		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Follicular Lymphoma	In Situ Follicular Neoplasia		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Gamma Heavy-Chain Disease			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	HHV8 Positive DLBCL, NOS			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Hairy Cell Leukemia			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	High-Grade B-Cell Lymphoma, NOS			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	High-Grade B-Cell Lymphoma, with MYC and BCL2 and/or BCL6 Rearrangements			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Intravascular Large B-Cell Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Large B-Cell Lymphoma with IRF4 Rearrangement			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Lymphomatoid Granulomatosis			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Lymphoplasmacytic Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Lymphoplasmacytic Lymphoma	Waldenstrom Macroglobulinemia		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Mantle Cell Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Mantle Cell Lymphoma	In Situ Mantle Cell Neoplasia		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Marginal Zone Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Marginal Zone Lymphoma	Extranodal Marginal Zone Lymphoma of Mucosa-Associated Lymphoid Tissue (MALT lymphoma)		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Marginal Zone Lymphoma	Nodal Marginal Zone Lymphoma		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Marginal Zone Lymphoma	Splenic Marginal Zone Lymphoma		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Monoclonal B-Cell Lymphocytosis			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Monoclonal Gammopathy of Undetermined Significance			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Monoclonal Gammopathy of Undetermined Significance	IgA		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Monoclonal Gammopathy of Undetermined Significance	IgG		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Monoclonal Gammopathy of Undetermined Significance	IgM		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Monoclonal Immunoglobulin Deposition Diseases			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Monoclonal Immunoglobulin Deposition Diseases	Amyloidosis		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Monoclonal Immunoglobulin Deposition Diseases	Monoclonal Immunoglobulin Deposition Diseases, Other		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Mu Heavy-Chain Disease			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Pediatric-Type Follicular Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Plasma Cell Myeloma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Plasmablastic Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Primary Cutaneous DLBCL, Leg Type			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Primary Cutaneous Follicle Center Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Primary DLBCL of the central nervous system			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Primary Effusion Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Primary Mediastinal (Thymic) Large B-Cell Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Solitary Plasmacytoma of Bone			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Splenic B-Cell Lymphoma/Leukemia, Unclassifiable			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Splenic B-Cell Lymphoma/Leukemia, Unclassifiable	Hairy Cell Leukemia-Variant		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	Splenic B-Cell Lymphoma/Leukemia, Unclassifiable	Splenic Diffuse Red Pulp Small B-Cell Lymphoma		Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature B-Cell Neoplasms	T-Cell/Histiocyte-Rich Large B-Cell Lymphoma			Mature B-Cell Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms				Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Adult T-Cell Leukemia/Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Aggressive NK-Cell Leukemia			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Anaplastic Large Cell Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Anaplastic Large Cell Lymphoma	Anaplastic Large-Cell Lymphoma ALK Negative		Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Anaplastic Large Cell Lymphoma	Anaplastic Large-Cell Lymphoma ALK Positive		Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Anaplastic Large Cell Lymphoma	Breast Implant-Associated Anaplastic Large-Cell Lymphoma		Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Angioimmunoblastic T-Cell Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Chronic Lymphoproliferative Disorder of NK Cells			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Enteropathy-Associated T-Cell Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Extranodal NK-/T-Cell Lymphoma, Nasal Type			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Follicular T-Cell Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Hepatosplenic T-cell Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Hydroa Vacciniforme Like Lymphoproliferative Disorder			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Indolent T-Cell Lymphoproliferative Disorder of the GI Tract			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Monomorphic Epitheliotropic Intestinal T-Cell Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Mycosis Fungoides			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Nodal Peripheral T-Cell Lymphoma with TFH Phenotype			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Peripheral T-Cell lymphoma, NOS			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Primary Cutaneous Acral CD8 Positive T-Cell Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Primary Cutaneous CD30 Positive T-Cell Lymphoproliferative Disorders			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Primary Cutaneous CD30 Positive T-Cell Lymphoproliferative Disorders	Lymphomatoid Papulosis		Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Primary Cutaneous CD30 Positive T-Cell Lymphoproliferative Disorders	Primary Cutaneous Anaplastic Large Cell Lymphoma		Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Primary Cutaneous CD4 Positive Small/Medium T-Cell Lymphoproliferative Disorder			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Primary Cutaneous CD8 Positive Aggressive Epidermotropic Cytotoxic T-Cell Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Primary Cutaneous Gamma Delta T-Cell Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Sezary Syndrome			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Subcutaneous Panniculitis-Like T-Cell Lymphoma			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	Systemic EBV Positive T-Cell Lymphoma of Childhood			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	T-Cell Large Granular Lymphocytic Leukemia			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Non-Hodgkin Lymphoma	Mature T and NK Neoplasms	T-Cell Prolymphocytic Leukemia			Mature T and NK Neoplasms
+Lymphoid	Lymphoid Neoplasm	Posttransplant Lymphoproliferative Disorders					Posttransplant Lymphoproliferative Disorders
+Lymphoid	Lymphoid Neoplasm	Posttransplant Lymphoproliferative Disorders	Classical Hodgkin Lymphoma PTLD				Posttransplant Lymphoproliferative Disorders
+Lymphoid	Lymphoid Neoplasm	Posttransplant Lymphoproliferative Disorders	Florid Follicular Hyperplasia PTLD				Posttransplant Lymphoproliferative Disorders
+Lymphoid	Lymphoid Neoplasm	Posttransplant Lymphoproliferative Disorders	Infectious Mononucleosis PTLD				Posttransplant Lymphoproliferative Disorders
+Lymphoid	Lymphoid Neoplasm	Posttransplant Lymphoproliferative Disorders	Monomorphic PTLD (B- and T-/NK-cell types)				Posttransplant Lymphoproliferative Disorders
+Lymphoid	Lymphoid Neoplasm	Posttransplant Lymphoproliferative Disorders	Plasmacytic Hyperplasia PTLD				Posttransplant Lymphoproliferative Disorders
+Lymphoid	Lymphoid Neoplasm	Posttransplant Lymphoproliferative Disorders	Polymorphic PTLD				Posttransplant Lymphoproliferative Disorders
+Lymphoid	Lymphoid Neoplasm	T-Lymphoblastic Leukemia/Lymphoma					T-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	T-Lymphoblastic Leukemia/Lymphoma	Early T-Cell Precursor Lymphoblastic Leukemia				T-Lymphoblastic Leukemia/Lymphoma
+Lymphoid	Lymphoid Neoplasm	T-Lymphoblastic Leukemia/Lymphoma	Natural Killer (NK) Cell Lymphoblastic Leukemia/Lymphoma				T-Lymphoblastic Leukemia/Lymphoma
+Myeloid							Blood Cancer
+Myeloid	Myeloid Atypical						Blood Cancer, NOS
+Myeloid	Myeloid Benign						Blood Cancer, NOS
+Myeloid	Myeloid Neoplasm						Blood Cancer, NOS
+Myeloid	Myeloid Neoplasm	Acute Leukemias of Ambiguous Lineage					Leukemia
+Myeloid	Myeloid Neoplasm	Acute Leukemias of Ambiguous Lineage	Acute Undifferentiated Leukemia				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Leukemias of Ambiguous Lineage	Mixed Phenotype Acute Leukemia with t(9;22)(q34.1;q11.2); BCR-ABL1				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Leukemias of Ambiguous Lineage	Mixed Phenotype Acute Leukemia with t(v;11q23.3); KMT2A Rearranged				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Leukemias of Ambiguous Lineage	Mixed Phenotype Acute Leukemia, B/Myeloid, NOS				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Leukemias of Ambiguous Lineage	Mixed Phenotype Acute Leukemia, T/Myeloid, NOS				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia					Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Myelodysplasia-Related Changes				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML (megakaryoblastic) with t(1;22)(p13.3;q13.3);RBM15-MKL1			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML with BCR-ABL1			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML with Biallelic Mutations of CEBPA			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML with Mutated NPM1			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML with Mutated RUNX1			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML with Variant RARA translocation			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML with inv(16)(p13.1q22) or t(16;16)(p13.1;q22);CBFB-MYH11			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML with inv(3)(q21.3q26.2) or t(3;3)(q21.3;q26.2); GATA2, MECOM			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML with t(6;9)(p23;q34.1);DEK-NUP214			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML with t(8;21)(q22;q22.1);RUNX1-RUNX1T1			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	AML with t(9;11)(p21.3;q23.3);MLLT3-KMT2A			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML with Recurrent Genetic Abnormalities	APL with PML-RARA			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML, NOS				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML, NOS	AML with Maturation			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML, NOS	AML with Minimal Differentiation			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML, NOS	AML without Maturation			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML, NOS	Acute Basophilic Leukemia			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML, NOS	Acute Megakaryoblastic Leukemia			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML, NOS	Acute Monoblastic/Monocytic Leukemia			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML, NOS	Acute Myelomonocytic Leukemia			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML, NOS	Acute Panmyelosis with Myelofibrosis			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	AML, NOS	Pure Erythroid Leukemia			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	Myeloid Proliferations Related to Down Syndrome				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	Myeloid Proliferations Related to Down Syndrome	Myeloid Leukemia Associated with Down Syndrome			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	Myeloid Proliferations Related to Down Syndrome	Transient Abnormal Myelopoiesis			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	Myeloid Sarcoma				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	Therapy-Related Myeloid Neoplasms				Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	Therapy-Related Myeloid Neoplasms	Therapy-Related Acute Myeloid Leukemia			Leukemia
+Myeloid	Myeloid Neoplasm	Acute Myeloid Leukemia	Therapy-Related Myeloid Neoplasms	Therapy-Related Myelodysplastic Syndrome			Leukemia
+Myeloid	Myeloid Neoplasm	Blastic Plasmacytoid Dendritic Cell Neoplasm					Blastic Plasmacytoid Dendritic Cell Neoplasm
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms					Histiocytosis
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Erdheim-Chester Disease				Histiocytosis
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Fibroblastic Reticular Cell Tumor				Histiocytosis
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Follicular Dendritic Cell Sarcoma				Soft Tissue Sarcoma
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Histiocytic Sarcoma				Histiocytosis
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Indeterminate Dendritic Cell Tumor				Histiocytosis
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Interdigitating Dendritic Cell Sarcoma				Soft Tissue Sarcoma
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Langerhans Cell Histiocytosis				Histiocytosis
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Langerhans Cell Sarcoma				Histiocytosis
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Rosai-Dorfman Disease				Histiocytosis
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Xanthogranuloma				Histiocytosis
+Myeloid	Myeloid Neoplasm	Histiocytic and Dendritic Cell Neoplasms	Xanthogranuloma	Disseminated Juvenile Xanthogranuloma			Histiocytosis
+Myeloid	Myeloid Neoplasm	Mastocytosis					Mastocytosis
+Myeloid	Myeloid Neoplasm	Mastocytosis	Cutaneous Mastocytosis				Mastocytosis
+Myeloid	Myeloid Neoplasm	Mastocytosis	Mast Cell Sarcoma				Mastocytosis
+Myeloid	Myeloid Neoplasm	Mastocytosis	Systemic Mastocytosis				Mastocytosis
+Myeloid	Myeloid Neoplasm	Mastocytosis	Systemic Mastocytosis	Aggressive Systemic Mastocytosis			Mastocytosis
+Myeloid	Myeloid Neoplasm	Mastocytosis	Systemic Mastocytosis	Indolent Systemic Mastocytosis			Mastocytosis
+Myeloid	Myeloid Neoplasm	Mastocytosis	Systemic Mastocytosis	Mast Cell Leukemia			Mastocytosis
+Myeloid	Myeloid Neoplasm	Mastocytosis	Systemic Mastocytosis	Smoldering Systemic Mastocytosis			Mastocytosis
+Myeloid	Myeloid Neoplasm	Mastocytosis	Systemic Mastocytosis	Systemic Mastocytosis with an Associated Hematological Neoplasm			Mastocytosis
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes					Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	MDS with Excess Blasts				Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	MDS with Excess Blasts	MDS with excess blasts-1			Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	MDS with Excess Blasts	MDS with excess blasts-2			Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	MDS with Isolated Del(5q)				Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	MDS with Multilineage Dysplasia				Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	MDS with Ring Sideroblasts				Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	MDS with Ring Sideroblasts	MDS with Ring Sideroblasts and Multilineage Dysplasia			Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	MDS with Ring Sideroblasts	MDS with Ring Sideroblasts and Single Lineage Dysplasia			Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	MDS with Single Lineage Dysplasia				Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	MDS, Unclassifiable				Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Syndromes	Refractory Cytopenia of Childhood				Myelodysplastic Syndromes
+Myeloid	Myeloid Neoplasm	Myelodysplastic Workup					Myelodysplastic Workup
+Myeloid	Myeloid Neoplasm	Myelodysplastic/Myeloproliferative Neoplasms					Myelodysplastic/Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myelodysplastic/Myeloproliferative Neoplasms	Atypical Chronic Myeloid Leukemia, BCR-ABL1-				Myelodysplastic/Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myelodysplastic/Myeloproliferative Neoplasms	Chronic Myelomonocytic Leukemia				Myelodysplastic/Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myelodysplastic/Myeloproliferative Neoplasms	Chronic Myelomonocytic Leukemia	Chronic Myelomonocytic Leukemia-0			Myelodysplastic/Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myelodysplastic/Myeloproliferative Neoplasms	Chronic Myelomonocytic Leukemia	Chronic Myelomonocytic Leukemia-1			Myelodysplastic/Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myelodysplastic/Myeloproliferative Neoplasms	Chronic Myelomonocytic Leukemia	Chronic Myelomonocytic Leukemia-2			Myelodysplastic/Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myelodysplastic/Myeloproliferative Neoplasms	Juvenile Myelomonocytic Leukemia				Myelodysplastic/Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myelodysplastic/Myeloproliferative Neoplasms	MDS/MPN with Ring Sideroblasts and Thrombocytosis				Myelodysplastic/Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myelodysplastic/Myeloproliferative Neoplasms	MDS/MPN, Unclassifiable				Myelodysplastic/Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloid Neoplasms with Germ Line Predisposition					Myeloid Neoplasms with Germ Line Predisposition
+Myeloid	Myeloid Neoplasm	Myeloid/Lymphoid Neoplasms with Eosinophilia and Rearrangement of  PDGFRA/PDGFRB or FGFR1 or with PCM1-JAK2					Leukemia
+Myeloid	Myeloid Neoplasm	Myeloid/Lymphoid Neoplasms with Eosinophilia and Rearrangement of  PDGFRA/PDGFRB or FGFR1 or with PCM1-JAK2	Myeloid/Lymphoid Neoplasms with FGFR1 Rearrangement				Leukemia
+Myeloid	Myeloid Neoplasm	Myeloid/Lymphoid Neoplasms with Eosinophilia and Rearrangement of  PDGFRA/PDGFRB or FGFR1 or with PCM1-JAK2	Myeloid/Lymphoid Neoplasms with PCM1-JAK2				Leukemia
+Myeloid	Myeloid Neoplasm	Myeloid/Lymphoid Neoplasms with Eosinophilia and Rearrangement of  PDGFRA/PDGFRB or FGFR1 or with PCM1-JAK2	Myeloid/Lymphoid Neoplasms with PDGFRA Rearrangement				Leukemia
+Myeloid	Myeloid Neoplasm	Myeloid/Lymphoid Neoplasms with Eosinophilia and Rearrangement of  PDGFRA/PDGFRB or FGFR1 or with PCM1-JAK2	Myeloid/Lymphoid Neoplasms with PDGFRB Rearrangement				Leukemia
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms					Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Chronic Eosinophilic Leukemia, NOS				Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Chronic Myelogenous Leukemia				Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Chronic Myelogenous Leukemia	Chronic Myeloid Leukemia, BCR-ABL1+			Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Chronic Neutrophilic Leukemia				Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Essential Thrombocythemia				Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Essential Thrombocythemia	Essential Thrombocythemia Myelofibrosis			Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Myeloproliferative Neoplasms, Unclassifiable				Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Polycythemia Vera				Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Polycythemia Vera	Polycythaemia Vera Myelofibrosis			Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Primary Myelofibrosis				Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Primary Myelofibrosis	Primary Myelofibrosis, Prefibrotic/Early Stage			Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Neoplasms	Primary Myelofibrosis	Primary Myelofibrosis,Overt Fibrotic Stage			Myeloproliferative Neoplasms
+Myeloid	Myeloid Neoplasm	Myeloproliferative Workup					Myeloproliferative Workup
+Myeloid	Myeloid Neoplasm	Neoplastic Vs Reactive					Neoplastic Vs Reactive
+Other							Other Cancer
+Other	Adenocarcinoma In Situ						Adenocarcinoma In Situ
+Other	Adenocarcinoma in Retrorectal Cystic Hamartoma						Adenocarcinoma in Retrorectal Cystic Hamartoma
+Other	Cancer of Unknown Primary						Cancer of Unknown Primary
+Other	Cancer of Unknown Primary	Acinar Cell Carcinoma, NOS					Cancer of Unknown Primary
+Other	Cancer of Unknown Primary	Adenocarcinoma, NOS					Cancer of Unknown Primary
+Other	Cancer of Unknown Primary	Cancer of Unknown Primary, NOS					Cancer of Unknown Primary
+Other	Cancer of Unknown Primary	Neuroendocrine Carcinoma, NOS					Cancer of Unknown Primary
+Other	Cancer of Unknown Primary	Neuroendocrine Tumor, NOS					Cancer of Unknown Primary
+Other	Cancer of Unknown Primary	Poorly Differentiated Carcinoma, NOS					Cancer of Unknown Primary
+Other	Cancer of Unknown Primary	Small Cell Carcinoma of Unknown Primary					Cancer of Unknown Primary
+Other	Cancer of Unknown Primary	Squamous Cell Carcinoma, NOS					Cancer of Unknown Primary
+Other	Cancer of Unknown Primary	Undifferentiated Malignant Neoplasm					Cancer of Unknown Primary
+Other	Extra Gonadal Germ Cell Tumor						Germ Cell Tumor
+Other	Mixed Cancer Types						Cancer of Unknown Primary
+Ovary/Fallopian Tube							Ovarian/Fallopian Tube Cancer
+Ovary/Fallopian Tube	Ovarian Cancer, Other						Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Cancer, Other	High-Grade Neuroendocrine Carcinoma of the Ovary					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Cancer, Other	High-Grade Serous Fallopian Tube Cancer					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Cancer, Other	Ovarian Choriocarcinoma, NOS					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor						Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Brenner Tumor					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Brenner Tumor	Brenner Tumor, Benign				Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Brenner Tumor	Brenner Tumor, Borderline				Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Brenner Tumor	Brenner Tumor, Malignant				Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Clear Cell Borderline Ovarian Tumor					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Clear Cell Ovarian Cancer					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Endometrioid Borderlin Ovarian Tumor					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Endometrioid Ovarian Cancer					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Mixed Ovarian Carcinoma					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Mucinous Borderline Ovarian Tumor					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Mucinous Ovarian Cancer					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Ovarian Carcinosarcoma/Malignant Mixed Mesodermal Tumor					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Ovarian Seromucinous Adenoma					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Ovarian Seromucinous Borderline Tumor					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Ovarian Seromucinous Carcinoma					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Serous Borderline Ovarian Tumor					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Serous Borderline Ovarian Tumor, Micropapillary					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Serous Ovarian Cancer					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Serous Ovarian Cancer	High-Grade Serous Ovarian Cancer				Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Serous Ovarian Cancer	Low-Grade Serous Ovarian Cancer				Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Epithelial Tumor	Small Cell Carcinoma of the Ovary					Ovarian Cancer
+Ovary/Fallopian Tube	Ovarian Germ Cell Tumor						Germ Cell Tumor
+Ovary/Fallopian Tube	Ovarian Germ Cell Tumor	Dysgerminoma					Germ Cell Tumor
+Ovary/Fallopian Tube	Ovarian Germ Cell Tumor	Embryonal Carcinoma					Germ Cell Tumor
+Ovary/Fallopian Tube	Ovarian Germ Cell Tumor	Immature Teratoma					Germ Cell Tumor
+Ovary/Fallopian Tube	Ovarian Germ Cell Tumor	Mature Teratoma					Germ Cell Tumor
+Ovary/Fallopian Tube	Ovarian Germ Cell Tumor	Mixed Germ Cell Tumor					Germ Cell Tumor
+Ovary/Fallopian Tube	Ovarian Germ Cell Tumor	Polyembryoma					Germ Cell Tumor
+Ovary/Fallopian Tube	Ovarian Germ Cell Tumor	Yolk Sac Tumor					Germ Cell Tumor
+Ovary/Fallopian Tube	Sex Cord Stromal Tumor						Sex Cord Stromal Tumor
+Ovary/Fallopian Tube	Sex Cord Stromal Tumor	Fibrothecoma					Sex Cord Stromal Tumor
+Ovary/Fallopian Tube	Sex Cord Stromal Tumor	Gonadoblastoma					Sex Cord Stromal Tumor
+Ovary/Fallopian Tube	Sex Cord Stromal Tumor	Granulosa Cell Tumor					Sex Cord Stromal Tumor
+Ovary/Fallopian Tube	Sex Cord Stromal Tumor	Sertoli-Leydig Cell Tumor					Sex Cord Stromal Tumor
+Ovary/Fallopian Tube	Sex Cord Stromal Tumor	Steroid Cell Tumor, NOS					Sex Cord Stromal Tumor
+Pancreas							Pancreatic Cancer
+Pancreas	Acinar Cell Carcinoma of the Pancreas						Pancreatic Cancer
+Pancreas	Adenosquamous Carcinoma of the Pancreas						Pancreatic Cancer
+Pancreas	Cystic Tumor of the Pancreas						Pancreatic Cancer
+Pancreas	Cystic Tumor of the Pancreas	Intraductal Oncocytic Papillary Neoplasm					Pancreatic Cancer
+Pancreas	Cystic Tumor of the Pancreas	Intraductal Papillary Mucinous Neoplasm					Pancreatic Cancer
+Pancreas	Cystic Tumor of the Pancreas	Intraductal Tubulopapillary Neoplasm					Pancreatic Cancer
+Pancreas	Cystic Tumor of the Pancreas	Mucinous Cystic Neoplasm					Pancreatic Cancer
+Pancreas	Cystic Tumor of the Pancreas	Serous Cystadenoma of the Pancreas					Pancreatic Cancer
+Pancreas	Pancreatic Adenocarcinoma						Pancreatic Cancer
+Pancreas	Pancreatic Neuroendocrine Carcinoma						Pancreatic Cancer
+Pancreas	Pancreatic Neuroendocrine Tumor						Pancreatic Cancer
+Pancreas	Pancreatoblastoma						Pancreatic Cancer
+Pancreas	Solid Pseudopapillary Neoplasm of the Pancreas						Pancreatic Cancer
+Pancreas	Undifferentiated Carcinoma of the Pancreas						Pancreatic Cancer
+Pancreas	Undifferentiated Carcinoma of the Pancreas	Osteoclastic Giant Cell Tumor					Pancreatic Cancer
+Penis							Penile Cancer
+Penis	Penile Squamous Cell Carcinoma						Penile Cancer
+Penis	Penile Squamous Cell Carcinoma	Basaloid Penile Squamous Cell Carcinoma					Penile Cancer
+Penis	Penile Squamous Cell Carcinoma	Verrucous Penile Squamous Cell Carcinoma					Penile Cancer
+Penis	Penile Squamous Cell Carcinoma	Warty Penile Squamous Cell Carcinoma					Penile Cancer
+Peripheral Nervous System							Peripheral Nervous System Cancer
+Peripheral Nervous System	Ganglioneuroblastoma						Peripheral Nervous System
+Peripheral Nervous System	Ganglioneuroma						Peripheral Nervous System
+Peripheral Nervous System	Nerve Sheath Tumor						Nerve Sheath Tumor
+Peripheral Nervous System	Nerve Sheath Tumor	Malignant Peripheral Nerve Sheath Tumor					Nerve Sheath Tumor
+Peripheral Nervous System	Nerve Sheath Tumor	Neurofibroma					Nerve Sheath Tumor
+Peripheral Nervous System	Nerve Sheath Tumor	Schwannoma					Nerve Sheath Tumor
+Peripheral Nervous System	Nerve Sheath Tumor	Schwannoma	Cellular Schwannoma				Nerve Sheath Tumor
+Peripheral Nervous System	Nerve Sheath Tumor	Schwannoma	Melanotic Schwannoma				Nerve Sheath Tumor
+Peripheral Nervous System	Neuroblastoma						Peripheral Nervous System
+Peritoneum							Peritoneal Cancer
+Peritoneum	Peritoneal Mesothelioma						Mesothelioma
+Peritoneum	Peritoneal Serous Carcinoma						Peritoneal Cancer, NOS
+Pleura							Pleural Cancer
+Pleura	Pleural Mesothelioma						Mesothelioma
+Pleura	Pleural Mesothelioma	Pleural Mesothelioma, Biphasic Type					Mesothelioma
+Pleura	Pleural Mesothelioma	Pleural Mesothelioma, Epithelioid Type					Mesothelioma
+Pleura	Pleural Mesothelioma	Pleural Mesothelioma, Sarcomatoid Type					Mesothelioma
+Prostate							Prostate Cancer
+Prostate	Basal Cell Carcinoma of Prostate						Prostate Cancer
+Prostate	Prostate Adenocarcinoma						Prostate Cancer
+Prostate	Prostate Neuroendocrine Carcinoma						Prostate Cancer
+Prostate	Prostate Small Cell Carcinoma						Prostate Cancer
+Prostate	Prostate Squamous Cell Carcinoma						Prostate Cancer
+Skin							Skin Cancer
+Skin	Aggressive Digital Papillary Adenocarcinoma						Skin Cancer, Non-Melanoma
+Skin	Atypical Fibroxanthoma						Skin Cancer, Non-Melanoma
+Skin	Atypical Nevus						Skin Cancer, Non-Melanoma
+Skin	Basal Cell Carcinoma						Skin Cancer, Non-Melanoma
+Skin	Cutaneous Squamous Cell Carcinoma						Skin Cancer, Non-Melanoma
+Skin	Dermatofibroma						Skin Cancer, Non-Melanoma
+Skin	Dermatofibrosarcoma Protuberans						Skin Cancer, Non-Melanoma
+Skin	Desmoplastic Trichoepithelioma						Skin Cancer, Non-Melanoma
+Skin	Endocrine Mucin Producing Sweat Gland Carcinoma						Skin Cancer, Non-Melanoma
+Skin	Extramammary Paget Disease						Skin Cancer, Non-Melanoma
+Skin	Melanoma						Melanoma
+Skin	Melanoma	Acral Melanoma					Melanoma
+Skin	Melanoma	Congenital Nevus					Melanoma
+Skin	Melanoma	Cutaneous Melanoma					Melanoma
+Skin	Melanoma	Desmoplastic Melanoma					Melanoma
+Skin	Melanoma	Lentigo Maligna Melanoma					Melanoma
+Skin	Melanoma	Melanoma of Unknown Primary					Melanoma
+Skin	Melanoma	Spitzoid Melanoma					Melanoma
+Skin	Merkel Cell Carcinoma						Skin Cancer, Non-Melanoma
+Skin	Microcystic Adnexal Carcinoma						Skin Cancer, Non-Melanoma
+Skin	Porocarcinoma/Spiroadenocarcinoma						Skin Cancer, Non-Melanoma
+Skin	Poroma/Acrospiroma						Skin Cancer, Non-Melanoma
+Skin	Proliferating Pilar Cystic Tumor						Skin Cancer, Non-Melanoma
+Skin	Sebaceous Carcinoma						Skin Cancer, Non-Melanoma
+Skin	Skin Adnexal Carcinoma						Skin Cancer, Non-Melanoma
+Skin	Spiroma/Spiradenoma						Skin Cancer, Non-Melanoma
+Skin	Sweat Gland Adenocarcinoma						Skin Cancer, Non-Melanoma
+Skin	Sweat Gland Carcinoma/Apocrine Eccrine Carcinoma						Skin Cancer, Non-Melanoma
+Soft Tissue							Soft Tissue Cancer
+Soft Tissue	Aggressive Angiomyxoma						Soft Tissue Sarcoma
+Soft Tissue	Alveolar Soft Part Sarcoma						Soft Tissue Sarcoma
+Soft Tissue	Angiomatoid Fibrous Histiocytoma						Angiomatoid Fibrous Histiocytoma
+Soft Tissue	Angiosarcoma						Soft Tissue Sarcoma
+Soft Tissue	Atypical Lipomatous Tumor						Soft Tissue Sarcoma
+Soft Tissue	Clear Cell Sarcoma						Soft Tissue Sarcoma
+Soft Tissue	Dendritic Cell Sarcoma						Soft Tissue Sarcoma
+Soft Tissue	Dendritic Cell Sarcoma	Histiocytic Dendritic Cell Sarcoma					Soft Tissue Sarcoma
+Soft Tissue	Desmoid/Aggressive Fibromatosis						Soft Tissue Sarcoma
+Soft Tissue	Desmoplastic Small-Round-Cell Tumor						Soft Tissue Sarcoma
+Soft Tissue	Epithelioid Hemangioendothelioma						Soft Tissue Sarcoma
+Soft Tissue	Epithelioid Sarcoma						Soft Tissue Sarcoma
+Soft Tissue	Epithelioid Sarcoma	Proximal-Type Epithelioid Sarcoma					Soft Tissue Sarcoma
+Soft Tissue	Ewing Sarcoma of Soft Tissue						Soft Tissue Sarcoma
+Soft Tissue	Fibrosarcoma						Soft Tissue Sarcoma
+Soft Tissue	Fibrosarcoma	Sclerosing Epithelioid Fibrosarcoma					Soft Tissue Sarcoma
+Soft Tissue	Gastrointestinal Stromal Tumor						Gastrointestinal Stromal Tumor
+Soft Tissue	Glomangiosarcoma						Soft Tissue Sarcoma
+Soft Tissue	Hemangioma						Soft Tissue Sarcoma
+Soft Tissue	Infantile Fibrosarcoma						Infantile Fibrosarcoma
+Soft Tissue	Inflammatory Myofibroblastic Tumor						Soft Tissue Sarcoma
+Soft Tissue	Intimal Sarcoma						Soft Tissue Sarcoma
+Soft Tissue	Leiomyoma						Soft Tissue Cancer
+Soft Tissue	Leiomyosarcoma						Soft Tissue Sarcoma
+Soft Tissue	Liposarcoma						Soft Tissue Sarcoma
+Soft Tissue	Liposarcoma	Dedifferentiated Liposarcoma					Soft Tissue Sarcoma
+Soft Tissue	Liposarcoma	Myxoid/Round-Cell Liposarcoma					Soft Tissue Sarcoma
+Soft Tissue	Liposarcoma	Pleomorphic Liposarcoma					Soft Tissue Sarcoma
+Soft Tissue	Liposarcoma	Well-Differentiated Liposarcoma					Soft Tissue Sarcoma
+Soft Tissue	Low-Grade Fibromyxoid Sarcoma						Soft Tissue Sarcoma
+Soft Tissue	Malignant Glomus Tumor						Malignant Glomus Tumor
+Soft Tissue	Myofibroma						Soft Tissue Sarcoma
+Soft Tissue	Myofibromatosis						Myofibromatosis
+Soft Tissue	Myopericytoma						Soft Tissue Sarcoma
+Soft Tissue	Myxofibrosarcoma						Soft Tissue Sarcoma
+Soft Tissue	Myxoma						Soft Tissue Sarcoma
+Soft Tissue	Myxoma	Ossifying Fibromyxoid Tumor					Soft Tissue Sarcoma
+Soft Tissue	Paraganglioma						Miscellaneous Neuroepithelial Tumor
+Soft Tissue	Perivascular Epithelioid Cell Tumor						Soft Tissue Sarcoma
+Soft Tissue	Pseudomyogenic Hemangioendothelioma						Soft Tissue Sarcoma
+Soft Tissue	Radiation-Associated Sarcoma						Soft Tissue Sarcoma
+Soft Tissue	Rhabdomyosarcoma						Soft Tissue Sarcoma
+Soft Tissue	Rhabdomyosarcoma	Alveolar Rhabdomyosarcoma					Soft Tissue Sarcoma
+Soft Tissue	Rhabdomyosarcoma	Embryonal Rhabdomyosarcoma					Soft Tissue Sarcoma
+Soft Tissue	Rhabdomyosarcoma	Pleomorphic Rhabdomyosarcoma					Soft Tissue Sarcoma
+Soft Tissue	Rhabdomyosarcoma	Spindle Cell Rhabdomyosarcoma					Soft Tissue Sarcoma
+Soft Tissue	Rhabdomyosarcoma	Spindle Cell/Sclerosing Rhabdomyosarcoma					Soft Tissue Sarcoma
+Soft Tissue	Round Cell Sarcoma, NOS						Soft Tissue Sarcoma
+Soft Tissue	Sarcoma, NOS						Soft Tissue Sarcoma
+Soft Tissue	Soft Tissue Myoepithelial Carcinoma						Soft Tissue Sarcoma
+Soft Tissue	Solitary Fibrous Tumor/Hemangiopericytoma						Soft Tissue Sarcoma
+Soft Tissue	Synovial Sarcoma						Soft Tissue Sarcoma
+Soft Tissue	Tenosynovial Giant Cell Tumor Diffuse Type						Soft Tissue Sarcoma
+Soft Tissue	Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma						Soft Tissue Sarcoma
+Testis							Testicular Cancer
+Testis	Non-Seminomatous Germ Cell Tumor						Germ Cell Tumor
+Testis	Non-Seminomatous Germ Cell Tumor	Choriocarcinoma					Germ Cell Tumor
+Testis	Non-Seminomatous Germ Cell Tumor	Embryonal Carcinoma					Germ Cell Tumor
+Testis	Non-Seminomatous Germ Cell Tumor	Germ Cell Tumor with Somatic-Type Malignancy					Germ Cell Tumor
+Testis	Non-Seminomatous Germ Cell Tumor	Mixed Germ Cell Tumor					Germ Cell Tumor
+Testis	Non-Seminomatous Germ Cell Tumor	Teratoma					Germ Cell Tumor
+Testis	Non-Seminomatous Germ Cell Tumor	Yolk Sac Tumor					Germ Cell Tumor
+Testis	Seminoma						Germ Cell Tumor
+Testis	Sex Cord Stromal Tumor						Sex Cord Stromal Tumor
+Testis	Testicular Lymphoma						Non-Hodgkin Lymphoma
+Testis	Testicular Mesothelioma						Mesothelioma
+Thymus							Thymic Cancer
+Thymus	Thymic Epithelial Tumor						Thymic Tumor
+Thymus	Thymic Epithelial Tumor	Thymic Carcinoma					Thymic Tumor
+Thymus	Thymic Epithelial Tumor	Thymoma					Thymic Tumor
+Thymus	Thymic Neuroendocrine Tumor						Thymic Tumor
+Thyroid							Thyroid Cancer
+Thyroid	Anaplastic Thyroid Cancer						Thyroid Cancer
+Thyroid	Hurthle Cell Thyroid Cancer						Thyroid Cancer
+Thyroid	Hyalinizing Trabecular Adenoma of the Thyroid						Thyroid Cancer
+Thyroid	Medullary Thyroid Cancer						Thyroid Cancer
+Thyroid	Oncocytic Adenoma of the Thyroid						Thyroid Cancer
+Thyroid	Poorly Differentiated Thyroid Cancer						Thyroid Cancer
+Thyroid	Well-Differentiated Thyroid Cancer						Thyroid Cancer
+Thyroid	Well-Differentiated Thyroid Cancer	Follicular Thyroid Cancer					Thyroid Cancer
+Thyroid	Well-Differentiated Thyroid Cancer	Papillary Thyroid Cancer					Thyroid Cancer
+Uterus							Uterine Cancer
+Uterus	Endometrial Carcinoma						Endometrial Cancer
+Uterus	Endometrial Carcinoma	Poorly Differentiated Carcinoma of the Uterus					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Adenosquamous Carcinoma					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Carcinosarcoma/Uterine Malignant Mixed Mullerian Tumor					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Clear Cell Carcinoma					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Dedifferentiated Carcinoma					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Endometrioid Carcinoma					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Mesonephric Carcinoma					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Mixed Endometrial Carcinoma					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Mucinous Carcinoma					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Neuroendocrine Carcinoma					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Serous Carcinoma/Uterine Papillary Serous Carcinoma					Endometrial Cancer
+Uterus	Endometrial Carcinoma	Uterine Undifferentiated Carcinoma					Endometrial Cancer
+Uterus	Gestational Trophoblastic Disease						Gestational Trophoblastic Disease
+Uterus	Gestational Trophoblastic Disease	Choriocarcinoma					Gestational Trophoblastic Disease
+Uterus	Gestational Trophoblastic Disease	Epithelioid Trophoblastic Tumor					Gestational Trophoblastic Disease
+Uterus	Gestational Trophoblastic Disease	Molar Pregnancy					Gestational Trophoblastic Disease
+Uterus	Gestational Trophoblastic Disease	Molar Pregnancy	Complete Hydatidiform Mole				Gestational Trophoblastic Disease
+Uterus	Gestational Trophoblastic Disease	Molar Pregnancy	Invasive Hydatidiform Mole				Gestational Trophoblastic Disease
+Uterus	Gestational Trophoblastic Disease	Molar Pregnancy	Partial Hydatidiform Mole				Gestational Trophoblastic Disease
+Uterus	Gestational Trophoblastic Disease	Placental Site Trophoblastic Tumor					Gestational Trophoblastic Disease
+Uterus	Other Uterine Tumor						Endometrial Cancer
+Uterus	Uterine Sarcoma/Mesenchymal						Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Endometrial Stromal Sarcoma					Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Endometrial Stromal Sarcoma	High-Grade Endometrial Stromal Sarcoma				Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Endometrial Stromal Sarcoma	Low-Grade Endometrial Stromal Sarcoma				Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Undifferentiated Uterine Sarcoma					Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Uterine Adenosarcoma					Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Uterine Perivascular Epithelioid Cell Tumor					Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Uterine Sarcoma, Other					Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Uterine Smooth Muscle Tumor					Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Uterine Smooth Muscle Tumor	Uterine Epithelioid Leiomyosarcoma				Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Uterine Smooth Muscle Tumor	Uterine Leiomyoma				Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Uterine Smooth Muscle Tumor	Uterine Leiomyosarcoma				Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Uterine Smooth Muscle Tumor	Uterine Myxoid Leiomyosarcoma				Uterine Sarcoma
+Uterus	Uterine Sarcoma/Mesenchymal	Uterine Smooth Muscle Tumor	Uterine Smooth Muscle Tumor of Uncertain Malignant Potential				Uterine Sarcoma
+Vulva/Vagina							Vulvar/Vaginal Cancer
+Vulva/Vagina	Germ Cell Tumor of the Vulva						Germ Cell Tumor
+Vulva/Vagina	Germ Cell Tumor of the Vulva	Dysgerminoma					Germ Cell Tumor
+Vulva/Vagina	Germ Cell Tumor of the Vulva	Embryonal Carcinoma					Germ Cell Tumor
+Vulva/Vagina	Germ Cell Tumor of the Vulva	Immature Teratoma					Germ Cell Tumor
+Vulva/Vagina	Germ Cell Tumor of the Vulva	Mature Teratoma					Germ Cell Tumor
+Vulva/Vagina	Germ Cell Tumor of the Vulva	Mixed Germ Cell Tumor					Germ Cell Tumor
+Vulva/Vagina	Germ Cell Tumor of the Vulva	Polyembryoma					Germ Cell Tumor
+Vulva/Vagina	Germ Cell Tumor of the Vulva	Yolk Sac Tumor					Germ Cell Tumor
+Vulva/Vagina	Mucinous Adenocarcinoma of the Vulva/Vagina						Vulvar Carcinoma
+Vulva/Vagina	Mucosal Melanoma of the Vulva/Vagina						Melanoma
+Vulva/Vagina	Poorly Differentiated Vaginal Carcinoma						Vaginal Cancer
+Vulva/Vagina	Squamous Cell Carcinoma of the Vulva/Vagina						Vaginal Cancer
+Vulva/Vagina	Vaginal Adenocarcinoma						Vaginal Cancer
