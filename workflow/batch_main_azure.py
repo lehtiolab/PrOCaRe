@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import argparse
 import os, sys, json, uuid, pathlib, time, random, hashlib
 import utils
 from typing import List, Dict, Iterable, Literal, Optional
@@ -640,8 +641,16 @@ def download_one(batch_id: str, out_dir: str, outputs_dir: str,
 # -------- MAIN -----------
 # =========================
 def main():
-
-    MODE = "submit"                # "submit" or "status" or "download"
+    parser = argparse.ArgumentParser(
+        description="Submit, check or download PrOCaRe Azure OpenAI batch jobs."
+    )
+    parser.add_argument(
+        "mode",
+        choices=("submit", "status", "download"),
+        help="Batch operation to perform",
+    )
+    args = parser.parse_args()
+    MODE = args.mode
     FORCE_RESUBMIT = False
     OVERWRITE_PDF = False
 
@@ -702,14 +711,14 @@ def main():
     elif MODE == "status":
         batches = load_json(BATCHES_LIST, [])
         if not batches:
-            raise SystemExit("No batches recorded yet. Run in MODE='submit' first.")
+            raise SystemExit("No batches recorded yet. Run 'python batch_main_azure.py submit' first.")
         batch_ids = [rec["batch_id"] for rec in batches]
         status_all(batch_ids)
 
     elif MODE == "download":
         batches = load_json(BATCHES_LIST, [])
         if not batches:
-            raise SystemExit("No batches recorded yet. Run in MODE='submit' first.")
+            raise SystemExit("No batches recorded yet. Run 'python batch_main_azure.py submit' first.")
         for rec in batches:
             download_one(rec["batch_id"], OUT_DIR, OUTPUTS_DIR, rec["input_jsonl"])
 
