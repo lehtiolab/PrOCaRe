@@ -14,7 +14,7 @@ The processing order is:
 
 - Python **3.10 or later**.
 - An **Azure OpenAI** resource, API key, resource endpoint, and appropriate permissions and quotas.
-- A **batch-enabled model deployment** supporting file input/PDFs, the Responses API and the requested model parameters, plus a compatible synchronous model deployment for normalization. The batch deployment name configured in `batch_main_azure.py` is `gpt-5-batch`; the normalization model is read from `OPENAI_MODEL`.
+- A **batch-enabled model deployment** supporting file input/PDFs, the Responses API and the requested model parameters, plus a compatible synchronous model deployment for normalization. The batch deployment name configured in `batch_main_azure.py` is `gpt-5-batch`; normalization uses the model configured in the shared API helper (defaulting to `gpt-5`, with an optional `OPENAI_MODEL` override).
 - Network access to the Azure resource. Processing PDFs may have costs and permissions/licensing implications; use sample PDFs only where processing is permitted.
 
 The code was developed for an institutional Azure OpenAI deployment. The bundled `batch_main_azure.py` is **Azure-specific**, even though it uses the standard OpenAI Python SDK. Within each JSONL batch it sends requests to `/v1/responses`, but creates the batch using `endpoint="/chat/completions"`. This is intentional and follows Microsoft's [Azure Batch API documentation](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/batch), which says the input file determines the API for each request. The script also uploads PDFs as files, and uses Azure file and batch retrieval endpoints.
@@ -69,51 +69,79 @@ The two sets of instructions are alternatives; do not mix the Windows and Linux 
 
 ## 2. Configure access
 
-Copy `.env.example` to `.env` inside `workflow/`, then replace all placeholders with your own **Azure OpenAI** resource URL, API key, and deployment name(s).
+In `workflow/`, create `.env` (for example by copying `.env.example`) and enter the **two required** Azure settings:
 
-Windows:
-
-```cmd
-copy .env.example .env
+```dotenv
+AZURE_OPENAI_API_KEY=your-azure-api-key
+AZURE_OPENAI_BASE_URL=https://your-resource.services.ai.azure.com/openai/v1
 ```
 
-Linux:
+On Windows (`cmd.exe`), copy the example using `copy .env.example .env`; on Linux use `cp .env.example .env`. The URL above illustrates the shape of an endpoint, not a universal endpoint; use the URL supplied by your own Azure resource. Keep `.env` out of Git (it contains credentials). Two settings suffice for the user's tested configuration; other settings are optional because code defaults exist.
 
-```bash
-cp .env.example .env
-```
+### Environment variables and defaults
 
-The batch script reads `AZURE_OPENAI_API_KEY` and `AZURE_OPENAI_BASE_URL`. The normalization helper also reads `OPENAI_MODEL`.
+The table reflects `batch_main_azure.py` supplied with this update and the normalization/helper code from the earlier repository snapshot. **The latest `utils.py` and `config.py` were not provided with this update:** confirm the helper names/defaults against your current copies before publishing, especially because the older helper used `OPENAI_API_KEY` and `OPENAI_BASE_URL`, whereas your working version has been updated to use their `AZURE_OPENAI_` equivalents.
 
-The Azure Batch deployment is selected by the `MODEL` constant near the bottom of `batch_main_azure.py` (`gpt-5-batch` by default). Set it to your *own deployment's name*, which may differ from the model's public name.
+| Variable | Used by | Purpose | Default when unset |
+| --- | --- | --- | --- |
+| `AZURE_OPENAI_API_KEY` | Extraction; updated normalization helper | Azure API authentication | **Required; no default** |
+| `AZURE_OPENAI_BASE_URL` | Extraction; updated normalization helper | Azure OpenAI API base URL | **Required for extraction; no default** |
+| `OPENAI_MODEL` | Normalization API helper (earlier snapshot) | Synchronous model/deployment name | `gpt-5` |
+| `OPENAI_TIMEOUT_S` | Normalization API helper (earlier snapshot) | API timeout in seconds | `1200` |
+| `OPENAI_MAX_ATTEMPTS` | Normalization API helper (earlier snapshot) | Maximum API retry attempts | `8` |
+| `OPENAI_MAX_OUTPUT_TOKENS` | Normalization API helper (earlier snapshot) | Maximum model output tokens | `100000` |
+| `PROCARE_BATCH_SIZE` | `normalization_llm.py` | Terms requested per normalization batch | `config.BATCH_SIZE` (from `config.py`, value not verified here) |
+| `PROCARE_SAFE_MAX_BATCH_SIZE` | `normalization_llm.py` | Upper cap applied to requested normalization batch size | `150` |
+
+**Other execution parameters are constants, not environment variables.** In `batch_main_azure.py`, the default Azure batch deployment is `MODEL = "gpt-5-batch"`, `SHARD_SIZE = 250` PDFs per batch, `REASONING_EFFORT = "medium"`, `VERBOSITY = "low"`, `MAX_OUTPUT_TOKENS = 25000`, and `COMPLETION_WINDOW = "24h"`. The number of PDFs actually submitted is determined by `pdf_list.txt`, not `SHARD_SIZE`.
+
+The `OPENAI_*` names above (apart from the two required `AZURE_OPENAI_*` settings) refer to optional model and retry controls in the older normalization helper. If your latest `utils.py` also renamed those optional controls, update this table to match before releasing the repository.
 
 ## 3. Submit, check status, and download extracted JSON
 
-The `MODE` setting near the end of `batch_main_azure.py` is **edited in the script**, not supplied as a command-line argument:
-
-```python
-MODE = "submit"  # change to "status" or "download" for later steps
-SHARD_SIZE = 250   # upper bound on PDFs per batch; not a number of required PDFs
-```
-
-With `MODE = "submit"` and the working directory set to `workflow/`:
+From `workflow/`, use the three command-line subcommands
 
 ```bash
-python batch_main_azure.py
+python batch_main_azure.py submit
+python batch_main_azure.py status
+python batch_main_azure.py download
 ```
 
-Answer `y` to the confirmation prompt only when ready for billable API submissions. The script uploads the listed PDFs, creates a batch and saves its IDs and input JSONLs in `batches.json` and `.batch_cache/`.
+- Run `submit` first. The script asks for confirmation before contacting Azure; answer `y` only when ready for billable API requests. It reads paths from `pdf_list.txt`, uploads the listed PDFs, creates asynchronous batches, and saves their IDs and request JSONLs in `batches.json` and `.batch_cache/`.
+- Use `status` to check progress. This is an asynchronous service: completion may not be immediate, and repeating `status` does not itself rerun extraction.
+- After a batch reports completion, use `download` to retrieve and validate its responses. Per-PDF JSON output is saved in `responses/`. The batch reconciliation files in `.batch_cache/outputs/` record valid, invalid, missing, and malformed responses.
 
-After submission, set `MODE = "status"` and rerun the same command to inspect progress. Once the service reports completion, set `MODE = "download"` and rerun it to fetch and validate JSON responses. Outputs are saved under `responses/`. The script saves reconciliation records to detect failed, missing and malformed results; inspect these before rerunning or retrying failed jobs. **Do not delete `batches.json` or `.batch_cache/` while batches are active**, as these records help avoid duplicate submissions and charges.
+**Do not remove `batches.json` or `.batch_cache/` while batches are active**, because the saved bookkeeping helps avoid duplicate billable submissions.
+
 
 ## 4. Normalize extracted data
 
-`normalization_llm.py` reads JSON responses from `workflow/responses/` and creates harmonization dictionaries under `other_results/gpt_harm_tmp/`. It uses the supplied `prompts/` templates and the vocabularies in `target_taxonomies/`.
-
-Run from `workflow/`:
+After successfully downloading responses, run from `workflow/`:
 
 ```bash
 python normalization_llm.py
 ```
 
-`APPEND = True` means existing normalization dictionaries may be loaded and extended. Start with a clean output directory when independently testing, or preserve existing results and state intentionally.
+The script reads per-publication JSON results from `responses/`, selects eligible PrOCaRe cases, collects terms from the extracted clinical data and creates **harmonization dictionaries** in `other_results/gpt_harm_tmp/`. It uses prompts from `prompts/` and controlled vocabularies from `target_taxonomies/` (including OncoTree, HemOnc and CTCAE) to map free-text expressions into standardized terms. Normalization uses synchronous API calls and may incur charges.
+
+Expected final dictionary filenames for the supplied code are:
+
+| Output file in `other_results/gpt_harm_tmp/` | What it maps |
+| --- | --- |
+| `gpt_cancer_harmonization.tsv` | Original cancer descriptions to OncoTree-standardized terms |
+| `gpt_drug_harmonization.tsv` | Drug names to standardized HemOnc drug terms |
+| `gpt_drug_class_harmonization.tsv` | Drugs to treatment categories |
+| `gpt_ae_harmonization.tsv` | Adverse-event descriptions to CTCAE terms |
+| `gpt_biom_harmonization.tsv` | Biomarker measurement descriptions to harmonized descriptions |
+
+The organ-harmonization step is commented out in the supplied code, so `gpt_organ_harmonization.tsv` is **not** expected from this run. Some dictionary files may contain only a header if no new terms require mapping. Companion `.log` files and temporary `.partial.tsv` checkpoints may also be created. The TSV columns are `original_term` and `standarized_term` (the spelling is preserved from the code because downstream scripts may depend on it).
+
+**To verify the effect:** open one of the TSVs and compare its two columns side by side. Each row represents an original extracted expression and its standardized mapping; rows where the two values differ show explicit harmonization. For example, in Excel you can filter rows for which `original_term` differs from `standarized_term`. A command-line check using pandas is shown below:
+
+```bash
+python -c "import pandas as pd; p='other_results/gpt_harm_tmp/gpt_cancer_harmonization.tsv'; df=pd.read_csv(p,sep='	',dtype=str).fillna(''); print(df[df['original_term'] != df['standarized_term']].head(20).to_string(index=False))"
+```
+
+This step **creates mapping dictionaries**; it does not, by itself, replace values inside the downloaded `responses/*.json` files or produce a fully normalized patient-level dataset. Later workflow stages can apply the mappings. The console logs report processed term counts and mapping status; this confirms execution but not the clinical correctness of every mapping.
+
+In the supplied code, `APPEND = True`: if a dictionary exists, previously mapped terms are reused and only new terms are submitted for normalization. Reusing the same output directory can therefore change which terms receive new API calls. Keep the output folders and logs for traceability; use a clean, separate directory only when intentionally performing an independent fresh run.
