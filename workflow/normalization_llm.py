@@ -819,8 +819,8 @@ if __name__ == "__main__":
 
     # normalize cancer type
     print("Harmonizing cancer types..")
-    prompt_fp = "/home/davtam/Dropbox/procare/prompts/cancer_harmonization_prompt.txt"
-    gpt_out_fp = "/home/davtam/Dropbox/procare/other_results/gpt_harm_tmp/gpt_cancer_harmonization.tsv"
+    prompt_fp = "./prompts/cancer_harmonization_prompt.txt"
+    gpt_out_fp = "./other_results/gpt_harm_tmp/gpt_cancer_harmonization.tsv"
     if not should_skip_existing(gpt_out_fp, "Cancer harmonization"):
         standarized_l = utils.load_oncotree_universe_terms(current_dir / "data" / "oncotree.txt")
         # NEW: re-normalize cancer types of all JSONs to OncoTree using original cancer diagnoses.
@@ -834,8 +834,8 @@ if __name__ == "__main__":
     # NEW: latest version to get organ is deterministic, I skip the LLM here
     """
     print("Mapping cancer organs..")
-    prompt_fp = "/home/davtam/Dropbox/procare/prompts/organ_harmonization_prompt.txt"
-    gpt_out_fp = "/home/davtam/Dropbox/procare/other_results/gpt_harm_tmp/gpt_organ_harmonization.tsv"
+    prompt_fp = "./prompts/organ_harmonization_prompt.txt"
+    gpt_out_fp = "./other_results/gpt_harm_tmp/gpt_organ_harmonization.tsv"
     if not should_skip_existing(gpt_out_fp, "Organ harmonization"):
         standarized_l = utils.load_oncotree_organs(current_dir / "data" / "oncotree.txt")
         if config.CUP not in standarized_l:
@@ -846,16 +846,16 @@ if __name__ == "__main__":
 
     # normalize drugs
     print("Harmonizing drug names..")
-    prompt_fp = "/home/davtam/Dropbox/procare/prompts/drug_harmonization_prompt.txt"
-    gpt_out_fp = "/home/davtam/Dropbox/procare/other_results/gpt_harm_tmp/gpt_drug_harmonization.tsv"
+    prompt_fp = "./prompts/drug_harmonization_prompt.txt"
+    gpt_out_fp = "./other_results/gpt_harm_tmp/gpt_drug_harmonization.tsv"
     if not should_skip_existing(gpt_out_fp, "Drug harmonization"):
         standarized_l = utils.load_hemonc_terms(current_dir / "target_taxonomies" / "HemOnc_drugs.txt")
         normalize_drugs(Path(prompt_fp), drugs_l, standarized_l, Path(gpt_out_fp), append_existing=APPEND)
 
     # normalize drug classes
     print("Harmonizing drug classes..")
-    prompt_fp = "/home/davtam/Dropbox/procare/prompts/drug_class_harmonization_prompt.txt"
-    gpt_out_fp = "/home/davtam/Dropbox/procare/other_results/gpt_harm_tmp/gpt_drug_class_harmonization.tsv"
+    prompt_fp = "./prompts/drug_class_harmonization_prompt.txt"
+    gpt_out_fp = "./other_results/gpt_harm_tmp/gpt_drug_class_harmonization.tsv"
     if not should_skip_existing(gpt_out_fp, "Drug class harmonization"):
         standarized_l = [
             "Antibody–drug conjugates",
@@ -905,8 +905,8 @@ if __name__ == "__main__":
 
     # normalize AEs
     print("Harmonizing AEs..")
-    prompt_fp = "/home/davtam/Dropbox/procare/prompts/ae_harmonization_prompt.txt"
-    gpt_out_fp = "/home/davtam/Dropbox/procare/other_results/gpt_harm_tmp/gpt_ae_harmonization.tsv"
+    prompt_fp = "./prompts/ae_harmonization_prompt.txt"
+    gpt_out_fp = "./other_results/gpt_harm_tmp/gpt_ae_harmonization.tsv"
     if not should_skip_existing(gpt_out_fp, "AE harmonization"):
         # remember that you only standardize original terms that do not fit the CTCAE taxonomy to save tokens
         standarized_l = list(utils.load_ctcae_terms(current_dir / "target_taxonomies" / "CTCAE_v5.0.xlsx"))
@@ -915,9 +915,9 @@ if __name__ == "__main__":
 
     # get the unique biomarker measurement entries and call GPT
     print("Harmonizing biomarker measurements..")
-    #prompt_fp = "/home/davtam/Dropbox/procare/prompts/biom_measurement_harmonization_prompt.txt"
-    prompt_fp = "/home/davtam/Dropbox/procare/prompts/biom_measurement_harmonization_prompt_extended_optimized.txt"
-    gpt_out_fp = "/home/davtam/Dropbox/procare/other_results/gpt_harm_tmp/gpt_biom_harmonization.tsv"
+    #prompt_fp = "./prompts/biom_measurement_harmonization_prompt.txt"
+    prompt_fp = "./prompts/biom_measurement_harmonization_prompt_extended_optimized.txt"
+    gpt_out_fp = "./other_results/gpt_harm_tmp/gpt_biom_harmonization.tsv"
     if not should_skip_existing(gpt_out_fp, "Biomarker measurement harmonization"):
         normalize_biomarkers(Path(prompt_fp),
                              biomarkers_l,
