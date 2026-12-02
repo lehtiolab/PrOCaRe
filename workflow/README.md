@@ -83,7 +83,7 @@ Linux:
 cp .env.example .env
 ```
 
-The batch script reads `AZURE_OPENAI_API_KEY` and `AZURE_OPENAI_BASE_URL`. The normalization helper reads the **different** names `OPENAI_API_KEY`, `OPENAI_BASE_URL` and `OPENAI_MODEL`, so both sets are needed unless the code is refactored. `.env` is ignored by Git; **never commit real credentials**.
+The batch script reads `AZURE_OPENAI_API_KEY` and `AZURE_OPENAI_BASE_URL`. The normalization helper also reads `OPENAI_MODEL`.
 
 The Azure Batch deployment is selected by the `MODEL` constant near the bottom of `batch_main_azure.py` (`gpt-5-batch` by default). Set it to your *own deployment's name*, which may differ from the model's public name.
 
