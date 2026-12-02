@@ -645,7 +645,7 @@ def main():
     FORCE_RESUBMIT = False
     OVERWRITE_PDF = False
 
-    PROMPT_FILE = "/home/davtam/Dropbox/procare/prompts/procare_prompt_v2.4.txt"
+    PROMPT_FILE = "./prompts/procare_prompt_v2.4.txt"
 
     MODEL = "gpt-5-batch" #"gpt-5"
     MAX_OUTPUT_TOKENS = 25000
@@ -655,7 +655,7 @@ def main():
 
     SHARD_SIZE = 250  # jobs per batch
 
-    MAIN_DIR = "/home/davtam/Dropbox/procare/api_response_production/oct2025/"   # master folder
+    MAIN_DIR = "."   # master folder
     PDF_LIST_FILE = f"{MAIN_DIR}/pdf_list.txt" # txt containing the to-analyse-PDF file paths
     OUT_DIR = f"{MAIN_DIR}/responses"
     CACHE_DIR = f"{MAIN_DIR}/.batch_cache"
