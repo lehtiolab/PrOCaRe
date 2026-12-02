@@ -803,13 +803,8 @@ if __name__ == "__main__":
     # get the text output from the raw API jsons - limiting to is_mpo == Yes
     print("Reading JSONS..")
 
-    input_dir_l = [
-        Path("/home/davtam/Dropbox/procare/api_response_production/oct2025_cc_or_permission"),
-        Path("/home/davtam/Dropbox/procare/api_response_production/march2026_first_batch_never_downloaded_CC/responses"),
-        Path("/home/davtam/Dropbox/procare/api_response_production/aug2026_first_batch_never_downloaded_noCC_but_permission/responses"),
-        Path('/home/davtam/Dropbox/procare/api_response_production/march2026_second_batch_CC/responses'),
-        Path("/home/davtam/Dropbox/procare/api_response_production/apr2026_second_batch_no_cc_but_permission/responses"),
-    ]
+    # Process the validated JSON results produced by batch_main_azure.py.
+    input_dir_l = [current_dir / "responses"]
 
     data_l = get_is_mpo_data(input_dir_l)
 
@@ -822,7 +817,7 @@ if __name__ == "__main__":
     prompt_fp = "./prompts/cancer_harmonization_prompt.txt"
     gpt_out_fp = "./other_results/gpt_harm_tmp/gpt_cancer_harmonization.tsv"
     if not should_skip_existing(gpt_out_fp, "Cancer harmonization"):
-        standarized_l = utils.load_oncotree_universe_terms(current_dir / "data" / "oncotree.txt")
+        standarized_l = utils.load_oncotree_universe_terms(current_dir / "target_taxonomies" / "oncotree.txt")
         # NEW: re-normalize cancer types of all JSONs to OncoTree using original cancer diagnoses.
         normalize_cancers(Path(prompt_fp),
                           original_cancers_l,  # cancers_l,
@@ -837,7 +832,7 @@ if __name__ == "__main__":
     prompt_fp = "./prompts/organ_harmonization_prompt.txt"
     gpt_out_fp = "./other_results/gpt_harm_tmp/gpt_organ_harmonization.tsv"
     if not should_skip_existing(gpt_out_fp, "Organ harmonization"):
-        standarized_l = utils.load_oncotree_organs(current_dir / "data" / "oncotree.txt")
+        standarized_l = utils.load_oncotree_organs(current_dir / "target_taxonomies" / "oncotree.txt")
         if config.CUP not in standarized_l:
             standarized_l.append(config.CUP)
         # here you map original cancer type with oncotree primary site
