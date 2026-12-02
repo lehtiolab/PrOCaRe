@@ -87,7 +87,7 @@ The batch script reads `AZURE_OPENAI_API_KEY` and `AZURE_OPENAI_BASE_URL`. The n
 
 The Azure Batch deployment is selected by the `MODEL` constant near the bottom of `batch_main_azure.py` (`gpt-5-batch` by default). Set it to your *own deployment's name*, which may differ from the model's public name.
 
-## 4. Submit, check status, and download extracted JSON
+## 3. Submit, check status, and download extracted JSON
 
 The `MODE` setting near the end of `batch_main_azure.py` is **edited in the script**, not supplied as a command-line argument:
 
@@ -108,7 +108,7 @@ After submission, set `MODE = "status"` and rerun the same command to inspect pr
 
 On the first run, cancellation at the confirmation prompt is a safe way to verify that the script starts without submitting jobs.
 
-## 5. Normalize extracted data
+## 4. Normalize extracted data
 
 `normalization_llm.py` reads JSON responses from `workflow/responses/` (patched from historical absolute directories) and creates harmonization dictionaries under `other_results/gpt_harm_tmp/`. It uses the supplied `prompts/` templates and the vocabularies in `target_taxonomies/`.
 
