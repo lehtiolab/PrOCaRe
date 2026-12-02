@@ -849,7 +849,7 @@ if __name__ == "__main__":
     prompt_fp = "/home/davtam/Dropbox/procare/prompts/drug_harmonization_prompt.txt"
     gpt_out_fp = "/home/davtam/Dropbox/procare/other_results/gpt_harm_tmp/gpt_drug_harmonization.tsv"
     if not should_skip_existing(gpt_out_fp, "Drug harmonization"):
-        standarized_l = utils.load_hemonc_terms(current_dir / "data" / "HemOnc_drugs.txt")
+        standarized_l = utils.load_hemonc_terms(current_dir / "target_taxonomies" / "HemOnc_drugs.txt")
         normalize_drugs(Path(prompt_fp), drugs_l, standarized_l, Path(gpt_out_fp), append_existing=APPEND)
 
     # normalize drug classes
@@ -909,7 +909,7 @@ if __name__ == "__main__":
     gpt_out_fp = "/home/davtam/Dropbox/procare/other_results/gpt_harm_tmp/gpt_ae_harmonization.tsv"
     if not should_skip_existing(gpt_out_fp, "AE harmonization"):
         # remember that you only standardize original terms that do not fit the CTCAE taxonomy to save tokens
-        standarized_l = list(utils.load_ctcae_terms(current_dir / "data" / "CTCAE_v5.0.xlsx"))
+        standarized_l = list(utils.load_ctcae_terms(current_dir / "target_taxonomies" / "CTCAE_v5.0.xlsx"))
         normalize_aes(Path(prompt_fp), aes_l, standarized_l, Path(gpt_out_fp), append_existing=APPEND)
     
 
