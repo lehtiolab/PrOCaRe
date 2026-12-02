@@ -4,9 +4,9 @@
 
 R 4.1 or later and the R packages `readxl`, `ggplot2`, `ggalluvial`, and `svglite` are required. **RStudio is optional; it is not required to reproduce the manuscript results.**
 
-For installation instructions and the command to run the analysis from the repository root, follow the [main README — Running Figure 2 analyses (R)](../../../README.md#running-figure-2-analyses-r).
+For installation instructions and the command to run the analysis from the `manuscript/` directory, follow the [main README — Running Figure 2 analyses (R)](../../../README.md#running-figure-2-analyses-r).
 
-The standard entry point is `run_all.R`; it locates its input workbook at `data/PrOCaRe_per-field_assessment.xlsx` relative to the repository root and writes results to `output/figure2_fields/`. It does not need any `PROCARE_INPUT_FILE` or `PROCARE_OUTPUT_DIR` settings, and it does not change the working directory. The input workbook is not modified. Running the script again replaces its generated files with the same names.
+The standard entry point is `run_all.R`; it locates its input workbook at `data/PrOCaRe_per-field_assessment.xlsx` relative to the `manuscript/` directory and writes results to `output/figure2_fields/`. It does not need any `PROCARE_INPUT_FILE` or `PROCARE_OUTPUT_DIR` settings, and it does not change the working directory. The input workbook is not modified. Running the script again replaces its generated files with the same names.
 
 ### Optional analysis settings
 

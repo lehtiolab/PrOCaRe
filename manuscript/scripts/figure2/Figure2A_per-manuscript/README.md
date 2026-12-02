@@ -6,9 +6,9 @@ Scripts for visualizing initial and adjudicated publication classifications, sum
 
 R and the packages `readxl`, `ggplot2`, `ggalluvial`, and `svglite` are required. **RStudio is optional; the analysis can be reproduced directly using `Rscript` in a terminal.**
 
-For installation instructions and the command to run the analysis from the repository root, follow the [main README — Running Figure 2 analyses (R)](../../../README.md#running-figure-2-analyses-r).
+For installation instructions and the command to run the analysis from the `manuscript/` directory, follow the [main README — Running Figure 2 analyses (R)](../../../README.md#running-figure-2-analyses-r).
 
-The standard entry point is `run_all.R`; it locates `data/PrOCaRe_per-manuscript_assessment.xlsx` relative to the repository root and writes results to `output/figure2_manuscript/`. No input/output environment variables or working-directory changes are required. The input workbook is not modified. Running the script again replaces generated files with the same names.
+The standard entry point is `run_all.R`; it locates `data/PrOCaRe_per-manuscript_assessment.xlsx` relative to the `manuscript/` directory and writes results to `output/figure2_manuscript/`. No input/output environment variables or working-directory changes are required. The input workbook is not modified. Running the script again replaces generated files with the same names.
 
 ## Input
 

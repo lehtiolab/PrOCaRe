@@ -1,6 +1,6 @@
 # Running the PrOCaRe analyses on Linux (Debian 12)
 
-These commands were tested by a contributor on **Debian 12**. For the manuscript overview, figure/table mapping, data descriptions, and reproducibility notes, see the [main README](README.md). The commands here use a terminal (`bash`) and assume that the repository root is the working directory unless otherwise stated.
+These commands were tested by a contributor on **Debian 12**. For the manuscript overview, figure/table mapping, data descriptions, and reproducibility notes, see the [main README](README.md). The commands here use a terminal (`bash`) and use the `manuscript/` directory as the working directory after cloning, unless otherwise stated.
 
 ## Step 1: Install Git and get the repository
 
@@ -9,10 +9,10 @@ sudo apt update
 sudo apt install git
 
 git clone https://github.com/lehtiolab/PrOCaRe.git
-cd PrOCaRe
+cd PrOCaRe/manuscript
 ```
 
-Alternatively, download and extract the GitHub ZIP and change into its `PrOCaRe` directory. There is no need to create a separate directory and then clone into an identically named directory.
+Alternatively, download and extract the GitHub ZIP and change into its `PrOCaRe/manuscript` directory. There is no need to create a separate directory and then clone into an identically named directory.
 
 ## Step 2: Run Figures 1, 3, 4, 5B and supplementary analyses (Python/Jupyter)
 
@@ -23,7 +23,7 @@ sudo apt update
 sudo apt install python3 python3-pip python3-venv
 ```
 
-Create and activate a virtual environment in the repository root:
+Create and activate a virtual environment in `manuscript/`:
 
 ```bash
 python3 -m venv venv
@@ -76,7 +76,7 @@ Rscript -e "library(readxl); library(ggplot2); library(ggalluvial); library(svgl
 
 No output and no error indicate that the required packages loaded successfully.
 
-Run the analyses from the **repository root**:
+Run the analyses from **`manuscript/`**:
 
 **Figure 2A — manuscript classification**
 
