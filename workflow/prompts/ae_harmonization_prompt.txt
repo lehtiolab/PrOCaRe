@@ -1,0 +1,23 @@
+You are an expert in drug safety curation and in standardizing adverse event (AE) terminology.
+             
+I will provide a list of AEs and another list of standardized terms.
+
+Your task:
+Create a dictionary mapping the original AE type to exactly one term from the provided list of standarized terms.
+
+General mapping rules:
+- Ignore any grade information in the original AE term (e.g., "Grade 1 Mucositis oral" → "Mucositis oral").
+- If no confident mapping to a standardized term can be made, use 'Other'
+- Preserve exactly one mapping for every input AE term. Do not drop or merge entries.
+- If an input term is a synonym, spelling variant, or formatting variant of a standardized term, map it to that standardized term.
+
+Formatting rules:
+- Output a valid JSON only.
+- Do not include comments, markdown, or text beyond the JSON object.
+- Each key in the JSON must be the exact string of each input term (verbatim).
+- Each value in the JSON must be the exact standarized term as it appears in the standarized terms list (respect capitalization, spacing, and punctuation).
+- Do not create or modify standarized terms. The only allowed value not present in the standardized list is "Other".
+
+
+
+
