@@ -1,12 +1,18 @@
-manuscript/venv/
-manuscript/.env
-manuscript/.ipynb_checkpoints/
-manuscript/scripts/.ipynb_checkpoints/
-manuscript/__pycache__/
+# Python environments and caches
+**/venv/
+**/__pycache__/
+**/.ipynb_checkpoints/
+**/.env
 
-# Generated analysis outputs
+# Manuscript generated results
 manuscript/output/*
+!manuscript/output/.gitkeep
 
-workflow/venv/
-workflow/.env
-workflow/__pycache__/
+# Workflow outputs, batch state, and caches (may contain extracted text)
+workflow/responses/
+workflow/.batch_cache/
+workflow/batches.json
+workflow/other_results/
+
+# Optional local scratch and logs
+workflow/*.log
