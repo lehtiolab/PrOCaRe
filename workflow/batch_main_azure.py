@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import os, sys, json, uuid, pathlib, time, random, hashlib
-import utils as utils
+import utils
 from typing import List, Dict, Iterable, Literal, Optional
 from dotenv import load_dotenv
 from openai import OpenAI
