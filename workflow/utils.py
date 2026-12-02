@@ -483,8 +483,8 @@ def run_gpt5_api(
       any checkpoint files remain usable.
 
     Environment overrides:
-    - OPENAI_API_KEY: required
-    - OPENAI_BASE_URL: default https://procare.services.ai.azure.com/openai/v1
+    - AZURE_OPENAI_API_KEY: required
+    - AZURE_OPENAI_BASE_URL: default https://procare.services.ai.azure.com/openai/v1
     - OPENAI_MODEL: default gpt-5
     - OPENAI_TIMEOUT_S: default 1200
     - OPENAI_MAX_ATTEMPTS: default 8
@@ -492,11 +492,11 @@ def run_gpt5_api(
     """
     load_dotenv()
 
-    api_key = os.getenv("OPENAI_API_KEY")
+    api_key = os.getenv("AZURE_OPENAI_API_KEY")
     if not api_key:
-        raise RuntimeError("OPENAI_API_KEY is not set. Check your .env file or shell environment.")
+        raise RuntimeError("AZURE_OPENAI_API_KEY is not set. Check your .env file or shell environment.")
 
-    base_url = os.getenv("OPENAI_BASE_URL", "https://procare.services.ai.azure.com/openai/v1")
+    base_url = os.getenv("AZURE_OPENAI_BASE_URL", "https://procare.services.ai.azure.com/openai/v1")
     model = os.getenv("OPENAI_MODEL", "gpt-5")
     timeout_s = timeout_s if timeout_s is not None else _get_env_float("OPENAI_TIMEOUT_S", 1200.0)
     max_attempts = max_attempts if max_attempts is not None else _get_env_int("OPENAI_MAX_ATTEMPTS", 8)
