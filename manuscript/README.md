@@ -36,20 +36,24 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 
 ```text
 PrOCaRe/
-├── README.md
-├── requirements.txt  # Python packages for running the notebooks
+├── README.md          # Repository overview
 ├── .gitignore
-├── README_Linux.md    # Linux setup and execution instructions
-├── data/             # Data files serving as input for the Python and R scripts
-├── supp_files/       # Supplementary files
-├── scripts/          # Jupyter notebooks for Figures 1, 3, 4, 5 and supplementary results
-│   └── figure2/      # R scripts for Figure 2
-└── output/           # Generated results (not tracked by Git)
+├── manuscript/
+│   ├── README.md
+│   ├── README_Linux.md
+│   ├── requirements.txt
+│   ├── data/           # Curated input files (restore if omitted)
+│   ├── supp_files/     # Supplementary files
+│   ├── scripts/        # Jupyter notebooks and Figure 2 R scripts
+│   │   └── figure2/
+│   └── output/         # Generated results (not tracked by Git)
+└── workflow/           # PDF extraction and normalization
+    └── README.md
 ```
 
 ## Data files
 
-The following input files are provided in `data/`:
+The following input files are **expected** in `manuscript/data/`. They were **not included** in the archive reviewed for this update; restore them before publication and before attempting a fresh rerun:
 
 | File | Description |
 | --- | --- |
@@ -71,7 +75,7 @@ The following input files are provided in `data/`:
 
 ## Running the analyses on Windows (Command Prompt)
 
-These instructions are for **Windows `cmd.exe`**. **To run on Linux (tested on Debian 12), [click here for the Linux instructions](README_Linux.md).** All commands below should be run from the repository root unless stated otherwise.
+These instructions are for **Windows `cmd.exe`**. **[To run on Linux (tested on Debian 12), click here.](README_Linux.md)** After cloning, change to the **`manuscript/` directory** before executing the commands below. All figure/table paths are relative to that directory, which is the working directory for the manuscript analyses.
 
 ### Step 1: Get the repository
 
@@ -79,10 +83,10 @@ Install Git if necessary, open Command Prompt, and run:
 
 ```cmd
 git clone https://github.com/lehtiolab/PrOCaRe.git
-cd PrOCaRe
+cd PrOCaRe\manuscript
 ```
 
-Alternatively, download the repository ZIP from GitHub, extract it, and open Command Prompt in the extracted `PrOCaRe` directory. A GitHub account or SSH key is not needed to clone a public repository over HTTPS.
+Alternatively, download the repository ZIP from GitHub, extract it, and open Command Prompt in its `manuscript` subdirectory. A GitHub account or SSH key is not needed to clone a public repository over HTTPS.
 
 ### Step 2: Run Figures 1, 3, 4, 5B and supplementary analyses (Python/Jupyter)
 
@@ -128,7 +132,7 @@ Rscript -e "library(readxl); library(ggplot2); library(ggalluvial); library(svgl
 
 No output and no error indicate that the packages loaded successfully.
 
-Run the three Figure 2 analyses from the **repository root**:
+Run the three Figure 2 analyses from the **`manuscript/` directory**:
 
 **Figure 2A — manuscript classification**
 
@@ -156,5 +160,6 @@ The Figure 2D script prints its numerical results; it does not generate the asse
 
 ## Reproducibility notes
 
+- For the original LLM processing of PDF manuscripts and subsequent normalization, see the [workflow README](../workflow/README.md).
 - Use the package versions specified in `requirements.txt` for Python analyses. The Python notebooks' saved output represents a prior execution; rerunning all cells in a fresh kernel provides an independent check.
 - Figure 2 R-projects export individual figures and CSV result files. The exact composite figure assembly is not included among the supplied scripts.
