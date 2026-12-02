@@ -1,5 +1,8 @@
 The `workflow/` directory contains files necessary to run the workflow on a small subset of the pdf-manuscripts.
 
+> [!NOTE]
+> Reproducing the workflow execution using the instructions below is not the same as reproducing the entire PrOCaRe knowledge base. The sample PDFs demonstrate the extraction procedure, while the manuscript's reported results were derived from the much larger curated dataset.
+
 ## Requirements
 
 Python 3.10+
