@@ -106,11 +106,9 @@ Answer `y` to the confirmation prompt only when ready for billable API submissio
 
 After submission, set `MODE = "status"` and rerun the same command to inspect progress. Once the service reports completion, set `MODE = "download"` and rerun it to fetch and validate JSON responses. Outputs are saved under `responses/`. The script saves reconciliation records to detect failed, missing and malformed results; inspect these before rerunning or retrying failed jobs. **Do not delete `batches.json` or `.batch_cache/` while batches are active**, as these records help avoid duplicate submissions and charges.
 
-On the first run, cancellation at the confirmation prompt is a safe way to verify that the script starts without submitting jobs.
-
 ## 4. Normalize extracted data
 
-`normalization_llm.py` reads JSON responses from `workflow/responses/` (patched from historical absolute directories) and creates harmonization dictionaries under `other_results/gpt_harm_tmp/`. It uses the supplied `prompts/` templates and the vocabularies in `target_taxonomies/`.
+`normalization_llm.py` reads JSON responses from `workflow/responses/` and creates harmonization dictionaries under `other_results/gpt_harm_tmp/`. It uses the supplied `prompts/` templates and the vocabularies in `target_taxonomies/`.
 
 Run from `workflow/`:
 
