@@ -35,15 +35,15 @@ workflow/
 ├── config.py                    # Shared schema and configuration constants
 ├── pdf_list.txt                 # Paths to input PDFs
 ├── sample_pdfs/                 # Sample case-report PDFs
-├── prompts/                    # Extraction and normalization prompts
-├── target_taxonomies/          # OncoTree, HemOnc and CTCAE vocabularies
-├── responses/                  # Generated raw JSON responses (ignored by Git)
+├── prompts/                     # Extraction and normalization prompts
+├── target_taxonomies/           # OncoTree, HemOnc and CTCAE vocabularies
+├── responses/                   # Generated raw JSON responses (ignored by Git)
 ├── other_results/
 │   └── gpt_harm_tmp/            # Generated harmonization TSVs and logs
-├── normalized_responses/       # Generated final normalized JSONs
-│   └── _noMPO/                 # Noneligible original JSON responses
-├── .batch_cache/               # Generated batch requests and records
-└── batches.json                # Generated batch bookkeeping
+├── normalized_responses/        # Generated final normalized JSONs
+│   └── _noMPO/                  # Noneligible original JSON responses
+├── .batch_cache/                # Generated batch requests and records
+└── batches.json                 # Generated batch bookkeeping
 ```
 
 The generated directories and `batches.json` are local run artifacts and are excluded by `.gitignore`. Their absence in a fresh clone is normal; the scripts create them as needed.
