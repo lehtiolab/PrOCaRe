@@ -89,16 +89,14 @@ The URL above illustrates the shape of an endpoint, not a universal endpoint; us
 
 | Variable | Used by | Purpose | Default when unset |
 | --- | --- | --- | --- |
-| `AZURE_OPENAI_API_KEY` | Extraction; updated normalization helper | Azure API authentication | **Required; no default** |
-| `AZURE_OPENAI_BASE_URL` | Extraction; updated normalization helper | Azure OpenAI API base URL | **Required for extraction; no default** |
-| `OPENAI_MODEL` | Normalization API helper (earlier snapshot) | Synchronous model/deployment name | `gpt-5` |
-| `OPENAI_TIMEOUT_S` | Normalization API helper (earlier snapshot) | API timeout in seconds | `1200` |
-| `OPENAI_MAX_ATTEMPTS` | Normalization API helper (earlier snapshot) | Maximum API retry attempts | `8` |
-| `OPENAI_MAX_OUTPUT_TOKENS` | Normalization API helper (earlier snapshot) | Maximum model output tokens | `100000` |
-| `PROCARE_BATCH_SIZE` | `normalization_llm.py` | Terms requested per normalization batch | `config.BATCH_SIZE` (from `config.py`) |
-| `PROCARE_SAFE_MAX_BATCH_SIZE` | `normalization_llm.py` | Upper cap applied to requested normalization batch size | `150` |
-
-**Other execution parameters are constants, not environment variables.** In `batch_main_azure.py`, the default Azure batch deployment is `MODEL = "gpt-5-batch"`, `SHARD_SIZE = 250` PDFs per batch, `REASONING_EFFORT = "medium"`, `VERBOSITY = "low"`, `MAX_OUTPUT_TOKENS = 25000`, and `COMPLETION_WINDOW = "24h"`. The number of PDFs actually submitted is determined by `pdf_list.txt`, not `SHARD_SIZE`.
+| `AZURE_OPENAI_API_KEY` | Steps 1 and 2 | Azure API authentication | **Required; no default** |
+| `AZURE_OPENAI_BASE_URL` | Steps 1 and 2 | Azure OpenAI API base URL | **Required in Step 1; Step 2 currently falls back to an institutional URL (see note below)** |
+| `OPENAI_MODEL` | Step 2 (`utils.run_gpt5_api`) | Synchronous model/deployment name | `gpt-5` |
+| `OPENAI_TIMEOUT_S` | Step 2 (`utils.run_gpt5_api`) | API timeout in seconds | `1200` |
+| `OPENAI_MAX_ATTEMPTS` | Step 2 (`utils.run_gpt5_api`) | Maximum API retry attempts | `8` |
+| `OPENAI_MAX_OUTPUT_TOKENS` | Step 2 (`utils.run_gpt5_api`) | Maximum model output tokens | `100000` |
+| `PROCARE_BATCH_SIZE` | Step 2 (`normalization_llm.py`) | Terms requested per normalization batch | `150` (`config.BATCH_SIZE`) |
+| `PROCARE_SAFE_MAX_BATCH_SIZE` | Step 2 (`normalization_llm.py`) | Upper cap applied to requested normalization batch size | `150` |
 
 ## 3. Submit, check status, and download extracted JSON
 
@@ -175,7 +173,7 @@ The final normalized JSONs are the **final output of the demonstration workflow*
 
 ## Reproducibility and review notes
 
-- Step 1 (`submit`, `status`, `download`) and Step 2 require compatible Azure OpenAI access; Step 3 applies previously produced mappings locally, subject to any external metadata lookups performed by helper functions.
+- Step 1 (`submit`, `status`, `download`) and Step 2 require compatible Azure OpenAI access; Step 3 applies previously produced mappings locally, subject to external Crossref metadata lookups performed by `utils.get_doi_from_title()` or `utils.get_year_from_doi()` when a DOI or publication year is missing.
 - Outputs may vary between model executions; use the published code, prompts, model configuration and taxonomies to understand the method. The included sample PDF run does not reproduce the full original literature-scale analysis.
 - Preserve `.batch_cache/`, `batches.json`, and harmonization logs for troubleshooting active processing. Do not commit credentials or generated PDF-derived content inadvertently.
 - The manuscript's separate figure and table reproduction instructions are in [`manuscript/README.md`](../manuscript/README.md).
