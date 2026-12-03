@@ -145,18 +145,16 @@ def any_match(d, field, value):
     return items[0].get("DOI", "N/A")"""
 
 def get_doi_from_title(title, max_retries=5):
-
     print('..getting a doi here...')
     url = "https://api.crossref.org/works"
 
     params = {
         "query.title": title,
         "rows": 1,
-        "mailto": "YOUR_EMAIL@ki.se",
     }
 
     headers = {
-        "User-Agent": "PrOCaRe/1.0 (mailto:YOUR_EMAIL@ki.se)"
+        "User-Agent": "PrOCaRe/1.0"
     }
 
     for attempt in range(max_retries):
