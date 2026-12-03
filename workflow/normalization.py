@@ -731,53 +731,64 @@ def process_file(in_path: Path, organ_map_d: dict, cancer_harm_d: dict, oncotree
 ############################################
 
 if __name__ == "__main__":
+    # Resolve paths relative to this script, independent of the shell's working directory.
+    workflow_dir = Path(__file__).resolve().parent
+    base_dir = workflow_dir / "other_results" / "gpt_harm_tmp"
+    input_dir = workflow_dir / "responses"
+    output_dir = workflow_dir / "normalized_responses"
+    output_dir_noMPO = output_dir / "_noMPO"
+    oncotree_fp = workflow_dir / "target_taxonomies" / "oncotree.txt"
 
-    base_dir = Path('/home/davtam/Dropbox/procare/other_results/gpt_harm')
-    cancer_harm_fp = base_dir / 'gpt_cancer_harmonization.tsv'
-    # org_harm_fp = base_dir / 'gpt_organ_harmonization.tsv'
-    drug_harm_fp = base_dir / 'gpt_drug_harmonization.tsv'
-    drug_class_harm_fp = base_dir / 'gpt_drug_class_harmonization.tsv'
-    ae_harm_fp = base_dir / 'gpt_ae_harmonization.tsv'
-    biom_harm_fp = base_dir / 'gpt_biom_harmonization.tsv'
+    cancer_harm_fp = base_dir / "gpt_cancer_harmonization.tsv"
+    drug_harm_fp = base_dir / "gpt_drug_harmonization.tsv"
+    drug_class_harm_fp = base_dir / "gpt_drug_class_harmonization.tsv"
+    ae_harm_fp = base_dir / "gpt_ae_harmonization.tsv"
+    biom_harm_fp = base_dir / "gpt_biom_harmonization.tsv"
 
-    input_dir_l = [
-        Path("/home/davtam/Dropbox/procare/api_response_production/oct2025_cc_or_permission"),
-        Path("/home/davtam/Dropbox/procare/api_response_production/march2026_first_batch_never_downloaded_CC/responses"),
-        Path("/home/davtam/Dropbox/procare/api_response_production/aug2026_first_batch_never_downloaded_noCC_but_permission/responses"),
-        Path('/home/davtam/Dropbox/procare/api_response_production/march2026_second_batch_CC/responses'),
-        Path("/home/davtam/Dropbox/procare/api_response_production/apr2026_second_batch_no_cc_but_permission/responses"),
+    required_files = [
+        cancer_harm_fp, drug_harm_fp, drug_class_harm_fp,
+        ae_harm_fp, biom_harm_fp, oncotree_fp,
     ]
-    output_dir = Path('/home/davtam/Desktop/tmp/corrected_jsons_ordered_tmpv6.2')
-    output_dir_noMPO= output_dir / '_noMPO'
+    missing = [p for p in required_files if not p.is_file()]
+    if missing:
+        raise SystemExit("Missing required harmonization/taxonomy files:\n" +
+                         "\n".join(f"  {p}" for p in missing))
+    if not input_dir.is_dir():
+        raise SystemExit(f"Missing input directory: {input_dir}")
+
+    json_files = sorted(input_dir.glob("*.json"))
+    if not json_files:
+        raise SystemExit(f"No downloaded JSON files found in: {input_dir}")
+
+    # Harmonization dictionaries from normalization_llm.py.
+    # Some 'Other' mappings retain the original value for interpretability.
+    cancer_d = tsv_to_dict(cancer_harm_fp, add=True)
+    drug_d = tsv_to_dict(drug_harm_fp, add=True)
+    drug_class_d = tsv_to_dict(drug_class_harm_fp, add=False)
+    ae_d = tsv_to_dict(ae_harm_fp, add=True)
+    biom_d = tsv_to_dict(biom_harm_fp)
+
+    # Deterministic cancer-site and hierarchy mappings from OncoTree
+    organ_d = utils.get_organ_conversion_d(oncotree_fp)
+    oncotree_d = utils.build_oncotree_mapping(oncotree_fp)
 
     output_dir.mkdir(parents=True, exist_ok=True)
     output_dir_noMPO.mkdir(parents=True, exist_ok=True)
 
-    json_files = sorted([p for folder in input_dir_l for p in folder.glob("*.json")])
-
-    # the harmonization dictionaries created by the LLM harmonization
-    # -- sometimes i want to add the original term to the 'Other', so i do not lose that info if it was not mapped
-    #    (do it only in fields shown in tables)
-    cancer_d = tsv_to_dict(cancer_harm_fp, add=True)
-    drug_d = tsv_to_dict(drug_harm_fp, add=True)
-    drug_class_d = tsv_to_dict(drug_class_harm_fp, add=False) # add is to add original term to 'Other'
-    ae_d = tsv_to_dict(ae_harm_fp, add=True)
-    biom_d = tsv_to_dict(biom_harm_fp)
-
-    # for the cancer -> primary site conversion
-    organ_d = utils.get_organ_conversion_d(Path(__file__).resolve().parent / 'data' / 'oncotree.txt') # deterministic based on oncotree tax
-    #organ_d = tsv_to_dict(org_harm_fp) # the one retrieved by OpeanAI
-
-    # to map normalized cancer type (oncotree) to the level 3
-    current_dir = Path(__file__).resolve().parent
-    oncotree_d = utils.build_oncotree_mapping(current_dir / 'data' / 'oncotree.txt')
-
-    print(f"{len(json_files)} JSONs to processs..")
+    print(f"{len(json_files)} JSON files to process from {input_dir}")
     processed_count = 0
+    no_mpo_count = 0
     for i, in_path in enumerate(json_files, start=1):
         if i % 500 == 0:
             print(f"Processing JSON {i}")
-        data = process_file(in_path, organ_d, cancer_d, oncotree_d, drug_d, drug_class_d, ae_d, biom_d, output_dir, output_dir_noMPO)
+        data = process_file(
+            in_path, organ_d, cancer_d, oncotree_d, drug_d,
+            drug_class_d, ae_d, biom_d, output_dir, output_dir_noMPO,
+        )
         if data:
             processed_count += 1
-    print(f"Done - {processed_count} MPO JSON files processed and written to {output_dir}")
+        elif (output_dir_noMPO / in_path.name).exists():
+            no_mpo_count += 1
+
+    print(f"Done: {processed_count} eligible JSON files written to {output_dir}")
+    print(f"Noneligible originals copied to {output_dir_noMPO}: {no_mpo_count}")
