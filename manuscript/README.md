@@ -53,7 +53,7 @@ PrOCaRe/
 
 ## Data files
 
-The following input files are **expected** in `manuscript/data/`. They were **not included** in the archive reviewed for this update; restore them before publication and before attempting a fresh rerun:
+The following input files are **expected** in `manuscript/data/`.
 
 | File | Description |
 | --- | --- |
@@ -75,7 +75,7 @@ The following input files are **expected** in `manuscript/data/`. They were **no
 
 ## Running the analyses on Windows (Command Prompt)
 
-These instructions are for **Windows `cmd.exe`**. **[To run on Linux (tested on Debian 12), click here.](README_Linux.md)** After cloning, change to the **`manuscript/` directory** before executing the commands below. All figure/table paths are relative to that directory, which is the working directory for the manuscript analyses.
+These instructions are for **Windows `cmd.exe`**. **[To run on Linux, click here.](README_Linux.md)** After cloning, change to the **`manuscript/` directory** before executing the commands below. All figure/table paths are relative to that directory, which is the working directory for the manuscript analyses.
 
 ### Step 1: Get the repository
 
