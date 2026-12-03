@@ -8,8 +8,9 @@
 manuscript/output/*
 !manuscript/output/.gitkeep
 
-# Workflow outputs, batch state, and caches (may contain extracted text)
+# Workflow outputs, batch state, and caches
 workflow/responses/
+workflow/normalized_responses/
 workflow/.batch_cache/
 workflow/batches.json
 workflow/other_results/
