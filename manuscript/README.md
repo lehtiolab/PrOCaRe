@@ -22,7 +22,7 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 | Supplementary Table 3 | `scripts/Supp_Table3_therapy_line.ipynb` |
 | Supplementary Table 4 | `scripts/Supp_Table4_toxicity_associations.ipynb` |
 
-**Note:** The final figures included in the manuscript have been further refined for visual presentation and may therefore differ aesthetically from the programmatically generated outputs, while preserving the underlying data and numerical results.
+**Note:**  The final figures included in the manuscript have been further refined for visual presentation and may therefore differ aesthetically from the programmatically generated outputs, while preserving the underlying data and numerical results.
 
 ## Structure of manuscript/ directory
 
@@ -31,7 +31,7 @@ manuscript/
 ├── README.md
 ├── README_Linux.md
 ├── requirements.txt
-├── data/           # Curated input files (restore if omitted)
+├── data/           # Curated input files
 ├── supp_files/     # Supplementary files
 ├── scripts/        # Jupyter notebooks and Figure 2 R scripts
 │   └── figure2/
