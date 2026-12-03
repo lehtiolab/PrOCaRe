@@ -90,7 +90,7 @@ The URL above illustrates the shape of an endpoint, not a universal endpoint; us
 | Variable | Used by | Purpose | Default when unset |
 | --- | --- | --- | --- |
 | `AZURE_OPENAI_API_KEY` | Steps 1 and 2 | Azure API authentication | **Required; no default** |
-| `AZURE_OPENAI_BASE_URL` | Steps 1 and 2 | Azure OpenAI API base URL | **Required in Step 1; Step 2 currently falls back to an institutional URL (see note below)** |
+| `AZURE_OPENAI_BASE_URL` | Steps 1 and 2 | Azure OpenAI API base URL | **Required; no default** |
 | `OPENAI_MODEL` | Step 2 (`utils.run_gpt5_api`) | Synchronous model/deployment name | `gpt-5` |
 | `OPENAI_TIMEOUT_S` | Step 2 (`utils.run_gpt5_api`) | API timeout in seconds | `1200` |
 | `OPENAI_MAX_ATTEMPTS` | Step 2 (`utils.run_gpt5_api`) | Maximum API retry attempts | `8` |
@@ -135,7 +135,7 @@ Expected final filenames are:
 | `gpt_ae_harmonization.tsv` | Adverse-event descriptions to CTCAE terms |
 | `gpt_biom_harmonization.tsv` | Biomarker measurement descriptions to harmonized descriptions |
 
-The organ-harmonization step is commented out in the supplied code, so `gpt_organ_harmonization.tsv` is **not** expected from this run. Some dictionary files may contain only a header if no new terms require mapping. Companion `.log` files and temporary `.partial.tsv` checkpoints may also be created. The TSV columns are `original_term` and `standarized_term` (the spelling is preserved from the code because downstream scripts may depend on it).
+Some dictionary files may contain only a header if no new terms require mapping. Companion `.log` files and temporary `.partial.tsv` checkpoints may also be created. The TSV columns are `original_term` and `standarized_term`.
 
 This step **creates mapping dictionaries**; it does not, by itself, replace values inside the downloaded `responses/*.json` files or produce a fully normalized patient-level dataset.
 
@@ -155,15 +155,13 @@ For eligible reports, the script writes final clinical-data JSON files to `norma
 
 Reports without an eligible molecularly guided treatment are **not normalized**. Their original JSON batch responses are copied to `normalized_responses/_noMPO/`. This distinction is intentional.
 
-For example, a test with 20 raw responses printed:
+For example, a test with 20 raw responses may print:
 
 ```text
-20 JSON files to process from .../workflow/responses
-Done: 12 eligible JSON files written to .../workflow/normalized_responses
-Noneligible originals copied to .../workflow/normalized_responses/_noMPO: 8
+20 JSON files to process from ./responses
+Done: 12 eligible JSON files written to ./normalized_responses
+Noneligible originals copied to ./normalized_responses/_noMPO: 8
 ```
-
-The counts are **specific to this test**, not fixed expected values for other PDF sets or API runs. A successful run should account for all input JSON files across the two output locations, subject to valid responses and the eligibility logic.
 
 ### Inspecting the results
 
