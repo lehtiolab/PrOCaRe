@@ -6,9 +6,9 @@ The processing order is:
 
 1. `batch_main_azure.py`: submit PDFs to **Azure OpenAI Batch**, check their status, and download raw JSON responses.
 2. `normalization_llm.py`: read the extracted JSON responses, collect eligible terms, and use **synchronous Azure OpenAI Responses API calls** to harmonize cancer types, drugs, drug classes, adverse events and biomarker measurements.
-3. A further workflow script is expected from the author and is **not included yet**.
+3. `normalization.py`: apply the harmonization dictionaries and deterministic rules to the raw extracted JSONs, producing **final normalized JSON records**.
 
-**Scope and cost:** These steps demonstrate execution of the extraction/normalization pipeline on sample PDFs; they do not rebuild the full PrOCaRe knowledge base, nor guarantee identical outputs. Both scripts may incur Azure API charges. The Batch API is asynchronous; status checks and downloads happen after submission.
+**Scope and cost:** These steps demonstrate execution of the extraction/normalization pipeline on sample PDFs; they do not rebuild the full PrOCaRe knowledge base, nor guarantee identical outputs. Steps 1 and 2 may incur Azure API charges. The Batch API is asynchronous; status checks and downloads happen after submission.
 
 ## Requirements and API compatibility
 
@@ -21,23 +21,32 @@ The code is developed for an institutional Azure OpenAI deployment. The bundled 
 
 **Other providers, including the standard OpenAI API, have not been tested or validated with this implementation.** They may have different model names, file handling, batch creation requirements and response formats. Provider support would require implementation changes and independent testing; a compatible-looking base URL alone is insufficient.
 
-## Files
+## Directory structure
 
-| Path | Description |
-| --- | --- |
-| `batch_main_azure.py` | PDF uploads, JSONL batch submission, status checking, result retrieval and validation |
-| `normalization_llm.py` | Term extraction and LLM-assisted terminology normalization |
-| `utils.py` | Shared helpers, including JSON parsing, taxonomy loaders and synchronous Azure API calls |
-| `config.py` | Global constants required for normalization and `utils.py` |
-| `requirements.txt` | Python dependencies for both workflow scripts and `utils.py` |
-| `.env.example` | Credential and model configuration template |
-| `pdf_list.txt` | Relative paths to the pdf-files in `sample_pdfs/`|
-| `sample_pdfs/` | Randomly selected publications with Creative Commons Attribution licenses |
-| `prompts/` | Extraction and normalization prompt templates |
-| `target_taxonomies/` | OncoTree, HemOnc and CTCAE source vocabularies |
-| `responses/` | Created by `batch_main_azure.py` when  downloading raw validated JSON responses |
-| `.batch_cache/`, `batches.json` | Batch input JSONLs, server IDs, status/reconciliation records |
-| `other_results/gpt_harm_tmp/` | Outputs written by normalization; generated locally |
+```text
+workflow/
+├── README.md
+├── requirements.txt
+├── .env.example
+├── batch_main_azure.py          # Step 1: extraction via Azure Batch
+├── normalization_llm.py         # Step 2: generate harmonization dictionaries
+├── normalization.py             # Step 3: apply mappings and write final JSONs
+├── utils.py                     # Shared utilities
+├── config.py                    # Shared schema and configuration constants
+├── pdf_list.txt                 # Paths to input PDFs
+├── sample_pdfs/                 # Sample case-report PDFs
+├── prompts/                    # Extraction and normalization prompts
+├── target_taxonomies/          # OncoTree, HemOnc and CTCAE vocabularies
+├── responses/                  # Generated raw JSON responses (ignored by Git)
+├── other_results/
+│   └── gpt_harm_tmp/            # Generated harmonization TSVs and logs
+├── normalized_responses/       # Generated final normalized JSONs
+│   └── _noMPO/                 # Noneligible original JSON responses
+├── .batch_cache/               # Generated batch requests and records
+└── batches.json                # Generated batch bookkeeping
+```
+
+The generated directories and `batches.json` are local run artifacts and are excluded by `.gitignore`. Their absence in a fresh clone is normal; the scripts create them as needed.
 
 ## 1. Set up Python
 
@@ -133,3 +142,40 @@ The organ-harmonization step is commented out in the supplied code, so `gpt_orga
 This step **creates mapping dictionaries**; it does not, by itself, replace values inside the downloaded `responses/*.json` files or produce a fully normalized patient-level dataset.
 
 The supplied `normalization_llm.py` uses `APPEND = True`: if a dictionary exists, previously mapped terms are reused and only new terms are submitted for normalization. Reusing the same output directory can therefore change which terms receive new API calls. Keep the output folders and logs for traceability; use a clean, separate directory only when intentionally performing an independent fresh run.
+
+## 5. Apply mappings and produce final normalized JSONs
+
+After Step 2 has produced the five TSV dictionaries, run from `workflow/`:
+
+```bash
+python normalization.py
+```
+
+This step **does not directly call the LLM**. It reads the **same original extracted JSONs** from `responses/` (not the TSV files as replacement inputs), applies the dictionaries from `other_results/gpt_harm_tmp/`, and performs additional deterministic postprocessing.
+
+For eligible reports, the script writes final clinical-data JSON files to `normalized_responses/`, using the corresponding original filenames. Among other changes, it harmonizes cancer types, drugs, molecular markers and adverse events; derives cancer organ and treatment classes; standardizes selected response labels; and restructures fields into the final schema. The original `responses/` JSON files are not modified.
+
+Reports without an eligible molecularly guided treatment are **not normalized**. Their original JSON batch responses are copied to `normalized_responses/_noMPO/`. This distinction is intentional.
+
+For example, a test with 20 raw responses printed:
+
+```text
+20 JSON files to process from .../workflow/responses
+Done: 12 eligible JSON files written to .../workflow/normalized_responses
+Noneligible originals copied to .../workflow/normalized_responses/_noMPO: 8
+```
+
+The counts are **specific to this test**, not fixed expected values for other PDF sets or API runs. A successful run should account for all input JSON files across the two output locations, subject to valid responses and the eligibility logic.
+
+### Inspecting the results
+
+Compare a file with the same name under `responses/` and `normalized_responses/`. The input file is a nested Azure batch response, whereas the final output is a clinical-data JSON record; direct text diffs will therefore include structural differences. Look for changes such as `cancer_type_normalized`, standardized drug names, `treatment_class`, biomarker `Detail`, and the structured `AEs_normalized` list with AE grade and discontinuation status.
+
+The final normalized JSONs are the **final output of the demonstration workflow**. They are generated locally and excluded from Git by `.gitignore`.
+
+## Reproducibility and review notes
+
+- Step 1 (`submit`, `status`, `download`) and Step 2 require compatible Azure OpenAI access; Step 3 applies previously produced mappings locally, subject to any external metadata lookups performed by helper functions.
+- Outputs may vary between model executions; use the published code, prompts, model configuration and taxonomies to understand the method. The included sample PDF run does not reproduce the full original literature-scale analysis.
+- Preserve `.batch_cache/`, `batches.json`, and harmonization logs for troubleshooting active processing. Do not commit credentials or generated PDF-derived content inadvertently.
+- The manuscript's separate figure and table reproduction instructions are in [`manuscript/README.md`](../manuscript/README.md).
