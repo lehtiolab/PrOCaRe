@@ -1,14 +1,6 @@
 # PrOCaRe manuscript - reproducing figures and tables
 
-This repository provides analysis code, supporting data and the Supplementary Files for the manuscript
-
-*Transforming the Precision Oncology Case Report Literature into Structured Clinical Evidence using Large Language Models*
-
-by Maximilian Kordes, Rodrigo Dienstmann, Laura Gheorghe, Ali Razzak, Caroline Wåhlgren, Markus Jonsson, Dmitrii Rudakovskii, Oscar Wiklander, Janne Lehtiö, and David Tamborero.
-
----
-
-This repository is intended to provide readers and reviewers with access to the Supplementary Files cited in the manuscript and reproduce results presented in the manuscript and its supplementary material.
+This part of the repository is intended to provide readers and reviewers with access to the Supplementary Files cited in the manuscript and reproduce results presented in the manuscript and its supplementary material.
 
 Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs. **The notebooks can be viewed directly on GitHub without installing Python or JupyterLab.** To rerun them, follow the instructions below. Analyses associated with Figure 2 are provided as R scripts.
 
@@ -32,28 +24,23 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 
 **Note:** The final figures included in the manuscript have been further refined for visual presentation and may therefore differ aesthetically from the programmatically generated outputs, while preserving the underlying data and numerical results.
 
-## Repository structure
+## Structure of manuscript/ directory
 
 ```text
-PrOCaRe/
-├── README.md          # Repository overview
-├── .gitignore
-├── manuscript/
-│   ├── README.md
-│   ├── README_Linux.md
-│   ├── requirements.txt
-│   ├── data/           # Curated input files (restore if omitted)
-│   ├── supp_files/     # Supplementary files
-│   ├── scripts/        # Jupyter notebooks and Figure 2 R scripts
-│   │   └── figure2/
-│   └── output/         # Generated results (not tracked by Git)
-└── workflow/           # PDF extraction and normalization
-    └── README.md
+manuscript/
+├── README.md
+├── README_Linux.md
+├── requirements.txt
+├── data/           # Curated input files (restore if omitted)
+├── supp_files/     # Supplementary files
+├── scripts/        # Jupyter notebooks and Figure 2 R scripts
+│   └── figure2/
+└── output/         # Generated results (not tracked by Git)
 ```
 
 ## Data files
 
-The following input files are **expected** in `manuscript/data/`. They were **not included** in the archive reviewed for this update; restore them before publication and before attempting a fresh rerun:
+The following input files are in `manuscript/data/`.
 
 | File | Description |
 | --- | --- |
@@ -75,7 +62,7 @@ The following input files are **expected** in `manuscript/data/`. They were **no
 
 ## Running the analyses on Windows (Command Prompt)
 
-These instructions are for **Windows `cmd.exe`**. **[To run on Linux (tested on Debian 12), click here.](README_Linux.md)** After cloning, change to the **`manuscript/` directory** before executing the commands below. All figure/table paths are relative to that directory, which is the working directory for the manuscript analyses.
+These instructions are for **Windows `cmd.exe`**. **[To run on Linux, click here.](README_Linux.md)** After cloning, change to the **`manuscript/` directory** before executing the commands below. All figure/table paths are relative to that directory, which is the working directory for the manuscript analyses.
 
 ### Step 1: Get the repository
 
