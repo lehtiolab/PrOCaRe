@@ -169,9 +169,7 @@ Compare a file with the same name under `responses/` and `normalized_responses/`
 
 The final normalized JSONs are the **final output of the demonstration workflow**. They are generated locally and excluded from Git by `.gitignore`.
 
-## Reproducibility and review notes
+## Reproducibility
 
-- Step 1 (`submit`, `status`, `download`) and Step 2 require compatible Azure OpenAI access; Step 3 applies previously produced mappings locally, subject to external Crossref metadata lookups performed by `utils.get_doi_from_title()` or `utils.get_year_from_doi()` when a DOI or publication year is missing.
 - Outputs may vary between model executions; use the published code, prompts, model configuration and taxonomies to understand the method. The included sample PDF run does not reproduce the full original literature-scale analysis.
 - Preserve `.batch_cache/`, `batches.json`, and harmonization logs for troubleshooting active processing. Do not commit credentials or generated PDF-derived content inadvertently.
-- The manuscript's separate figure and table reproduction instructions are in [`manuscript/README.md`](../manuscript/README.md).
