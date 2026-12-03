@@ -1,4 +1,4 @@
-# PrOCaRe - generating manuscript tables/figures, and the LLM extraction workflow
+# PrOCaRe: manuscript analyses and LLM extraction workflow
 
 This repository accompanies the manuscript
 
@@ -6,10 +6,7 @@ This repository accompanies the manuscript
 
 by Maximilian Kordes, Rodrigo Dienstmann, Laura Gheorghe, Ali Razzak, Caroline Wåhlgren, Markus Jonsson, Dmitrii Rudakovskii, Oscar Wiklander, Janne Lehtiö, and David Tamborero.
 
-It provides 
-- code for producing figures and tables,
-- supporting data and the Supplementary Files,
-- a demonstration of the PDF-to-structured-JSON extraction workflow using Azure OpenAI and normalizing extracted terms
+It provides code and supporting data for reproducing manuscript figures and tables, access to the manuscript’s Supplementary Files, and a sample workflow for extracting clinical data from PDFs using Azure OpenAI and producing normalized JSON records.
 
 There are two distinct reproducibility tasks:
 
