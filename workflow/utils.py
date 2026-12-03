@@ -496,7 +496,9 @@ def run_gpt5_api(
     if not api_key:
         raise RuntimeError("AZURE_OPENAI_API_KEY is not set. Check your .env file or shell environment.")
 
-    base_url = os.getenv("AZURE_OPENAI_BASE_URL", "https://procare.services.ai.azure.com/openai/v1")
+    base_url = os.getenv("AZURE_OPENAI_BASE_URL")
+    if not base_url:
+        raise RuntimeError("AZURE_OPENAI_BASE_URL is not set. ", "Check your .env file or shell environment.")
     model = os.getenv("OPENAI_MODEL", "gpt-5")
     timeout_s = timeout_s if timeout_s is not None else _get_env_float("OPENAI_TIMEOUT_S", 1200.0)
     max_attempts = max_attempts if max_attempts is not None else _get_env_int("OPENAI_MAX_ATTEMPTS", 8)
