@@ -130,6 +130,6 @@ Expected final filenames are:
 
 The organ-harmonization step is commented out in the supplied code, so `gpt_organ_harmonization.tsv` is **not** expected from this run. Some dictionary files may contain only a header if no new terms require mapping. Companion `.log` files and temporary `.partial.tsv` checkpoints may also be created. The TSV columns are `original_term` and `standarized_term` (the spelling is preserved from the code because downstream scripts may depend on it).
 
-This step **creates mapping dictionaries**; it does not, by itself, replace values inside the downloaded `responses/*.json` files or produce a fully normalized patient-level dataset. Later workflow stages can apply the mappings. The console logs report processed term counts and mapping status; this confirms execution but not the clinical correctness of every mapping.
+This step **creates mapping dictionaries**; it does not, by itself, replace values inside the downloaded `responses/*.json` files or produce a fully normalized patient-level dataset.
 
 The supplied `normalization_llm.py` uses `APPEND = True`: if a dictionary exists, previously mapped terms are reused and only new terms are submitted for normalization. Reusing the same output directory can therefore change which terms receive new API calls. Keep the output folders and logs for traceability; use a clean, separate directory only when intentionally performing an independent fresh run.
