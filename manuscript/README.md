@@ -27,20 +27,15 @@ Python analyses are supplied as Jupyter notebooks (`.ipynb`) with saved outputs.
 ## Structure of manuscript/ directory
 
 ```text
-PrOCaRe/
-├── README.md          # Repository overview
-├── .gitignore
-├── manuscript/
-│   ├── README.md
-│   ├── README_Linux.md
-│   ├── requirements.txt
-│   ├── data/           # Curated input files (restore if omitted)
-│   ├── supp_files/     # Supplementary files
-│   ├── scripts/        # Jupyter notebooks and Figure 2 R scripts
-│   │   └── figure2/
-│   └── output/         # Generated results (not tracked by Git)
-└── workflow/           # PDF extraction and normalization
-    └── README.md
+manuscript/
+├── README.md
+├── README_Linux.md
+├── requirements.txt
+├── data/           # Curated input files (restore if omitted)
+├── supp_files/     # Supplementary files
+├── scripts/        # Jupyter notebooks and Figure 2 R scripts
+│   └── figure2/
+└── output/         # Generated results (not tracked by Git)
 ```
 
 ## Data files
